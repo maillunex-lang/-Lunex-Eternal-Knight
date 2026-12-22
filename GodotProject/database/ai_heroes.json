@@ -1,0 +1,771 @@
+{
+  "comment_ru": "P14: ИИ-герои-союзники (офлайн). Классы — из classes.json, спрайты переиспользуются: assets/class_<class_id>_0..4.png. Паладин сюда не включён: в assets нет class_paladin_*.png (есть только portrait_paladin.png). Одновременно активны максимум 2 героя (см. gameplay/ai_heroes.gd, MAX_ACTIVE).",
+  "count": 10,
+  "data": [
+    {
+      "ability": {
+        "cast_when": {
+          "target_hp_below_pct": 0.6
+        },
+        "cooldown_sec": 8.0,
+        "description_ru": "Стрела на 240% физ. атаки по самому слабому врагу.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "pierce",
+          "value": 0.0
+        },
+        "id": "rein_piercing_shot",
+        "kind": "damage",
+        "mult": 2.4,
+        "mult_of": "phys_atk",
+        "name_ru": "Пронзающий выстрел",
+        "radius": 0.0
+      },
+      "attack_range": 460.0,
+      "base_stats": {
+        "agility": 19,
+        "endurance": 11,
+        "intellect": 9,
+        "luck": 13,
+        "spirit": 12,
+        "strength": 10
+      },
+      "class_id": "ranger",
+      "color": "#B8B8B8",
+      "description_ru": "Первый спутник наследника: меткий лучник из Деревни Рассвета, добивает раненых врагов.",
+      "growth_per_level": {
+        "agility": 3.1,
+        "endurance": 1.8,
+        "intellect": 1.1,
+        "luck": 1.8,
+        "spirit": 1.6,
+        "strength": 1.4
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 800,
+      "id": "ai_rein",
+      "kite_range": 240.0,
+      "name_ru": "Рейн",
+      "preferred_range": 420.0,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "replicas": {
+        "ability": [
+          "Сквозь броню!"
+        ],
+        "battle_start": [
+          "Вижу цели. Работаю по раненым."
+        ],
+        "hire": [
+          "Мой лук — твой, наследник."
+        ],
+        "idle": [
+          "Лес шепчет: впереди добыча."
+        ],
+        "low_hp": [
+          "Отхожу, прикрой меня!"
+        ],
+        "victory": [
+          "Чисто. Ни одной стрелы мимо."
+        ]
+      },
+      "retreat_hp_pct": 0.25,
+      "role": "damage",
+      "role_ru": "Урон",
+      "targeting": "weakest",
+      "title_ru": "Следопыт Рассвета",
+      "unlock_condition_ru": "Достичь 5 уровня и нанять за 800 золота",
+      "unlock_level": 5
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 2
+        },
+        "cooldown_sec": 14.0,
+        "description_ru": "Провокация врагов в радиусе 380 на 4 с и щит на 18% макс. HP.",
+        "duration_sec": 4.0,
+        "effect": {
+          "type": "taunt_shield",
+          "value": 0.18
+        },
+        "id": "kael_dragon_roar",
+        "kind": "taunt",
+        "mult": 0.0,
+        "mult_of": "phys_atk",
+        "name_ru": "Драконий рёв",
+        "radius": 380.0
+      },
+      "attack_range": 190.0,
+      "base_stats": {
+        "agility": 11,
+        "endurance": 17,
+        "intellect": 10,
+        "luck": 11,
+        "spirit": 10,
+        "strength": 18
+      },
+      "class_id": "dragon_knight",
+      "color": "#2196F3",
+      "description_ru": "Драконий рыцарь, который встаёт между наследником и любой угрозой и стягивает врагов на себя.",
+      "growth_per_level": {
+        "agility": 1.4,
+        "endurance": 3.0,
+        "intellect": 1.4,
+        "luck": 1.2,
+        "spirit": 1.1,
+        "strength": 3.0
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 2500,
+      "id": "ai_kael",
+      "kite_range": 0.0,
+      "name_ru": "Каэль Огнещит",
+      "preferred_range": 170.0,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "replicas": {
+        "ability": [
+          "Сюда, твари! Я ваш противник!"
+        ],
+        "battle_start": [
+          "За мной! Я принимаю первый удар."
+        ],
+        "hire": [
+          "Мой щит — твоя стена, наследник."
+        ],
+        "idle": [
+          "Держись за моей спиной — так безопаснее."
+        ],
+        "low_hp": [
+          "Щит трещит, но я стою!"
+        ],
+        "victory": [
+          "Пламя дракона не гаснет."
+        ]
+      },
+      "retreat_hp_pct": 0.15,
+      "role": "tank",
+      "role_ru": "Танк",
+      "targeting": "boss_first",
+      "title_ru": "Рыцарь дракона",
+      "unlock_condition_ru": "Достичь 10 уровня и нанять за 2 500 золота",
+      "unlock_level": 10
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "ally_hp_below_pct": 0.65
+        },
+        "cooldown_sec": 10.0,
+        "description_ru": "Лечение самого раненого союзника на 220% силы лечения.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "heal",
+          "value": 0.0
+        },
+        "id": "mira_dawn_prayer",
+        "kind": "heal",
+        "mult": 2.2,
+        "mult_of": "healing_power",
+        "name_ru": "Молитва рассвета",
+        "radius": 0.0
+      },
+      "attack_range": 440.0,
+      "base_stats": {
+        "agility": 9,
+        "endurance": 12,
+        "intellect": 16,
+        "luck": 10,
+        "spirit": 20,
+        "strength": 7
+      },
+      "class_id": "priest",
+      "color": "#2196F3",
+      "description_ru": "Целительница света: лечит самого раненого союзника и отступает под защиту героя при угрозе.",
+      "growth_per_level": {
+        "agility": 1.0,
+        "endurance": 2.0,
+        "intellect": 2.4,
+        "luck": 1.0,
+        "spirit": 3.4,
+        "strength": 0.8
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 3000,
+      "id": "ai_mira",
+      "kite_range": 280.0,
+      "name_ru": "Мира Светоносная",
+      "preferred_range": 400.0,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "replicas": {
+        "ability": [
+          "Свет, исцели раны!"
+        ],
+        "battle_start": [
+          "Я удержу вас на ногах."
+        ],
+        "hire": [
+          "Свет велел мне идти с тобой."
+        ],
+        "idle": [
+          "Молись перед дорогой — и дорога будет лёгкой."
+        ],
+        "low_hp": [
+          "Мне нужна защита, наследник!"
+        ],
+        "victory": [
+          "Свет снова победил тьму."
+        ]
+      },
+      "retreat_hp_pct": 0.35,
+      "role": "heal",
+      "role_ru": "Лечение",
+      "targeting": "nearest",
+      "title_ru": "Жрица рассвета",
+      "unlock_condition_ru": "Достичь 12 уровня и нанять за 3 000 золота",
+      "unlock_level": 12
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "target_hp_below_pct": 0.5
+        },
+        "cooldown_sec": 9.0,
+        "description_ru": "320% физ. атаки; по цели ниже 35% HP урон выше ещё на 50%.",
+        "duration_sec": 0.0,
+        "effect": {
+          "execute_hp_pct": 0.35,
+          "type": "execute",
+          "value": 0.5
+        },
+        "id": "vex_execution",
+        "kind": "damage",
+        "mult": 3.2,
+        "mult_of": "phys_atk",
+        "name_ru": "Казнь из тени",
+        "radius": 0.0
+      },
+      "attack_range": 180.0,
+      "base_stats": {
+        "agility": 20,
+        "endurance": 10,
+        "intellect": 8,
+        "luck": 16,
+        "spirit": 6,
+        "strength": 12
+      },
+      "class_id": "assassin",
+      "color": "#2196F3",
+      "description_ru": "Ассасин, который всегда выбирает самую слабую цель и казнит её ударом из тени.",
+      "growth_per_level": {
+        "agility": 3.4,
+        "endurance": 1.6,
+        "intellect": 1.0,
+        "luck": 2.2,
+        "spirit": 0.7,
+        "strength": 1.8
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 6000,
+      "id": "ai_vex",
+      "kite_range": 0.0,
+      "name_ru": "Векс",
+      "preferred_range": 160.0,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "replicas": {
+        "ability": [
+          "Тихо. Быстро. Навсегда."
+        ],
+        "battle_start": [
+          "Я вижу, кто умрёт первым."
+        ],
+        "hire": [
+          "Цена названа. Тени уже работают."
+        ],
+        "idle": [
+          "Не смотри на меня так. Я не кусаюсь. Почти."
+        ],
+        "low_hp": [
+          "Тень отступает... ненадолго."
+        ],
+        "victory": [
+          "Никто даже не понял, что произошло."
+        ]
+      },
+      "retreat_hp_pct": 0.2,
+      "role": "damage",
+      "role_ru": "Урон",
+      "targeting": "weakest",
+      "title_ru": "Тень без имени",
+      "unlock_condition_ru": "Достичь 20 уровня и нанять за 6 000 золота",
+      "unlock_level": 20
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 2
+        },
+        "cooldown_sec": 12.0,
+        "description_ru": "180% физ. атаки всем врагам в радиусе 280, лечит Торгрима на 25% нанесённого урона.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "lifesteal_pct",
+          "value": 0.25
+        },
+        "id": "torgrim_blood_whirl",
+        "kind": "damage",
+        "mult": 1.8,
+        "mult_of": "phys_atk",
+        "name_ru": "Кровавый вихрь",
+        "radius": 280.0
+      },
+      "attack_range": 190.0,
+      "base_stats": {
+        "agility": 10,
+        "endurance": 18,
+        "intellect": 4,
+        "luck": 10,
+        "spirit": 6,
+        "strength": 20
+      },
+      "class_id": "berserk",
+      "color": "#9C27B0",
+      "description_ru": "Берсерк-оффтанк: чем ниже его здоровье, тем страшнее его клинок; держит боссов на себе.",
+      "growth_per_level": {
+        "agility": 1.2,
+        "endurance": 3.1,
+        "intellect": 0.5,
+        "luck": 1.0,
+        "spirit": 0.7,
+        "strength": 3.4
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 12000,
+      "id": "ai_torgrim",
+      "kite_range": 0.0,
+      "name_ru": "Торгрим",
+      "preferred_range": 170.0,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "replicas": {
+        "ability": [
+          "КРУТИСЬ, КЛИНОК!"
+        ],
+        "battle_start": [
+          "КРОВЬ! ИДЁМ В БОЙ!"
+        ],
+        "hire": [
+          "Ха! Наконец-то достойная война!"
+        ],
+        "idle": [
+          "Скучно. Дай мне кого-нибудь зарубить."
+        ],
+        "low_hp": [
+          "Это всё?! Я только разогрелся!"
+        ],
+        "victory": [
+          "Слабаки. Где следующий?"
+        ]
+      },
+      "retreat_hp_pct": 0.1,
+      "role": "tank",
+      "role_ru": "Танк",
+      "targeting": "boss_first",
+      "title_ru": "Кровавый берсерк",
+      "unlock_condition_ru": "Достичь 30 уровня и нанять за 12 000 золота",
+      "unlock_level": 30
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 2
+        },
+        "cooldown_sec": 12.0,
+        "description_ru": "260% маг. атаки всем врагам в радиусе 300 вокруг цели.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "aoe",
+          "value": 0.0
+        },
+        "id": "serafina_cataclysm",
+        "kind": "damage",
+        "mult": 2.6,
+        "mult_of": "mag_atk",
+        "name_ru": "Малый катаклизм",
+        "radius": 300.0
+      },
+      "attack_range": 480.0,
+      "base_stats": {
+        "agility": 9,
+        "endurance": 10,
+        "intellect": 21,
+        "luck": 9,
+        "spirit": 15,
+        "strength": 6
+      },
+      "class_id": "elemental_mage",
+      "color": "#9C27B0",
+      "description_ru": "Маг трёх стихий: бьёт по скоплениям врагов и держится на безопасной дистанции.",
+      "growth_per_level": {
+        "agility": 1.0,
+        "endurance": 1.6,
+        "intellect": 3.6,
+        "luck": 0.9,
+        "spirit": 2.2,
+        "strength": 0.7
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 18000,
+      "id": "ai_serafina",
+      "kite_range": 300.0,
+      "name_ru": "Серафина",
+      "preferred_range": 440.0,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "replicas": {
+        "ability": [
+          "Катаклизм!"
+        ],
+        "battle_start": [
+          "Огонь, лёд и гроза — к вашим услугам."
+        ],
+        "hire": [
+          "Стихии одобряют наш союз."
+        ],
+        "idle": [
+          "Чувствуешь? Воздух пахнет грозой."
+        ],
+        "low_hp": [
+          "Мне нужно пространство для заклинаний!"
+        ],
+        "victory": [
+          "Пепел и иней. Как и задумано."
+        ]
+      },
+      "retreat_hp_pct": 0.3,
+      "role": "damage",
+      "role_ru": "Урон",
+      "targeting": "nearest",
+      "title_ru": "Архимаг стихий",
+      "unlock_condition_ru": "Достичь 35 уровня и нанять за 18 000 золота",
+      "unlock_level": 35
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 2
+        },
+        "cooldown_sec": 14.0,
+        "description_ru": "140% маг. атаки и оглушение на 2 с всем врагам в радиусе 320.",
+        "duration_sec": 2.0,
+        "effect": {
+          "type": "stun",
+          "value": 2.0
+        },
+        "id": "morven_grave_chill",
+        "kind": "control",
+        "mult": 1.4,
+        "mult_of": "mag_atk",
+        "name_ru": "Могильный холод",
+        "radius": 320.0
+      },
+      "attack_range": 460.0,
+      "base_stats": {
+        "agility": 8,
+        "endurance": 11,
+        "intellect": 20,
+        "luck": 7,
+        "spirit": 16,
+        "strength": 8
+      },
+      "class_id": "necromancer",
+      "color": "#9C27B0",
+      "description_ru": "Некромант контроля: оглушает толпы врагов могильным холодом, давая отряду передышку.",
+      "growth_per_level": {
+        "agility": 0.9,
+        "endurance": 1.8,
+        "intellect": 3.3,
+        "luck": 0.7,
+        "spirit": 2.4,
+        "strength": 0.9
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 25000,
+      "id": "ai_morven",
+      "kite_range": 290.0,
+      "name_ru": "Морвен",
+      "preferred_range": 420.0,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "replicas": {
+        "ability": [
+          "Замрите. Навсегда."
+        ],
+        "battle_start": [
+          "Склеп открывается..."
+        ],
+        "hire": [
+          "Мёртвые шепчут, что ты не умрёшь сегодня."
+        ],
+        "idle": [
+          "Тишина кладбища... почти как дома."
+        ],
+        "low_hp": [
+          "Смерть подождёт. Я отхожу."
+        ],
+        "victory": [
+          "Ещё души в мою коллекцию."
+        ]
+      },
+      "retreat_hp_pct": 0.3,
+      "role": "control",
+      "role_ru": "Контроль",
+      "targeting": "nearest",
+      "title_ru": "Жнец склепов",
+      "unlock_condition_ru": "Достичь 45 уровня и нанять за 25 000 золота",
+      "unlock_level": 45
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 2
+        },
+        "cooldown_sec": 10.0,
+        "description_ru": "280% физ. атаки всем врагам в радиусе 240 вокруг Лиары.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "aoe",
+          "value": 0.0
+        },
+        "id": "liara_blade_vortex",
+        "kind": "damage",
+        "mult": 2.8,
+        "mult_of": "phys_atk",
+        "name_ru": "Вихрь клинков",
+        "radius": 240.0
+      },
+      "attack_range": 185.0,
+      "base_stats": {
+        "agility": 20,
+        "endurance": 11,
+        "intellect": 7,
+        "luck": 14,
+        "spirit": 10,
+        "strength": 13
+      },
+      "class_id": "blade_dancer",
+      "color": "#9C27B0",
+      "description_ru": "Танцор клинков: вихрь ударов по всем вокруг и молниеносное добивание слабых целей.",
+      "growth_per_level": {
+        "agility": 3.3,
+        "endurance": 1.8,
+        "intellect": 0.9,
+        "luck": 1.9,
+        "spirit": 1.3,
+        "strength": 1.9
+      },
+      "hire_cost_crystals": 0,
+      "hire_cost_gold": 35000,
+      "id": "ai_liara",
+      "kite_range": 0.0,
+      "name_ru": "Лиара",
+      "preferred_range": 165.0,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "replicas": {
+        "ability": [
+          "Вихрь!"
+        ],
+        "battle_start": [
+          "Следуй за ритмом моих клинков!"
+        ],
+        "hire": [
+          "Танец начинается, наследник."
+        ],
+        "idle": [
+          "Ветер сегодня особенно музыкален."
+        ],
+        "low_hp": [
+          "Ритм сбился... отступаю!"
+        ],
+        "victory": [
+          "Финал. Поклон публике."
+        ]
+      },
+      "retreat_hp_pct": 0.2,
+      "role": "damage",
+      "role_ru": "Урон",
+      "targeting": "weakest",
+      "title_ru": "Танцовщица ветра",
+      "unlock_condition_ru": "Достичь 55 уровня и нанять за 35 000 золота",
+      "unlock_level": 55
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "enemies_in_radius_min": 3
+        },
+        "cooldown_sec": 16.0,
+        "description_ru": "200% маг. атаки, стягивание к центру и оглушение на 1,5 с в радиусе 360.",
+        "duration_sec": 1.5,
+        "effect": {
+          "type": "pull_stun",
+          "value": 1.5
+        },
+        "id": "astra_singularity",
+        "kind": "control",
+        "mult": 2.0,
+        "mult_of": "mag_atk",
+        "name_ru": "Сингулярность",
+        "radius": 360.0
+      },
+      "attack_range": 480.0,
+      "base_stats": {
+        "agility": 11,
+        "endurance": 10,
+        "intellect": 20,
+        "luck": 12,
+        "spirit": 16,
+        "strength": 6
+      },
+      "class_id": "astral_mage",
+      "color": "#FF9800",
+      "description_ru": "Астральный маг: гравитационная сингулярность стягивает и оглушает врагов, приоритет — боссы.",
+      "growth_per_level": {
+        "agility": 1.3,
+        "endurance": 1.6,
+        "intellect": 3.4,
+        "luck": 1.4,
+        "spirit": 2.4,
+        "strength": 0.7
+      },
+      "hire_cost_crystals": 100,
+      "hire_cost_gold": 80000,
+      "id": "ai_astra",
+      "kite_range": 300.0,
+      "name_ru": "Астра",
+      "preferred_range": 440.0,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "replicas": {
+        "ability": [
+          "Сожмитесь в точку!"
+        ],
+        "battle_start": [
+          "Гравитация — на нашей стороне."
+        ],
+        "hire": [
+          "Звёзды предсказали этот союз давно."
+        ],
+        "idle": [
+          "Смотри: та звезда — твоя судьба."
+        ],
+        "low_hp": [
+          "Орбита нестабильна, отхожу!"
+        ],
+        "victory": [
+          "Так было написано в созвездиях."
+        ]
+      },
+      "retreat_hp_pct": 0.3,
+      "role": "control",
+      "role_ru": "Контроль",
+      "targeting": "boss_first",
+      "title_ru": "Владычица созвездий",
+      "unlock_condition_ru": "Достичь 70 уровня и нанять за 80 000 золота и 100 кристаллов",
+      "unlock_level": 70
+    },
+    {
+      "ability": {
+        "cast_when": {
+          "ally_hp_below_pct": 0.7
+        },
+        "cooldown_sec": 12.0,
+        "description_ru": "Лечение всех союзников в радиусе 460 на 300% силы лечения.",
+        "duration_sec": 0.0,
+        "effect": {
+          "type": "heal_aoe",
+          "value": 0.0
+        },
+        "id": "elion_chorus_of_dawn",
+        "kind": "heal",
+        "mult": 3.0,
+        "mult_of": "healing_power",
+        "name_ru": "Хор рассвета",
+        "radius": 460.0
+      },
+      "attack_range": 460.0,
+      "base_stats": {
+        "agility": 10,
+        "endurance": 13,
+        "intellect": 18,
+        "luck": 11,
+        "spirit": 22,
+        "strength": 7
+      },
+      "class_id": "priest",
+      "color": "#FF9800",
+      "description_ru": "Легендарный целитель: хоровое исцеление всего отряда и безупречное чувство дистанции.",
+      "growth_per_level": {
+        "agility": 1.1,
+        "endurance": 2.2,
+        "intellect": 2.7,
+        "luck": 1.1,
+        "spirit": 3.8,
+        "strength": 0.8
+      },
+      "hire_cost_crystals": 150,
+      "hire_cost_gold": 120000,
+      "id": "ai_elion",
+      "kite_range": 300.0,
+      "name_ru": "Элион",
+      "preferred_range": 420.0,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "replicas": {
+        "ability": [
+          "Хор рассвета, звучи!"
+        ],
+        "battle_start": [
+          "Никто из наших не падёт."
+        ],
+        "hire": [
+          "Благодать идёт рядом с тобой."
+        ],
+        "idle": [
+          "Дыши глубже, наследник. Свет рядом."
+        ],
+        "low_hp": [
+          "Свет, укрой меня за спиной героя!"
+        ],
+        "victory": [
+          "Жизнь торжествует."
+        ]
+      },
+      "retreat_hp_pct": 0.4,
+      "role": "heal",
+      "role_ru": "Лечение",
+      "targeting": "nearest",
+      "title_ru": "Живая благодать",
+      "unlock_condition_ru": "Достичь 85 уровня и нанять за 120 000 золота и 150 кристаллов",
+      "unlock_level": 85
+    }
+  ],
+  "roles_ru": {
+    "control": "Контроль",
+    "damage": "Урон",
+    "heal": "Лечение",
+    "tank": "Танк"
+  },
+  "schema_version": 1,
+  "seed": 20261222,
+  "targeting_ru": {
+    "boss_first": "Сначала босс, иначе ближайший",
+    "nearest": "Ближайший враг",
+    "weakest": "Самый слабый враг (добивание)"
+  },
+  "version": "1.0.0"
+}

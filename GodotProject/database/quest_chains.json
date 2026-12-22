@@ -1,0 +1,860 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 35,
+  "chains": [
+    {
+      "id": "chain_story_dawn",
+      "name_ru": "Путь Наследника",
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "repeatable": false,
+      "description_ru": "Первая глава пути: от Деревни Рассвета до победы над Каменным хранителем.",
+      "quest_ids": [
+        "q_story_dawn_01",
+        "q_story_dawn_02",
+        "q_story_dawn_03",
+        "q_story_dawn_04",
+        "q_story_dawn_05",
+        "q_story_dawn_06"
+      ]
+    },
+    {
+      "id": "chain_story_world",
+      "name_ru": "Дорога через Этернию",
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "repeatable": false,
+      "description_ru": "Большая дорога героя через лес, столицу и Башню — к Сердцу Бездны.",
+      "quest_ids": [
+        "q_story_world_01",
+        "q_story_world_02",
+        "q_story_world_03",
+        "q_story_world_04",
+        "q_story_world_05"
+      ]
+    },
+    {
+      "id": "chain_daily",
+      "name_ru": "Ежедневные поручения гильдии",
+      "category": "daily",
+      "category_ru": "Ежедневная",
+      "repeatable": true,
+      "description_ru": "Работа гильдии героев на каждый день: охота, трофеи и сильные противники.",
+      "quest_ids": [
+        "q_daily_01",
+        "q_daily_02",
+        "q_daily_03",
+        "q_daily_04"
+      ]
+    },
+    {
+      "id": "chain_hunt",
+      "name_ru": "Охота на элиту",
+      "category": "hunt",
+      "category_ru": "Охота",
+      "repeatable": false,
+      "description_ru": "Путь охотника: от первой элитной твари до легенды Долины драконов.",
+      "quest_ids": [
+        "q_hunt_01",
+        "q_hunt_02",
+        "q_hunt_03",
+        "q_hunt_04"
+      ]
+    },
+    {
+      "id": "chain_dungeons",
+      "name_ru": "Глубины Этернии",
+      "category": "dungeon",
+      "category_ru": "Подземелья",
+      "repeatable": false,
+      "description_ru": "Спуск в подземелья Этернии — от катакомб первого рыцаря до владыки глубин.",
+      "quest_ids": [
+        "q_dungeon_01",
+        "q_dungeon_02",
+        "q_dungeon_03",
+        "q_dungeon_04"
+      ]
+    },
+    {
+      "id": "chain_tower",
+      "name_ru": "Восхождение по Башне Вечности",
+      "category": "tower",
+      "category_ru": "Башня",
+      "repeatable": false,
+      "description_ru": "Этаж за этажом вверх по Башне Вечности, к половине пути на вершину.",
+      "quest_ids": [
+        "q_tower_01",
+        "q_tower_02",
+        "q_tower_03",
+        "q_tower_04"
+      ]
+    },
+    {
+      "id": "chain_enhance",
+      "name_ru": "Искусство заточки",
+      "category": "enhance",
+      "category_ru": "Заточка",
+      "repeatable": false,
+      "description_ru": "От первой заточки у деревенского кузнеца до клинка легенд.",
+      "quest_ids": [
+        "q_enhance_01",
+        "q_enhance_02",
+        "q_enhance_03",
+        "q_enhance_04"
+      ]
+    },
+    {
+      "id": "chain_collection",
+      "name_ru": "Коллекционер трофеев",
+      "category": "collect",
+      "category_ru": "Коллекции",
+      "repeatable": false,
+      "description_ru": "Собирай трофеи с чудовищ и наполняй коллекцию, которой позавидует столица.",
+      "quest_ids": [
+        "q_collect_01",
+        "q_collect_02",
+        "q_collect_03",
+        "q_collect_04"
+      ]
+    }
+  ],
+  "data": [
+    {
+      "id": "q_story_dawn_01",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 1,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Первые шаги",
+      "description_ru": "Старейшина Мирон просит очистить окрестности Деревни Рассвета: победите 8 монстров.",
+      "npc_id": "npc_dawn_elder",
+      "objective_type": "kill",
+      "target_count": 8,
+      "target_id": "",
+      "target_ru": "Монстры у Деревни Рассвета",
+      "required_level": 1,
+      "rewards": {
+        "gold": 150,
+        "crystals": 5,
+        "xp": 200
+      },
+      "next_quest_id": "q_story_dawn_02"
+    },
+    {
+      "id": "q_story_dawn_02",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 2,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Трофеи для деревни",
+      "description_ru": "Охотница Лия собирает трофеи для деревни: добудьте 6 трофеев с монстров.",
+      "npc_id": "npc_dawn_hunter",
+      "objective_type": "collect",
+      "target_count": 6,
+      "target_id": "",
+      "target_ru": "Трофеи монстров",
+      "required_level": 3,
+      "rewards": {
+        "gold": 220,
+        "crystals": 5,
+        "xp": 350
+      },
+      "next_quest_id": "q_story_dawn_03"
+    },
+    {
+      "id": "q_story_dawn_03",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 3,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Золотые поля в безопасности",
+      "description_ru": "Волки и гоблины наводнили Золотые поля. Победите 15 монстров, чтобы крестьяне могли работать.",
+      "npc_id": "npc_dawn_hunter",
+      "objective_type": "kill",
+      "target_count": 15,
+      "target_id": "",
+      "target_ru": "Монстры Золотых полей",
+      "required_level": 5,
+      "rewards": {
+        "gold": 350,
+        "crystals": 8,
+        "xp": 600
+      },
+      "next_quest_id": "q_story_dawn_04"
+    },
+    {
+      "id": "q_story_dawn_04",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 4,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Клинок кузнеца",
+      "description_ru": "Бран Железнорук настаивает: заточите любое снаряжение до +1, прежде чем идти в руины.",
+      "npc_id": "npc_dawn_blacksmith",
+      "objective_type": "enhance",
+      "target_count": 1,
+      "target_id": "",
+      "target_ru": "Заточка до +1",
+      "required_level": 6,
+      "rewards": {
+        "gold": 400,
+        "crystals": 10,
+        "xp": 700
+      },
+      "next_quest_id": "q_story_dawn_05"
+    },
+    {
+      "id": "q_story_dawn_05",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 5,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Каменный хранитель",
+      "description_ru": "В Руинах первого рыцаря проснулся Каменный хранитель. Победите босса и докажите, что вы — Наследник.",
+      "npc_id": "npc_dawn_elder",
+      "objective_type": "boss",
+      "target_count": 1,
+      "target_id": "",
+      "target_ru": "Каменный хранитель",
+      "required_level": 8,
+      "rewards": {
+        "gold": 800,
+        "crystals": 20,
+        "xp": 1500
+      },
+      "next_quest_id": "q_story_dawn_06"
+    },
+    {
+      "id": "q_story_dawn_06",
+      "chain_id": "chain_story_dawn",
+      "chain_order": 6,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Наследник Рассвета",
+      "description_ru": "Достигните 10 уровня — и деревня признает в вас защитника Рассвета.",
+      "npc_id": "npc_dawn_elder",
+      "objective_type": "level",
+      "target_count": 10,
+      "target_id": "",
+      "target_ru": "Уровень героя",
+      "required_level": 8,
+      "rewards": {
+        "gold": 1000,
+        "crystals": 25,
+        "xp": 2000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_story_world_01",
+      "chain_id": "chain_story_world",
+      "chain_order": 1,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Дорога в Изумрудный лес",
+      "description_ru": "Сельва Древняя ждёт героя, достойного Храма древних духов: достигните 30 уровня.",
+      "npc_id": "npc_forest_mentor",
+      "objective_type": "level",
+      "target_count": 30,
+      "target_id": "",
+      "target_ru": "Уровень героя",
+      "required_level": 25,
+      "rewards": {
+        "gold": 3000,
+        "crystals": 30,
+        "xp": 8000
+      },
+      "next_quest_id": "q_story_world_02"
+    },
+    {
+      "id": "q_story_world_02",
+      "chain_id": "chain_story_world",
+      "chain_order": 2,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Тень над столицей",
+      "description_ru": "Капитан Родерик докладывает о сильных тварях у столицы: победите 3 боссов.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "boss",
+      "target_count": 3,
+      "target_id": "",
+      "target_ru": "Боссы у столицы",
+      "required_level": 45,
+      "rewards": {
+        "gold": 6000,
+        "crystals": 40,
+        "xp": 18000
+      },
+      "next_quest_id": "q_story_world_03"
+    },
+    {
+      "id": "q_story_world_03",
+      "chain_id": "chain_story_world",
+      "chain_order": 3,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Глубины крепости",
+      "description_ru": "Гильдии нужны разведданные из подземелий: пройдите 3 подземелья.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "dungeon",
+      "target_count": 3,
+      "target_id": "",
+      "target_ru": "Подземелья Этернии",
+      "required_level": 70,
+      "rewards": {
+        "gold": 9000,
+        "crystals": 50,
+        "xp": 30000
+      },
+      "next_quest_id": "q_story_world_04"
+    },
+    {
+      "id": "q_story_world_04",
+      "chain_id": "chain_story_world",
+      "chain_order": 4,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Восхождение к башне",
+      "description_ru": "Архимаг Тессарин изучает Башню Вечности: поднимитесь на 10 этаж.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "tower",
+      "target_count": 10,
+      "target_id": "",
+      "target_ru": "Этаж Башни Вечности",
+      "required_level": 70,
+      "rewards": {
+        "gold": 12000,
+        "crystals": 60,
+        "xp": 45000
+      },
+      "next_quest_id": "q_story_world_05"
+    },
+    {
+      "id": "q_story_world_05",
+      "chain_id": "chain_story_world",
+      "chain_order": 5,
+      "category": "story",
+      "category_ru": "Сюжетная",
+      "name_ru": "Сердце Бездны",
+      "description_ru": "Безликий Хранитель открывает правду: победите 5 боссов Проклятой долины и остановите Сердце Бездны.",
+      "npc_id": "npc_abyss_sage",
+      "objective_type": "boss",
+      "target_count": 5,
+      "target_id": "",
+      "target_ru": "Боссы Проклятой долины",
+      "required_level": 150,
+      "rewards": {
+        "gold": 40000,
+        "crystals": 150,
+        "xp": 160000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_daily_01",
+      "chain_id": "chain_daily",
+      "chain_order": 1,
+      "category": "daily",
+      "category_ru": "Ежедневная",
+      "name_ru": "Ежедневная охота",
+      "description_ru": "Гильдия платит за порядок на дорогах: победите сегодня 30 монстров.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "kill",
+      "target_count": 30,
+      "target_id": "",
+      "target_ru": "Монстры Этернии",
+      "required_level": 10,
+      "rewards": {
+        "gold": 800,
+        "crystals": 10,
+        "xp": 1500
+      },
+      "next_quest_id": "q_daily_02"
+    },
+    {
+      "id": "q_daily_02",
+      "chain_id": "chain_daily",
+      "chain_order": 2,
+      "category": "daily",
+      "category_ru": "Ежедневная",
+      "name_ru": "Сбор трофеев",
+      "description_ru": "Торговый дом скупает трофеи: добудьте сегодня 15 трофеев с монстров.",
+      "npc_id": "npc_capital_merchant",
+      "objective_type": "collect",
+      "target_count": 15,
+      "target_id": "",
+      "target_ru": "Трофеи монстров",
+      "required_level": 10,
+      "rewards": {
+        "gold": 900,
+        "crystals": 10,
+        "xp": 1600
+      },
+      "next_quest_id": "q_daily_03"
+    },
+    {
+      "id": "q_daily_03",
+      "chain_id": "chain_daily",
+      "chain_order": 3,
+      "category": "daily",
+      "category_ru": "Ежедневная",
+      "name_ru": "Сильный противник",
+      "description_ru": "Гильдии нужен герой для особых поручений: победите сегодня 2 боссов.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "boss",
+      "target_count": 2,
+      "target_id": "",
+      "target_ru": "Боссы",
+      "required_level": 15,
+      "rewards": {
+        "gold": 1500,
+        "crystals": 20,
+        "xp": 3000
+      },
+      "next_quest_id": "q_daily_04"
+    },
+    {
+      "id": "q_daily_04",
+      "chain_id": "chain_daily",
+      "chain_order": 4,
+      "category": "daily",
+      "category_ru": "Ежедневная",
+      "name_ru": "Зачистка окрестностей",
+      "description_ru": "Финальное поручение дня: победите 60 монстров и закройте дневной контракт гильдии.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "kill",
+      "target_count": 60,
+      "target_id": "",
+      "target_ru": "Монстры Этернии",
+      "required_level": 20,
+      "rewards": {
+        "gold": 2000,
+        "crystals": 30,
+        "xp": 4500
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_hunt_01",
+      "chain_id": "chain_hunt",
+      "chain_order": 1,
+      "category": "hunt",
+      "category_ru": "Охота",
+      "name_ru": "Первая элита",
+      "description_ru": "Лия Ветролова учит охоте на сильных тварей: победите первого босса.",
+      "npc_id": "npc_dawn_hunter",
+      "objective_type": "boss",
+      "target_count": 1,
+      "target_id": "",
+      "target_ru": "Босс",
+      "required_level": 8,
+      "rewards": {
+        "gold": 700,
+        "crystals": 15,
+        "xp": 1200
+      },
+      "next_quest_id": "q_hunt_02"
+    },
+    {
+      "id": "q_hunt_02",
+      "chain_id": "chain_hunt",
+      "chain_order": 2,
+      "category": "hunt",
+      "category_ru": "Охота",
+      "name_ru": "Охотник на чудовищ",
+      "description_ru": "Кайра Драконобор признаёт только дела: победите 5 боссов.",
+      "npc_id": "npc_dragon_hunter",
+      "objective_type": "boss",
+      "target_count": 5,
+      "target_id": "",
+      "target_ru": "Боссы",
+      "required_level": 40,
+      "rewards": {
+        "gold": 5000,
+        "crystals": 40,
+        "xp": 15000
+      },
+      "next_quest_id": "q_hunt_03"
+    },
+    {
+      "id": "q_hunt_03",
+      "chain_id": "chain_hunt",
+      "chain_order": 3,
+      "category": "hunt",
+      "category_ru": "Охота",
+      "name_ru": "Сотня побед",
+      "description_ru": "Порог настоящей славы охотника — 100 побед над монстрами.",
+      "npc_id": "npc_dragon_hunter",
+      "objective_type": "kill",
+      "target_count": 100,
+      "target_id": "",
+      "target_ru": "Монстры Этернии",
+      "required_level": 50,
+      "rewards": {
+        "gold": 7000,
+        "crystals": 50,
+        "xp": 22000
+      },
+      "next_quest_id": "q_hunt_04"
+    },
+    {
+      "id": "q_hunt_04",
+      "chain_id": "chain_hunt",
+      "chain_order": 4,
+      "category": "hunt",
+      "category_ru": "Охота",
+      "name_ru": "Легенда охоты",
+      "description_ru": "Победите 15 боссов, и Кайра назовёт вас легендой Долины драконов.",
+      "npc_id": "npc_dragon_hunter",
+      "objective_type": "boss",
+      "target_count": 15,
+      "target_id": "",
+      "target_ru": "Боссы",
+      "required_level": 90,
+      "rewards": {
+        "gold": 20000,
+        "crystals": 100,
+        "xp": 70000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_dungeon_01",
+      "chain_id": "chain_dungeons",
+      "chain_order": 1,
+      "category": "dungeon",
+      "category_ru": "Подземелья",
+      "name_ru": "Катакомбы первого рыцаря",
+      "description_ru": "Старейшина Мирон просит спуститься в Катакомбы первого рыцаря и пройти их полностью.",
+      "npc_id": "npc_dawn_elder",
+      "objective_type": "dungeon",
+      "target_count": 1,
+      "target_id": "dungeon_01_catacombs_first_knight",
+      "target_ru": "Катакомбы первого рыцаря",
+      "required_level": 25,
+      "rewards": {
+        "gold": 2500,
+        "crystals": 30,
+        "xp": 7000
+      },
+      "next_quest_id": "q_dungeon_02"
+    },
+    {
+      "id": "q_dungeon_02",
+      "chain_id": "chain_dungeons",
+      "chain_order": 2,
+      "category": "dungeon",
+      "category_ru": "Подземелья",
+      "name_ru": "Исследователь глубин",
+      "description_ru": "Гильдия составляет карту подземелий: пройдите 3 подземелья.",
+      "npc_id": "npc_capital_guildmaster",
+      "objective_type": "dungeon",
+      "target_count": 3,
+      "target_id": "",
+      "target_ru": "Подземелья Этернии",
+      "required_level": 40,
+      "rewards": {
+        "gold": 5000,
+        "crystals": 40,
+        "xp": 15000
+      },
+      "next_quest_id": "q_dungeon_03"
+    },
+    {
+      "id": "q_dungeon_03",
+      "chain_id": "chain_dungeons",
+      "chain_order": 3,
+      "category": "dungeon",
+      "category_ru": "Подземелья",
+      "name_ru": "Покоритель подземелий",
+      "description_ru": "Архимаг Тессарин собирает артефакты глубин: пройдите 7 подземелий.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "dungeon",
+      "target_count": 7,
+      "target_id": "",
+      "target_ru": "Подземелья Этернии",
+      "required_level": 70,
+      "rewards": {
+        "gold": 10000,
+        "crystals": 60,
+        "xp": 35000
+      },
+      "next_quest_id": "q_dungeon_04"
+    },
+    {
+      "id": "q_dungeon_04",
+      "chain_id": "chain_dungeons",
+      "chain_order": 4,
+      "category": "dungeon",
+      "category_ru": "Подземелья",
+      "name_ru": "Владыка глубин",
+      "description_ru": "Безликий Хранитель испытывает героя тьмой: пройдите 15 подземелий.",
+      "npc_id": "npc_abyss_sage",
+      "objective_type": "dungeon",
+      "target_count": 15,
+      "target_id": "",
+      "target_ru": "Подземелья Этернии",
+      "required_level": 120,
+      "rewards": {
+        "gold": 25000,
+        "crystals": 120,
+        "xp": 90000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_tower_01",
+      "chain_id": "chain_tower",
+      "chain_order": 1,
+      "category": "tower",
+      "category_ru": "Башня",
+      "name_ru": "Первые этажи",
+      "description_ru": "Башня Вечности открылась. Поднимитесь на 5 этаж, как просит архимаг Тессарин.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "tower",
+      "target_count": 5,
+      "target_id": "",
+      "target_ru": "Этаж Башни Вечности",
+      "required_level": 70,
+      "rewards": {
+        "gold": 8000,
+        "crystals": 50,
+        "xp": 25000
+      },
+      "next_quest_id": "q_tower_02"
+    },
+    {
+      "id": "q_tower_02",
+      "chain_id": "chain_tower",
+      "chain_order": 2,
+      "category": "tower",
+      "category_ru": "Башня",
+      "name_ru": "Страж десятого этажа",
+      "description_ru": "На 10 этаже Башни ждёт босс-страж. Поднимитесь и победите его.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "tower",
+      "target_count": 10,
+      "target_id": "",
+      "target_ru": "Этаж Башни Вечности",
+      "required_level": 75,
+      "rewards": {
+        "gold": 12000,
+        "crystals": 70,
+        "xp": 40000
+      },
+      "next_quest_id": "q_tower_03"
+    },
+    {
+      "id": "q_tower_03",
+      "chain_id": "chain_tower",
+      "chain_order": 3,
+      "category": "tower",
+      "category_ru": "Башня",
+      "name_ru": "Выше облаков",
+      "description_ru": "Безликий Хранитель следит за восхождением: достигните 25 этажа Башни.",
+      "npc_id": "npc_abyss_sage",
+      "objective_type": "tower",
+      "target_count": 25,
+      "target_id": "",
+      "target_ru": "Этаж Башни Вечности",
+      "required_level": 100,
+      "rewards": {
+        "gold": 20000,
+        "crystals": 100,
+        "xp": 75000
+      },
+      "next_quest_id": "q_tower_04"
+    },
+    {
+      "id": "q_tower_04",
+      "chain_id": "chain_tower",
+      "chain_order": 4,
+      "category": "tower",
+      "category_ru": "Башня",
+      "name_ru": "Полпути к вершине",
+      "description_ru": "Серафим Ауриэль встречает героев на полпути: достигните 50 этажа Башни Вечности.",
+      "npc_id": "npc_heavens_mentor",
+      "objective_type": "tower",
+      "target_count": 50,
+      "target_id": "",
+      "target_ru": "Этаж Башни Вечности",
+      "required_level": 140,
+      "rewards": {
+        "gold": 35000,
+        "crystals": 150,
+        "xp": 130000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_enhance_01",
+      "chain_id": "chain_enhance",
+      "chain_order": 1,
+      "category": "enhance",
+      "category_ru": "Заточка",
+      "name_ru": "Первая заточка",
+      "description_ru": "Бран Железнорук учит основам: заточите любое снаряжение до +1.",
+      "npc_id": "npc_dawn_blacksmith",
+      "objective_type": "enhance",
+      "target_count": 1,
+      "target_id": "",
+      "target_ru": "Заточка до +1",
+      "required_level": 5,
+      "rewards": {
+        "gold": 300,
+        "crystals": 5,
+        "xp": 500
+      },
+      "next_quest_id": "q_enhance_02"
+    },
+    {
+      "id": "q_enhance_02",
+      "chain_id": "chain_enhance",
+      "chain_order": 2,
+      "category": "enhance",
+      "category_ru": "Заточка",
+      "name_ru": "Остриё героя",
+      "description_ru": "Громм Пепельный куёт в пламени элементалей: заточите снаряжение до +5.",
+      "npc_id": "npc_ash_blacksmith",
+      "objective_type": "enhance",
+      "target_count": 5,
+      "target_id": "",
+      "target_ru": "Заточка до +5",
+      "required_level": 30,
+      "rewards": {
+        "gold": 3000,
+        "crystals": 30,
+        "xp": 9000
+      },
+      "next_quest_id": "q_enhance_03"
+    },
+    {
+      "id": "q_enhance_03",
+      "chain_id": "chain_enhance",
+      "chain_order": 3,
+      "category": "enhance",
+      "category_ru": "Заточка",
+      "name_ru": "Сияющий клинок",
+      "description_ru": "Архимаг Тессарин зачарует оружие, достойное того: заточите снаряжение до +10.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "enhance",
+      "target_count": 10,
+      "target_id": "",
+      "target_ru": "Заточка до +10",
+      "required_level": 60,
+      "rewards": {
+        "gold": 8000,
+        "crystals": 60,
+        "xp": 28000
+      },
+      "next_quest_id": "q_enhance_04"
+    },
+    {
+      "id": "q_enhance_04",
+      "chain_id": "chain_enhance",
+      "chain_order": 4,
+      "category": "enhance",
+      "category_ru": "Заточка",
+      "name_ru": "Клинок легенд",
+      "description_ru": "Заточка до +15 — удел легенд. Архимаг ждёт героя с таким оружием.",
+      "npc_id": "npc_capital_enchanter",
+      "objective_type": "enhance",
+      "target_count": 15,
+      "target_id": "",
+      "target_ru": "Заточка до +15",
+      "required_level": 100,
+      "rewards": {
+        "gold": 18000,
+        "crystals": 100,
+        "xp": 65000
+      },
+      "next_quest_id": ""
+    },
+    {
+      "id": "q_collect_01",
+      "chain_id": "chain_collection",
+      "chain_order": 1,
+      "category": "collect",
+      "category_ru": "Коллекции",
+      "name_ru": "Первые трофеи",
+      "description_ru": "Севрин Могильщик скупает трофеи для коллекции: добудьте 10 трофеев с монстров.",
+      "npc_id": "npc_swamp_collector",
+      "objective_type": "collect",
+      "target_count": 10,
+      "target_id": "",
+      "target_ru": "Трофеи монстров",
+      "required_level": 15,
+      "rewards": {
+        "gold": 1200,
+        "crystals": 15,
+        "xp": 2500
+      },
+      "next_quest_id": "q_collect_02"
+    },
+    {
+      "id": "q_collect_02",
+      "chain_id": "chain_collection",
+      "chain_order": 2,
+      "category": "collect",
+      "category_ru": "Коллекции",
+      "name_ru": "Коллекция Севрина",
+      "description_ru": "Коллекция растёт: добудьте ещё 25 трофеев для Севрина.",
+      "npc_id": "npc_swamp_collector",
+      "objective_type": "collect",
+      "target_count": 25,
+      "target_id": "",
+      "target_ru": "Трофеи монстров",
+      "required_level": 35,
+      "rewards": {
+        "gold": 3500,
+        "crystals": 30,
+        "xp": 10000
+      },
+      "next_quest_id": "q_collect_03"
+    },
+    {
+      "id": "q_collect_03",
+      "chain_id": "chain_collection",
+      "chain_order": 3,
+      "category": "collect",
+      "category_ru": "Коллекции",
+      "name_ru": "Редкие образцы",
+      "description_ru": "Снежане Ледяной нужны образцы для алхимии: добудьте 50 трофеев с монстров.",
+      "npc_id": "npc_frozen_alchemist",
+      "objective_type": "collect",
+      "target_count": 50,
+      "target_id": "",
+      "target_ru": "Образцы и трофеи",
+      "required_level": 70,
+      "rewards": {
+        "gold": 9000,
+        "crystals": 60,
+        "xp": 32000
+      },
+      "next_quest_id": "q_collect_04"
+    },
+    {
+      "id": "q_collect_04",
+      "chain_id": "chain_collection",
+      "chain_order": 4,
+      "category": "collect",
+      "category_ru": "Коллекции",
+      "name_ru": "Сокровищница трофеев",
+      "description_ru": "Госпожа Вельмира выставит вашу коллекцию в торговом доме: добудьте 100 трофеев.",
+      "npc_id": "npc_capital_merchant",
+      "objective_type": "collect",
+      "target_count": 100,
+      "target_id": "",
+      "target_ru": "Трофеи монстров",
+      "required_level": 110,
+      "rewards": {
+        "gold": 22000,
+        "crystals": 120,
+        "xp": 85000
+      },
+      "next_quest_id": ""
+    }
+  ]
+}

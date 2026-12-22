@@ -1,0 +1,739 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 24,
+  "unlock_level": 50,
+  "slots": [
+    {
+      "id": "rune_slot_1",
+      "name_ru": "Слот руны 1",
+      "unlock_level": 50
+    },
+    {
+      "id": "rune_slot_2",
+      "name_ru": "Слот руны 2",
+      "unlock_level": 65
+    },
+    {
+      "id": "rune_slot_3",
+      "name_ru": "Слот руны 3",
+      "unlock_level": 80
+    },
+    {
+      "id": "rune_slot_4",
+      "name_ru": "Слот руны 4",
+      "unlock_level": 100
+    },
+    {
+      "id": "rune_slot_5",
+      "name_ru": "Слот руны 5",
+      "unlock_level": 130
+    },
+    {
+      "id": "rune_slot_6",
+      "name_ru": "Слот руны 6",
+      "unlock_level": 170
+    }
+  ],
+  "set_bonuses": [
+    {
+      "count": 2,
+      "bonuses_pct": {
+        "atk_pct": 3.0,
+        "hp_pct": 3.0
+      },
+      "description_ru": "2 руны одной стихии: атака и HP +3%."
+    },
+    {
+      "count": 4,
+      "bonuses_pct": {
+        "atk_pct": 7.0,
+        "hp_pct": 7.0,
+        "crit_chance": 2.0
+      },
+      "description_ru": "4 руны одной стихии: атака и HP +7%, шанс крита +2% (суммируется с бонусом за 2)."
+    }
+  ],
+  "data": [
+    {
+      "id": "rune_fire_1",
+      "name_ru": "Руна искры",
+      "description_ru": "Руна стихии «Огонь» 1 круга: вставляется в любой слот рун.",
+      "element": "fire",
+      "element_ru": "Огонь",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "atk_pct": 4.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_06_flame_citadel_furnaces",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_fire_2",
+      "name_ru": "Руна пламени",
+      "description_ru": "Руна стихии «Огонь» 2 круга: вставляется в любой слот рун.",
+      "element": "fire",
+      "element_ru": "Огонь",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "atk_pct": 7.0,
+        "crit_damage": 3.0
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_06_flame_citadel_furnaces",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_fire_3",
+      "name_ru": "Руна инферно",
+      "description_ru": "Руна стихии «Огонь» 3 круга: вставляется в любой слот рун.",
+      "element": "fire",
+      "element_ru": "Огонь",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "atk_pct": 11.0,
+        "crit_damage": 6.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_06_flame_citadel_furnaces",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_fire_4",
+      "name_ru": "Руна сердца вулкана",
+      "description_ru": "Руна стихии «Огонь» 4 круга: вставляется в любой слот рун.",
+      "element": "fire",
+      "element_ru": "Огонь",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "atk_pct": 16.0,
+        "crit_damage": 10.0,
+        "boss_damage": 5.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_06_flame_citadel_furnaces",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_ice_1",
+      "name_ru": "Руна инея",
+      "description_ru": "Руна стихии «Лёд» 1 круга: вставляется в любой слот рун.",
+      "element": "ice",
+      "element_ru": "Лёд",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "def_pct": 4.0,
+        "hp_pct": 2.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_09_crystal_caves_depths",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_ice_2",
+      "name_ru": "Руна стужи",
+      "description_ru": "Руна стихии «Лёд» 2 круга: вставляется в любой слот рун.",
+      "element": "ice",
+      "element_ru": "Лёд",
+      "type": "utility",
+      "type_ru": "Польза",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "crit_chance": 1.5,
+        "cooldown_reduction": 2.0
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_09_crystal_caves_depths",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_ice_3",
+      "name_ru": "Руна вечной мерзлоты",
+      "description_ru": "Руна стихии «Лёд» 3 круга: вставляется в любой слот рун.",
+      "element": "ice",
+      "element_ru": "Лёд",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "def_pct": 10.0,
+        "hp_pct": 6.0,
+        "damage_reduction": 1.5
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_09_crystal_caves_depths",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_ice_4",
+      "name_ru": "Руна ледяного трона",
+      "description_ru": "Руна стихии «Лёд» 4 круга: вставляется в любой слот рун.",
+      "element": "ice",
+      "element_ru": "Лёд",
+      "type": "utility",
+      "type_ru": "Польза",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "crit_chance": 3.0,
+        "cooldown_reduction": 5.0,
+        "atk_pct": 8.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_09_crystal_caves_depths",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_lightning_1",
+      "name_ru": "Руна разряда",
+      "description_ru": "Руна стихии «Молния» 1 круга: вставляется в любой слот рун.",
+      "element": "lightning",
+      "element_ru": "Молния",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "attack_speed": 3.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_07_bone_caves_dragons",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_lightning_2",
+      "name_ru": "Руна грозы",
+      "description_ru": "Руна стихии «Молния» 2 круга: вставляется в любой слот рун.",
+      "element": "lightning",
+      "element_ru": "Молния",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "attack_speed": 5.0,
+        "crit_chance": 1.5
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_07_bone_caves_dragons",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_lightning_3",
+      "name_ru": "Руна шторма",
+      "description_ru": "Руна стихии «Молния» 3 круга: вставляется в любой слот рун.",
+      "element": "lightning",
+      "element_ru": "Молния",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "attack_speed": 8.0,
+        "crit_chance": 2.5,
+        "move_speed": 4.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_07_bone_caves_dragons",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_lightning_4",
+      "name_ru": "Руна гнева небес",
+      "description_ru": "Руна стихии «Молния» 4 круга: вставляется в любой слот рун.",
+      "element": "lightning",
+      "element_ru": "Молния",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "attack_speed": 12.0,
+        "crit_chance": 4.0,
+        "atk_pct": 10.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_07_bone_caves_dragons",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_light_1",
+      "name_ru": "Руна рассвета",
+      "description_ru": "Руна стихии «Свет» 1 круга: вставляется в любой слот рун.",
+      "element": "light",
+      "element_ru": "Свет",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "hp_pct": 4.0,
+        "healing_power": 3.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_01_catacombs_first_knight",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_light_2",
+      "name_ru": "Руна сияния",
+      "description_ru": "Руна стихии «Свет» 2 круга: вставляется в любой слот рун.",
+      "element": "light",
+      "element_ru": "Свет",
+      "type": "utility",
+      "type_ru": "Польза",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "xp_gain": 5.0,
+        "healing_power": 5.0
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_01_catacombs_first_knight",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_light_3",
+      "name_ru": "Руна серафима",
+      "description_ru": "Руна стихии «Свет» 3 круга: вставляется в любой слот рун.",
+      "element": "light",
+      "element_ru": "Свет",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "hp_pct": 10.0,
+        "healing_power": 10.0,
+        "damage_reduction": 1.5
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_01_catacombs_first_knight",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_light_4",
+      "name_ru": "Руна вечного света",
+      "description_ru": "Руна стихии «Свет» 4 круга: вставляется в любой слот рун.",
+      "element": "light",
+      "element_ru": "Свет",
+      "type": "utility",
+      "type_ru": "Польза",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "xp_gain": 12.0,
+        "atk_pct": 8.0,
+        "healing_power": 12.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_01_catacombs_first_knight",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_dark_1",
+      "name_ru": "Руна сумрака",
+      "description_ru": "Руна стихии «Тень» 1 круга: вставляется в любой слот рун.",
+      "element": "dark",
+      "element_ru": "Тень",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "lifesteal": 1.0,
+        "atk_pct": 2.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_08_rift_under_abyss_throne",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_dark_2",
+      "name_ru": "Руна пожирателя",
+      "description_ru": "Руна стихии «Тень» 2 круга: вставляется в любой слот рун.",
+      "element": "dark",
+      "element_ru": "Тень",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "lifesteal": 2.0,
+        "crit_damage": 4.0
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_08_rift_under_abyss_throne",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_dark_3",
+      "name_ru": "Руна бездны",
+      "description_ru": "Руна стихии «Тень» 3 круга: вставляется в любой слот рун.",
+      "element": "dark",
+      "element_ru": "Тень",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "lifesteal": 3.0,
+        "crit_damage": 8.0,
+        "atk_pct": 6.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_08_rift_under_abyss_throne",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_dark_4",
+      "name_ru": "Руна владыки тьмы",
+      "description_ru": "Руна стихии «Тень» 4 круга: вставляется в любой слот рун.",
+      "element": "dark",
+      "element_ru": "Тень",
+      "type": "attack",
+      "type_ru": "Атака",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "lifesteal": 5.0,
+        "crit_damage": 14.0,
+        "atk_pct": 10.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_08_rift_under_abyss_throne",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_earth_1",
+      "name_ru": "Руна камня",
+      "description_ru": "Руна стихии «Земля» 1 круга: вставляется в любой слот рун.",
+      "element": "earth",
+      "element_ru": "Земля",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 1,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "level_req": 50,
+      "bonuses_pct": {
+        "hp_pct": 5.0
+      },
+      "price": {
+        "gold": 20000,
+        "crystals": 0,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_02_roots_ancient_temple",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_earth_2",
+      "name_ru": "Руна гранита",
+      "description_ru": "Руна стихии «Земля» 2 круга: вставляется в любой слот рун.",
+      "element": "earth",
+      "element_ru": "Земля",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 2,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "level_req": 80,
+      "bonuses_pct": {
+        "hp_pct": 8.0,
+        "def_pct": 5.0
+      },
+      "price": {
+        "gold": 80000,
+        "crystals": 30,
+        "astral_shards": 0
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_02_roots_ancient_temple",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_earth_3",
+      "name_ru": "Руна горного хребта",
+      "description_ru": "Руна стихии «Земля» 3 круга: вставляется в любой слот рун.",
+      "element": "earth",
+      "element_ru": "Земля",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 3,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 120,
+      "bonuses_pct": {
+        "hp_pct": 13.0,
+        "def_pct": 9.0
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 120,
+        "astral_shards": 10
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_02_roots_ancient_temple",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    },
+    {
+      "id": "rune_earth_4",
+      "name_ru": "Руна сердца мира",
+      "description_ru": "Руна стихии «Земля» 4 круга: вставляется в любой слот рун.",
+      "element": "earth",
+      "element_ru": "Земля",
+      "type": "defense",
+      "type_ru": "Защита",
+      "tier": 4,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 170,
+      "bonuses_pct": {
+        "hp_pct": 20.0,
+        "def_pct": 14.0,
+        "damage_reduction": 2.5
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 300,
+        "astral_shards": 40
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_02_roots_ancient_temple",
+        "description_ru": "Выпадает в подземелье и продаётся у торговца рунами."
+      }
+    }
+  ]
+}

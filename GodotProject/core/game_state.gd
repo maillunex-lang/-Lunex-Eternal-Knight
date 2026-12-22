@@ -36,6 +36,7 @@ var dungeon_clears: Dictionary = {}
 var skill_levels: Array = [1, 1, 1, 1, 1]
 var mount_index: int = -1
 var owned_mounts: Array = []
+var systems_state: Dictionary = {}  # P12/P14/P18/P19: квесты, ИИ-герои, таланты/руны, коллекции
 
 func xp_for_level(lv: int) -> int:
 	return int(80.0 * pow(float(lv), 1.55)) + lv * 40
@@ -121,7 +122,7 @@ func to_dict() -> Dictionary:
 		"wing_index": wing_index, "pet_index": pet_index,
 		"owned_wings": owned_wings, "owned_pets": owned_pets,
 		"tower_floor": tower_floor, "dungeon_clears": dungeon_clears, "skill_levels": skill_levels, "mount_index": mount_index, "owned_mounts": owned_mounts,
-		"enhance": enhance, "fail_stacks": fail_stacks,
+		"enhance": enhance, "fail_stacks": fail_stacks, "systems_state": systems_state,
 	}
 
 func from_dict(d: Dictionary) -> void:
@@ -141,6 +142,7 @@ func from_dict(d: Dictionary) -> void:
 	tower_floor = int(d.get("tower_floor", 1)); dungeon_clears = d.get("dungeon_clears", {})
 	skill_levels = d.get("skill_levels", [1, 1, 1, 1, 1])
 	mount_index = int(d.get("mount_index", -1)); owned_mounts = d.get("owned_mounts", [])
+	systems_state = d.get("systems_state", {})
 
 func save_game() -> bool:
 	last_seen_unix = int(Time.get_unix_time_from_system())

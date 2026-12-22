@@ -5,6 +5,9 @@ extends Node2D
 
 const GameStateScript := preload("res://core/game_state.gd")
 const CombatScript := preload("res://gameplay/combat.gd")
+const QuestsScript := preload("res://gameplay/quests.gd")
+const TalentsScript := preload("res://gameplay/talents.gd")
+const AiHeroesScript := preload("res://gameplay/ai_heroes.gd")
 
 const WORLD_SIZE := Vector2(2048, 2048)
 const CLASS_DEFS := [
@@ -76,6 +79,20 @@ const SKILL_DEFS := [
 	{"name": "Огненный взрыв", "icon": 3, "cd": 7.0, "mult": 2.3, "vfx": 2, "radius": 220.0},
 	{"name": "Ледяная нова", "icon": 4, "cd": 10.0, "mult": 1.8, "vfx": 6, "radius": 280.0},
 ]
+# P07: умения и VFX по классам (название, иконка, VFX, радиус, эффект).
+const CLASS_SKILLS := {
+	"paladin": [["Удар света",0,0,0.0,""],["Щит веры",1,3,-1.0,"shield"],["Крылья рассвета",2,4,260.0,""],["Священный взрыв",3,2,220.0,""],["Ледяная печать",4,6,280.0,"stun"]],
+	"berserk": [["Кровавый размах",0,2,0.0,""],["Ярость титана",1,2,-1.0,"shield"],["Землетрясение",2,7,280.0,""],["Огненный вихрь",3,2,240.0,""],["Раскол земли",4,7,300.0,"stun"]],
+	"assassin": [["Теневой удар",0,5,0.0,""],["Дымовая завеса",1,5,-1.0,"shield"],["Веер кинжалов",2,5,260.0,""],["Ядовитый взрыв",3,6,220.0,""],["Парализующий яд",4,6,260.0,"stun"]],
+	"ranger": [["Меткий выстрел",0,4,0.0,""],["Природный щит",1,3,-1.0,"shield"],["Град стрел",2,4,300.0,""],["Взрывная стрела",3,2,220.0,""],["Ледяная ловушка",4,6,280.0,"stun"]],
+	"elemental_mage": [["Огненная стрела",0,2,0.0,""],["Каменная кожа",1,7,-1.0,"shield"],["Цепная молния",2,1,300.0,""],["Метеорит",3,2,260.0,""],["Ледяная нова",4,6,300.0,"stun"]],
+	"necromancer": [["Стрела смерти",0,5,0.0,""],["Костяной щит",1,3,-1.0,"shield"],["Взрыв трупа",2,6,280.0,""],["Чумной взрыв",3,6,240.0,""],["Хватка могилы",4,5,280.0,"stun"]],
+	"priest": [["Кара небес",0,0,0.0,""],["Щит веры",1,3,-1.0,"shield"],["Священный дождь",2,0,300.0,""],["Очищающее пламя",3,2,220.0,""],["Печать молчания",4,0,280.0,"stun"]],
+	"dragon_knight": [["Удар копья",0,2,0.0,""],["Драконья чешуя",1,2,-1.0,"shield"],["Огненное дыхание",2,2,300.0,""],["Падение дракона",3,7,260.0,""],["Рёв дракона",4,2,300.0,"stun"]],
+	"blade_dancer": [["Ветровой разрез",0,4,0.0,""],["Танец уклонения",1,4,-1.0,"shield"],["Вихрь клинков",2,4,280.0,""],["Штормовой взрыв",3,1,220.0,""],["Громовой удар",4,1,280.0,"stun"]],
+	"astral_mage": [["Астральный луч",0,1,0.0,""],["Гравитационный щит",1,5,-1.0,"shield"],["Звёздный дождь",2,0,300.0,""],["Сверхновая",3,1,260.0,""],["Чёрная дыра",4,5,300.0,"stun"]],
+}
+const CLASS_ULT_VFX := {"paladin":0,"berserk":2,"assassin":5,"ranger":4,"elemental_mage":2,"necromancer":5,"priest":0,"dragon_knight":2,"blade_dancer":1,"astral_mage":1}
 const QUESTS := [
 	{"text": "Победите монстров у Деревни Рассвета", "need": 8},
 	{"text": "Очистите Золотые поля", "need": 12},
@@ -150,6 +167,12 @@ var mode_wave := 0
 var mode_waves_total := 0
 var mode_kills_needed := 0
 var window_buttons: VBoxContainer
+var quests_sys: RefCounted
+var talents_db: Dictionary = {}
+var talents_state: Dictionary = {}
+var ai_db: Array = []
+var ai_state: Dictionary = {"owned": {}, "active": []}
+var allies: Array = []
 
 func _ready() -> void:
 	rng.randomize()
@@ -161,6 +184,7 @@ func _ready() -> void:
 	_load_textures()
 	_load_database()
 	var had_save: bool = state.load_game()
+	_init_systems()
 	_build_audio()
 	_build_title(had_save)
 	if "--screenshot" in args or OS.has_feature("editor"):
@@ -183,6 +207,11 @@ func _ready() -> void:
 	for a in args:
 		if a.begins_with("--screenshot") and a != "--screenshot-title":
 			_start_world()
+			for w in args:
+				if w.begins_with("--window="):
+					_open_window(w.trim_prefix("--window="))
+				if w == "--allies-demo":
+					_demo_allies()
 			if "--dungeon" in args:
 				_enter_dungeon(0)
 			await get_tree().create_timer(1.6).timeout
@@ -209,6 +238,10 @@ func _load_textures() -> void:
 		names.append("wing_%d" % i)
 		names.append("pet_%d" % i)
 		names.append("mount_%d" % i)
+	for n in ["hero","bag","skills","wings","pet","mount","map","dungeon","quest","talents","runes","collections","allies","growth","settings","boss","gold","crystal","weapon","armor","helmet","boots","ring","amulet","potion","enhance","dismantle","auto","ult","exp","shard","essence"]:
+		names.append("ui_" + n)
+	for n in ["hero","bag","skills","wings","pet","mount","map","dungeon","quest","talents","runes","collections","allies","growth","settings","boss","gold","crystal","weapon","armor","helmet","boots","ring","amulet","potion","enhance","dismantle","auto","ult","exp","shard","essence"]:
+		names.append("ui_" + n)
 	for c in CLASS_DEFS:
 		names.append("portrait_" + str(c["id"]))
 		for f in 5:
@@ -219,7 +252,7 @@ func _load_textures() -> void:
 			textures[n] = load(path)
 
 func _load_database() -> void:
-	for n in ["classes", "skills", "regions", "monsters", "items", "quests", "companions", "progression", "dungeons"]:
+	for n in ["classes", "skills", "regions", "monsters", "items", "quests", "companions", "progression", "dungeons", "npcs", "quest_chains", "talents", "runes", "artifacts", "collections", "ai_heroes"]:
 		var path := "res://database/%s.json" % n
 		if FileAccess.file_exists(path):
 			var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
@@ -339,6 +372,18 @@ func _class_def() -> Dictionary:
 			return c
 	return CLASS_DEFS[0]
 
+func _skill_def(i: int) -> Dictionary:
+	var base: Dictionary = SKILL_DEFS[i].duplicate()
+	var rows: Array = CLASS_SKILLS.get(state.class_id, [])
+	if i < rows.size():
+		var r: Array = rows[i]
+		base["name"] = r[0]
+		base["icon"] = r[1]
+		base["vfx"] = r[2]
+		base["radius"] = r[3]
+		base["effect"] = r[4]
+	return base
+
 func _recalc_stats() -> void:
 	var primary: Dictionary = _class_def()["primary"].duplicate()
 	for k in primary:
@@ -358,6 +403,8 @@ func _recalc_stats() -> void:
 		hero_stats["hp"] = float(hero_stats["hp"]) * (1.0 + float(PET_DEFS[state.pet_index]["hp_pct"]))
 	if state.mount_index >= 0:
 		hero_stats["move_speed"] = float(hero_stats["move_speed"]) * (1.0 + float(MOUNT_DEFS[state.mount_index]["speed_pct"]))
+	if not talents_db.is_empty():
+		hero_stats = TalentsScript.apply_bonuses_to_stats(hero_stats, TalentsScript.total_bonuses(talents_db, talents_state))
 
 func _start_world() -> void:
 	if in_world:
@@ -370,6 +417,7 @@ func _start_world() -> void:
 	hero_mp = float(hero_stats["mp"])
 	_build_world()
 	_build_hud()
+	_spawn_allies()
 	_play_music("music_world")
 	# AFK-награда за время отсутствия.
 	var now := int(Time.get_unix_time_from_system())
@@ -543,13 +591,15 @@ func _build_hud() -> void:
 	side.position = Vector2(18, 330)
 	side.add_theme_constant_override("separation", 12)
 	hud.add_child(side)
-	for item in [["🧙", "hero"], ["🎒", "bag"], ["✨", "skills"], ["🪽", "hero"], ["🐾", "hero"], ["🐎", "hero"], ["🗺", "map"], ["🏰", "dungeons"]]:
-		var sb := _button(str(item[0]), 40)
+	for item in [["hero", "hero"], ["bag", "bag"], ["skills", "skills"], ["quest", "quests"], ["allies", "allies"], ["talents", "talents"], ["map", "map"], ["dungeon", "dungeons"]]:
+		var sb := TextureButton.new()
+		sb.texture_normal = _tex("ui_" + str(item[0]))
 		sb.custom_minimum_size = Vector2(104, 104)
-		sb.add_theme_stylebox_override("normal", _style(Color(0.07, 0.08, 0.16, 0.88), Color(0.9, 0.72, 0.35, 0.95), 52))
+		sb.ignore_texture_size = true
+		sb.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_COVERED
 		sb.pressed.connect(_open_window.bind(str(item[1])))
 		side.add_child(sb)
-	var boss_button := _button("👹\nБОСС", 30)
+	var boss_button := _button("БОСС", 30)
 	boss_button.custom_minimum_size = Vector2(150, 150)
 	boss_button.set_anchors_preset(Control.PRESET_CENTER_RIGHT)
 	boss_button.position = Vector2(-178, -320)
@@ -572,7 +622,7 @@ func _build_hud() -> void:
 	hud.add_child(skills)
 	for i in SKILL_DEFS.size():
 		var b := TextureButton.new()
-		b.texture_normal = _tex("icon_%d" % int(SKILL_DEFS[i]["icon"]))
+		b.texture_normal = _tex("icon_%d" % int(_skill_def(i)["icon"]))
 		b.custom_minimum_size = Vector2(132, 132)
 		b.ignore_texture_size = true
 		b.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_COVERED
@@ -596,8 +646,8 @@ func _build_hud() -> void:
 	menu.alignment = BoxContainer.ALIGNMENT_CENTER
 	menu.add_theme_constant_override("separation", 10)
 	hud.add_child(menu)
-	for item in [["Герой", "hero"], ["Сумка", "bag"], ["Умения", "skills"], ["Карта", "map"], ["Данжи", "dungeons"], ["Развитие", "growth"], ["Настр.", "settings"]]:
-		var b := _button(str(item[0]), 28)
+	for item in [["Герой", "hero", "hero"], ["Сумка", "bag", "bag"], ["Задания", "quests", "quest"], ["Союзники", "allies", "allies"], ["Таланты", "talents", "talents"], ["Развитие", "growth", "growth"], ["Настр.", "settings", "settings"]]:
+		var b := _button(str(item[0]), 24)
 		b.custom_minimum_size = Vector2(146, 84)
 		b.pressed.connect(_open_window.bind(str(item[1])))
 		menu.add_child(b)
@@ -652,14 +702,22 @@ func _build_hud() -> void:
 func _refresh_hud() -> void:
 	if not in_world or info_label == null:
 		return
-	info_label.text = "%s · %s · ур. %d · БМ %d\n🪙 %d   💎 %d" % [
+	info_label.text = "%s · %s · ур. %d · БМ %d\nЗолото %d · Кристаллы %d" % [
 		state.hero_name, _class_def()["name"], state.level,
 		CombatScript.battle_power(hero_stats), state.gold, state.crystals]
 	hp_bar.value = 100.0 * hero_hp / maxf(1.0, float(hero_stats["hp"]))
 	mp_bar.value = 100.0 * hero_mp / maxf(1.0, float(hero_stats["mp"]))
 	xp_bar.value = 100.0 * float(state.xp) / float(state.xp_for_level(state.level))
-	var q: Dictionary = QUESTS[mini(state.quest_index, QUESTS.size() - 1)]
-	quest_label.text = "📜 %s  %d/%d" % [q["text"], state.quest_progress, int(q["need"])]
+	var qtext := ""
+	if quests_sys and quests_sys.is_loaded():
+		var act: Array = quests_sys.active_quests()
+		if not act.is_empty():
+			var v: Dictionary = quests_sys.quest_view(str(act[0].get("id", "")))
+			qtext = "Задание: %s  %d/%d" % [str(v.get("name_ru", v.get("name", "задание"))), int(v.get("progress", 0)), int(v.get("target_count", 1))]
+	if qtext.is_empty():
+		var q: Dictionary = QUESTS[mini(state.quest_index, QUESTS.size() - 1)]
+		qtext = "Задание: %s  %d/%d" % [q["text"], state.quest_progress, int(q["need"])]
+	quest_label.text = qtext
 	auto_button.text = "AUTO ✓" if state.auto_battle else "AUTO"
 	ult_button.text = "УЛЬТА\n%d%%" % int(ult_energy)
 	if ult_energy >= 100.0:
@@ -747,6 +805,7 @@ func _process(delta: float) -> void:
 	hero_hp = minf(float(hero_stats["hp"]), hero_hp + float(hero_stats["hp_regen"]) * delta * 0.4)
 	_update_target()
 	_update_hero(delta)
+	_update_allies(delta)
 	_update_monsters(delta)
 	if camera:
 		var target_pos := hero_pos + Vector2(0, -120)
@@ -876,6 +935,7 @@ func _kill_monster(m: Dictionary) -> void:
 	var xp_gain := int((26 + lvl * 12) * (10.0 if boss else 1.0) * reward_mult)
 	var levels: int = state.add_rewards(gold_gain, 5 if boss else 0, xp_gain)
 	state.kills += 1
+	_system_event_kill(boss)
 	_damage_number(m["node"].position + Vector2(0, -360), "+%d 🪙" % gold_gain, false, Color(1, 0.85, 0.4))
 	_fly_coin(m["node"].position)
 	_spawn_vfx(0 if boss else 4, m["node"].position, 0.7 if boss else 0.45)
@@ -928,6 +988,9 @@ func _maybe_drop(boss: bool) -> void:
 		"hp": int((20 + state.level * 9) * (1.0 + ri * 0.5)),
 	}
 	state.inventory.append(item)
+	if quests_sys and quests_sys.is_loaded():
+		quests_sys.on_collect(1, str(item.get("slot", "")))
+		_claim_ready_quests()
 	_toast("🎁 Добыча: %s (атака +%d)" % [item["name"], int(item["atk"])])
 	# AUTO-экипировка, если лучше текущего.
 	var cur: Dictionary = state.equipment.get(slot_name, {})
@@ -990,7 +1053,7 @@ func _monster_attack(m: Dictionary) -> void:
 func _cast_skill(i: int) -> void:
 	if not in_world or cinematic or float(skill_cds[i]) > 0.0 or hero_mp < 18.0:
 		return
-	var def: Dictionary = SKILL_DEFS[i]
+	var def: Dictionary = _skill_def(i)
 	skill_cds[i] = float(def["cd"])
 	hero_mp -= 18.0
 	hero_anim = "cast"
@@ -999,11 +1062,11 @@ func _cast_skill(i: int) -> void:
 	_play_tone(520.0 + i * 70.0, 0.16)
 	if float(def["radius"]) < 0.0:
 		shield_until = elapsed + 4.0
-		_spawn_vfx(int(def["vfx"]), hero_pos, 0.75)
-		_toast("🛡 Щит веры")
+		_spawn_vfx(int(def["vfx"]), hero_pos, 0.75, _class_def()["tint"])
+		_toast("🛡 " + str(def["name"]))
 		return
 	var center: Vector2 = target["node"].position if not target.is_empty() else hero_pos + Vector2(facing * 240, 0)
-	_spawn_vfx(int(def["vfx"]), center, 0.8)
+	_spawn_vfx(int(def["vfx"]), center, 0.8, _class_def()["tint"])
 	shake = maxf(shake, 7.0)
 	for m in monsters.duplicate():
 		if bool(m["dead"]):
@@ -1015,7 +1078,7 @@ func _cast_skill(i: int) -> void:
 		var mstats := {"phys_def": 3.0 + float(m["level"]), "mag_def": 3.0, "evasion": 0.0,
 			"block_chance": 0.0, "block_power": 0.4, "damage_reduction": 0.0}
 		var r: Dictionary = CombatScript.strike(hero_stats, mstats, float(def["mult"]) * (1.0 + 0.15 * float(int(state.skill_levels[i]) - 1)), true, rng)
-		if i == 4:
+		if str(def.get("effect", "")) == "stun":
 			m["stun"] = 2.2
 			var mm := m["node"].material as ShaderMaterial
 			if mm:
@@ -1046,8 +1109,10 @@ func _cast_ult() -> void:
 	Engine.time_scale = 0.35
 	await get_tree().create_timer(0.45, true, false, true).timeout
 	Engine.time_scale = 1.0
-	_spawn_vfx(1, hero_pos + Vector2(facing * 260, -60), 0.95)
-	_spawn_vfx(0, hero_pos + Vector2(facing * 260, 0), 0.8)
+	var ult_vfx: int = int(CLASS_ULT_VFX.get(state.class_id, 1))
+	_spawn_vfx(ult_vfx, hero_pos + Vector2(facing * 260, -60), 0.95, _class_def()["tint"])
+	_spawn_vfx(0, hero_pos + Vector2(facing * 260, 0), 0.8, _class_def()["tint"])
+	_spawn_vfx(ult_vfx, hero_pos + Vector2(facing * 120, -40), 0.7, _class_def()["tint"])
 	shake = 20.0
 	_play_tone(98.0, 0.6)
 	for m in monsters.duplicate():
@@ -1069,7 +1134,7 @@ func _cast_ult() -> void:
 	cinematic = false
 	hero_anim = "idle"
 
-func _spawn_vfx(idx: int, pos: Vector2, scl: float) -> void:
+func _spawn_vfx(idx: int, pos: Vector2, scl: float, tint: Color = Color(1, 1, 1)) -> void:
 	var s := Sprite2D.new()
 	s.texture = _tex("vfx_%d" % idx)
 	s.position = pos + Vector2(0, -140)
@@ -1079,7 +1144,7 @@ func _spawn_vfx(idx: int, pos: Vector2, scl: float) -> void:
 	mat.blend_mode = CanvasItemMaterial.BLEND_MODE_ADD
 	s.material = mat
 	fx_root.add_child(s)
-	s.modulate.a = 0.0
+	s.modulate = Color(tint.r, tint.g, tint.b, 0.0)
 	var tw := create_tween()
 	tw.set_parallel(true)
 	tw.tween_property(s, "modulate:a", 1.0, 0.1)
@@ -1100,7 +1165,7 @@ func _spawn_vfx(idx: int, pos: Vector2, scl: float) -> void:
 	p.gravity = Vector2(0, 260)
 	p.scale_amount_min = 3.0
 	p.scale_amount_max = 7.0
-	p.color = Color(1, 0.85, 0.45)
+	p.color = tint
 	p.z_index = 610
 	fx_root.add_child(p)
 	p.emitting = true
@@ -1229,7 +1294,7 @@ func _open_window(kind: String) -> void:
 		"skills":
 			window_title.text = "Умения"
 			for i in SKILL_DEFS.size():
-				lines.append("• %s — перезарядка %d с" % [SKILL_DEFS[i]["name"], int(SKILL_DEFS[i]["cd"])])
+				lines.append("• %s — перезарядка %d с" % [_skill_def(i)["name"], int(_skill_def(i)["cd"])])
 			lines.append("• Ульта — энергия 100%%, кинематографичная")
 			var skills_db: Variant = db.get("skills", null)
 			if skills_db is Dictionary:
@@ -1274,8 +1339,57 @@ func _open_window(kind: String) -> void:
 					_enhance_slot.bind(slot_name))
 			for i in SKILL_DEFS.size():
 				var lv: int = int(state.skill_levels[i])
-				_window_button("✨ %s ур. %d → %d (🪙 %d)" % [SKILL_DEFS[i]["name"], lv, lv + 1, 200 * lv * lv],
+				_window_button("✨ %s ур. %d → %d (🪙 %d)" % [_skill_def(i)["name"], lv, lv + 1, 200 * lv * lv],
 					_upgrade_skill.bind(i))
+		"quests":
+			window_title.text = "Задания и NPC"
+			if quests_sys and quests_sys.is_loaded():
+				for v in quests_sys.active_quests().slice(0, 6):
+					lines.append("• [b]%s[/b] (%s) %d/%d\n  %s" % [v.get("name_ru",""), v.get("npc_name_ru",""), int(v.get("progress",0)), int(v.get("target_count",1)), v.get("description_ru","")])
+				for v in quests_sys.available_quests().slice(0, 4):
+					lines.append("○ %s — доступно у %s" % [v.get("name_ru",""), v.get("npc_name_ru","")])
+				_window_button("Принять все доступные задания", func() -> void:
+					quests_sys.accept_all_available()
+					_open_window("quests"))
+				_window_button("Сдать готовые задания", func() -> void:
+					_claim_ready_quests()
+					_open_window("quests"))
+			else:
+				lines.append("База заданий недоступна")
+		"talents":
+			window_title.text = "Таланты · Руны · Коллекции"
+			var pts: int = TalentsScript.available_talent_points(talents_state, state.level)
+			lines.append("Очков талантов свободно: %d (открытие с ур. 20, руны с 50, артефакты с 80)" % pts)
+			for t in TalentsScript.talent_list(talents_db).slice(0, 12):
+				var tid := str(t.get("id",""))
+				var rank: int = TalentsScript.talent_rank(talents_state, tid)
+				_window_button("%s · ранг %d/%d" % [t.get("name_ru", tid), rank, int(t.get("max_rank",1))],
+					_invest_talent.bind(tid))
+			lines.append("\nРуны в коллекции: %d · Артефактов: %d" % [talents_state.get("owned_runes",{}).size(), talents_state.get("owned_artifacts",[]).size()])
+			for c in TalentsScript.all_collections_progress(talents_db, talents_state).slice(0, 6):
+				lines.append("• %s: %d/%d" % [c.get("name_ru",""), int(c.get("progress_current",0)), int(c.get("progress_target",1))])
+			_window_button("Забрать награды коллекций", func() -> void:
+				var r: Dictionary = TalentsScript.claim_all_rewards(talents_db, talents_state)
+				state.add_rewards(int(r.get("gold",0)), int(r.get("crystals",0)), int(r.get("xp",0)))
+				_toast("Награды коллекций получены")
+				_recalc_stats()
+				_open_window("talents"))
+		"allies":
+			window_title.text = "Союзники (ИИ-герои)"
+			lines.append("Вклад отряда в мощь: +%d · в строю до 2 героев" % AiHeroesScript.party_power(ai_db, ai_state))
+			for h in ai_db:
+				var hid := str(h.get("id",""))
+				if AiHeroesScript.is_owned(ai_state, hid):
+					var lv: int = AiHeroesScript.hero_level(ai_state, hid)
+					var in_party: bool = AiHeroesScript.active_ids(ai_state).has(hid)
+					_window_button("%s · ур. %d%s — улучшить" % [h.get("name_ru",hid), lv, " · в строю" if in_party else ""],
+						_upgrade_ally.bind(hid))
+					if not in_party:
+						_window_button("  В строй: %s" % h.get("name_ru",hid), _ally_to_party.bind(hid))
+				else:
+					var chk: Dictionary = AiHeroesScript.hire_check(h, ai_state, state.level, state.gold, state.crystals)
+					_window_button("Нанять %s (%s) · ур. %d+ · золото %d%s" % [h.get("name_ru",hid), h.get("role_ru", h.get("role","")), int(chk.get("unlock_level",1)), int(chk.get("cost_gold",0)), "" if bool(chk.get("allowed",false)) else " · " + str(chk.get("reason_ru",""))],
+						_hire_ally.bind(hid))
 		"auto":
 			window_title.text = "AUTO и AFK"
 			lines.append("AUTO-бой: %s" % ("включён" if state.auto_battle else "выключен"))
@@ -1287,12 +1401,12 @@ func _open_window(kind: String) -> void:
 			lines.append("Графика: Mobile Vulkan, HD-2.5D")
 			lines.append("Язык: русский · Офлайн · Без рекламы и доната")
 			lines.append("Сохранение: автоматически каждые 30 секунд, 3 слота")
-			lines.append("Версия: 0.2.0 (разработка P00–P24, чекпоинт 003)")
+			lines.append("Версия: 0.3.0 (разработка P00–P24, чекпоинт 004)")
 	window_text.text = "\n".join(lines)
 
 
 func _cp() -> int:
-	return CombatScript.battle_power(hero_stats)
+	return CombatScript.battle_power(hero_stats) + AiHeroesScript.party_power(ai_db, ai_state)
 
 func _auto_equip_best() -> void:
 	var before := _cp()
@@ -1326,6 +1440,10 @@ func _dismantle_junk() -> void:
 func _enhance_slot(slot_name: String) -> void:
 	var before := _cp()
 	if state.try_enhance(slot_name, rng):
+		if quests_sys and quests_sys.is_loaded():
+			quests_sys.on_enhance(true, int(state.enhance[slot_name]))
+			_claim_ready_quests()
+		TalentsScript.record_event(talents_db, talents_state, "enhance_success_total", 1)
 		_recalc_stats()
 		_spawn_vfx(3, hero_pos, 0.7)
 		_toast("🔨 %s +%d · мощь %d → %d" % [slot_name, int(state.enhance[slot_name]), before, _cp()])
@@ -1340,7 +1458,7 @@ func _upgrade_skill(i: int) -> void:
 		_toast("Не хватает золота 🪙 %d" % (200 * lv * lv))
 		return
 	state.skill_levels[i] = lv + 1
-	_toast("✨ %s — уровень %d" % [SKILL_DEFS[i]["name"], lv + 1])
+	_toast("✨ %s — уровень %d" % [_skill_def(i)["name"], lv + 1])
 	_open_window("growth")
 	state.save_game()
 
@@ -1435,6 +1553,10 @@ func _on_mode_kill(boss: bool) -> void:
 			var crystals_gain: int = 15 + state.region_index * 10
 			state.add_rewards(0, crystals_gain, 0)
 			state.dungeon_clears[str(state.region_index)] = int(state.dungeon_clears.get(str(state.region_index), 0)) + 1
+			if quests_sys and quests_sys.is_loaded():
+				quests_sys.on_dungeon_clear(str(state.region_index))
+				_claim_ready_quests()
+			TalentsScript.record_event(talents_db, talents_state, "dungeon_clears_total", 1)
 			_toast("🏆 Данж пройден! +%d 💎" % crystals_gain)
 			_exit_mode()
 		else:
@@ -1444,6 +1566,10 @@ func _on_mode_kill(boss: bool) -> void:
 	elif mode == "tower":
 		state.add_rewards(0, 5 + state.tower_floor, 0)
 		_toast("🗼 Этаж %d пройден! +%d 💎" % [state.tower_floor, 5 + state.tower_floor])
+		if quests_sys and quests_sys.is_loaded():
+			quests_sys.on_tower_floor(state.tower_floor)
+			_claim_ready_quests()
+		TalentsScript.record_event(talents_db, talents_state, "tower_highest_floor", state.tower_floor)
 		state.tower_floor += 1
 		_exit_mode()
 
@@ -1564,6 +1690,220 @@ func _play_tone(freq: float, duration: float) -> void:
 	audio_player.stream = stream
 	audio_player.play()
 
+# --- P12/P14/P18/P19: системы менеджера героя ---
+func _read_db_text(n: String) -> String:
+	var path := "res://database/%s.json" % n
+	return FileAccess.get_file_as_string(path) if FileAccess.file_exists(path) else ""
+
+func _init_systems() -> void:
+	quests_sys = QuestsScript.new()
+	quests_sys.load_from_files()
+	quests_sys.player_level = state.level
+	talents_db = TalentsScript.parse_databases(_read_db_text("talents"), _read_db_text("runes"), _read_db_text("artifacts"), _read_db_text("collections"))
+	ai_db = AiHeroesScript.parse_database(_read_db_text("ai_heroes"))
+	var saved: Dictionary = state.systems_state
+	if saved.has("quests"):
+		quests_sys.from_dict(saved["quests"])
+	talents_state = TalentsScript.from_save_dict(saved.get("talents", {}), talents_db)
+	ai_state = AiHeroesScript.deserialize_state(ai_db, saved.get("ai_heroes", {}))
+	quests_sys.reset_daily_if_needed(Time.get_date_string_from_system())
+	quests_sys.accept_all_available()
+	quests_sys.on_level(state.level)
+
+func _save_all() -> void:
+	state.systems_state = {
+		"quests": quests_sys.to_dict() if quests_sys else {},
+		"talents": TalentsScript.to_save_dict(talents_state),
+		"ai_heroes": AiHeroesScript.serialize_state(ai_state),
+	}
+	state.save_game()
+
+func _claim_ready_quests() -> void:
+	if not quests_sys or not quests_sys.is_loaded():
+		return
+	for r in quests_sys.claim_all_ready():
+		state.add_rewards(int(r.get("gold", 0)), int(r.get("crystals", 0)), int(r.get("xp", 0)))
+		_toast("Задание выполнено! +%d золота" % int(r.get("gold", 0)))
+	quests_sys.accept_all_available()
+
+func _system_event_kill(boss: bool) -> void:
+	if quests_sys and quests_sys.is_loaded():
+		quests_sys.on_kill(1)
+		if boss:
+			quests_sys.on_boss(1)
+		quests_sys.player_level = state.level
+		quests_sys.on_level(state.level)
+		_claim_ready_quests()
+	TalentsScript.record_event(talents_db, talents_state, "kills_total", 1)
+
+func _invest_talent(tid: String) -> void:
+	var r: Dictionary = TalentsScript.invest_talent(talents_db, talents_state, tid, state.level)
+	_toast("Талант вложен" if bool(r.get("ok", false)) else str(r.get("reason_ru", "Нельзя вложить")))
+	_recalc_stats()
+	_save_all()
+	_open_window("talents")
+
+func _hire_ally(hid: String) -> void:
+	var r: Dictionary = AiHeroesScript.hire(ai_db, ai_state, hid, state.level, state.gold, state.crystals)
+	if bool(r.get("ok", false)):
+		state.gold -= int(r.get("gold_spent", 0))
+		state.crystals -= int(r.get("crystals_spent", 0))
+		ai_state = r["state"]
+		_spawn_allies()
+		_toast("Союзник нанят!")
+	else:
+		_toast(str(r.get("reason_ru", "Нельзя нанять")))
+	_save_all()
+	_open_window("allies")
+
+func _upgrade_ally(hid: String) -> void:
+	var r: Dictionary = AiHeroesScript.upgrade(ai_db, ai_state, hid, state.level, state.gold)
+	if bool(r.get("ok", false)):
+		state.gold -= int(r.get("gold_spent", 0))
+		ai_state = r["state"]
+		_spawn_allies()
+		_toast("Союзник улучшен")
+	else:
+		_toast(str(r.get("reason_ru", "Нельзя улучшить")))
+	_save_all()
+	_open_window("allies")
+
+func _ally_to_party(hid: String) -> void:
+	var active: Array = AiHeroesScript.active_ids(ai_state)
+	var slot := 0 if active.size() < 1 else 1
+	var r: Dictionary = AiHeroesScript.set_active(ai_state, hid, slot)
+	if bool(r.get("ok", true)):
+		ai_state = r.get("state", ai_state)
+	_spawn_allies()
+	_save_all()
+	_open_window("allies")
+
+func _demo_allies() -> void:
+	state.level = maxi(state.level, 30)
+	state.gold += 100000
+	for hid in ["ai_rein", "ai_mira"]:
+		var r: Dictionary = AiHeroesScript.hire(ai_db, ai_state, hid, state.level, state.gold, state.crystals)
+		if bool(r.get("ok", false)):
+			ai_state = r["state"]
+	_spawn_allies()
+
+func _spawn_allies() -> void:
+	for a in allies:
+		for key in ["node", "shadow", "bar", "label"]:
+			if is_instance_valid(a.get(key)):
+				a[key].queue_free()
+	allies.clear()
+	if not in_world or world_root == null:
+		return
+	var slot := 0
+	for hid in AiHeroesScript.active_ids(ai_state):
+		var hero: Dictionary = AiHeroesScript.find_hero(ai_db, str(hid))
+		if hero.is_empty():
+			continue
+		var lv: int = AiHeroesScript.hero_level(ai_state, str(hid))
+		var node := Sprite2D.new()
+		node.texture = _tex("class_%s_0" % str(hero.get("class_id", "ranger")))
+		node.scale = Vector2.ONE * 0.46
+		node.offset = Vector2(0, -210)
+		node.position = hero_pos + AiHeroesScript.formation_offset(slot, facing)
+		world_root.add_child(node)
+		var shadow := _make_shadow(60.0)
+		shadow.position = node.position
+		world_root.add_child(shadow)
+		var bar := ProgressBar.new()
+		bar.min_value = 0; bar.max_value = 100; bar.value = 100
+		bar.custom_minimum_size = Vector2(140, 14)
+		bar.size = bar.custom_minimum_size
+		bar.show_percentage = false
+		bar.add_theme_stylebox_override("background", _style(Color(0.05,0.05,0.1,0.8), Color(0.3,0.7,0.3), 6))
+		bar.add_theme_stylebox_override("fill", _style(Color(0.3,0.85,0.4), Color(0.3,0.85,0.4), 6))
+		bar.z_index = 400
+		world_root.add_child(bar)
+		var label := _label("%s · %d" % [hero.get("name_ru", hid), lv], 26, Color(0.85, 1, 0.85))
+		label.z_index = 400
+		world_root.add_child(label)
+		allies.append({"hero": hero, "level": lv, "slot": slot, "node": node, "shadow": shadow,
+			"bar": bar, "label": label, "runtime": AiHeroesScript.make_runtime(hero, lv),
+			"stats": AiHeroesScript.derived_stats(hero, lv), "frame_t": 0.0})
+		slot += 1
+
+func _update_allies(delta: float) -> void:
+	if allies.is_empty():
+		return
+	var allies_data: Array = [{"pos": hero_pos, "hp": hero_hp, "max_hp": float(hero_stats.get("hp", 1)), "dead": false}]
+	for a in allies:
+		allies_data.append({"pos": a["node"].position, "hp": float(a["runtime"].get("hp", 1)),
+			"max_hp": float(a["runtime"].get("max_hp", 1)), "dead": bool(a["runtime"].get("dead", false))})
+	var enemies: Array = []
+	for m in monsters:
+		enemies.append({"pos": m["node"].position, "hp": float(m["hp"]), "max_hp": float(m["max_hp"]),
+			"boss": bool(m["boss"]), "dead": bool(m["dead"])})
+	for idx in allies.size():
+		var a: Dictionary = allies[idx]
+		var hero: Dictionary = a["hero"]
+		var runtime: Dictionary = a["runtime"]
+		var was_dead: bool = bool(runtime.get("dead", false))
+		AiHeroesScript.tick_runtime(hero, runtime, delta)
+		if was_dead and not bool(runtime.get("dead", false)):
+			a["node"].position = hero_pos + AiHeroesScript.formation_offset(int(a["slot"]), facing)
+			a["node"].visible = true
+		var d: Dictionary = AiHeroesScript.decide(hero, int(a["level"]), runtime,
+			a["node"].position, hero_pos, allies_data, enemies, int(a["slot"]), facing)
+		var action := str(d.get("action", "idle"))
+		var node: Sprite2D = a["node"]
+		if action in ["follow", "move_to", "retreat"]:
+			var dest: Vector2 = d.get("move_to", node.position)
+			var speed := float(a["stats"].get("move_speed", 220.0))
+			node.position = node.position.move_toward(dest, speed * delta).clamp(Vector2(140, 300), WORLD_SIZE - Vector2(140, 140))
+			a["frame_t"] = float(a["frame_t"]) + delta
+			var fr := 1 + int(a["frame_t"] * 6.0) % 2
+			node.texture = _tex("class_%s_%d" % [str(hero.get("class_id","ranger")), fr])
+		elif action == "attack" and float(runtime.get("atk_cd", 0.0)) <= 0.0:
+			var ti := int(d.get("target_index", -1))
+			if ti >= 0 and ti < monsters.size() and not bool(monsters[ti]["dead"]):
+				node.texture = _tex("class_%s_3" % str(hero.get("class_id","ranger")))
+				var mstats := {"phys_def": 3.0 + float(monsters[ti]["level"]) * 1.1, "mag_def": 3.0,
+					"evasion": 0.03, "block_chance": 0.05, "block_power": 0.4, "damage_reduction": 0.0}
+				var magic: bool = float(a["stats"].get("mag_atk", 0)) > float(a["stats"].get("phys_atk", 0))
+				var r: Dictionary = CombatScript.strike(a["stats"], mstats, 1.0, magic, rng)
+				_damage_monster(monsters[ti], int(r["damage"]), bool(r["crit"]))
+				runtime["atk_cd"] = float(a["stats"].get("atk_interval", 1.2))
+		elif action in ["cast_ability", "heal"]:
+			node.texture = _tex("class_%s_4" % str(hero.get("class_id","ranger")))
+			var amt: Dictionary = d.get("ability_amount", {})
+			var amount := int(amt.get("amount", 0))
+			var radius := float(amt.get("radius", 0.0))
+			if action == "heal":
+				hero_hp = minf(float(hero_stats["hp"]), hero_hp + amount)
+				_damage_number(hero_pos + Vector2(0, -320), "+%d" % amount, false, Color(0.5, 1, 0.6))
+				_spawn_vfx(3, hero_pos, 0.6, Color(0.6, 1, 0.7))
+			else:
+				var ti2 := int(d.get("target_index", -1))
+				var center: Vector2 = monsters[ti2]["node"].position if ti2 >= 0 and ti2 < monsters.size() else node.position
+				_spawn_vfx(2, center, 0.65, Color(0.8, 0.9, 1))
+				for m in monsters.duplicate():
+					if bool(m["dead"]):
+						continue
+					if radius > 0.0 and m["node"].position.distance_to(center) > radius:
+						continue
+					if radius <= 0.0 and (ti2 < 0 or m != monsters[ti2]):
+						continue
+					if float(amt.get("duration_sec", 0.0)) > 0.0:
+						m["stun"] = maxf(float(m["stun"]), float(amt["duration_sec"]))
+					_damage_monster(m, amount, false)
+			var ability: Dictionary = hero.get("ability", {})
+			runtime["ability_cd"] = float(ability.get("cooldown_sec", 10.0))
+			_toast("%s: %s" % [hero.get("name_ru","Союзник"), ability.get("name_ru", "умение")])
+		else:
+			node.texture = _tex("class_%s_0" % str(hero.get("class_id","ranger")))
+		node.scale.x = absf(node.scale.x) * (1.0 if facing >= 0 else -1.0)
+		a["shadow"].position = node.position
+		a["bar"].position = node.position + Vector2(-70, -330)
+		a["bar"].value = 100.0 * float(runtime.get("hp", 1)) / maxf(1.0, float(runtime.get("max_hp", 1)))
+		a["label"].position = node.position + Vector2(-90, -375)
+		node.visible = not bool(runtime.get("dead", false))
+
+
 func _run_autotest() -> void:
 	var failures: Array = []
 	# Бой.
@@ -1610,7 +1950,14 @@ func _run_autotest() -> void:
 		failures.append("load")
 	# Базы контента.
 	_load_database()
-	for n in ["classes", "skills", "regions", "monsters"]:
+	_init_systems()
+	if not quests_sys.is_loaded():
+		failures.append("quests db")
+	if TalentsScript.talent_list(talents_db).size() < 24:
+		failures.append("talents db")
+	if ai_db.size() < 8:
+		failures.append("ai heroes db")
+	for n in ["classes", "skills", "regions", "monsters", "npcs", "quest_chains", "talents", "runes", "artifacts", "collections", "ai_heroes"]:
 		if not db.has(n):
 			failures.append("db missing " + n)
 	if failures.is_empty():

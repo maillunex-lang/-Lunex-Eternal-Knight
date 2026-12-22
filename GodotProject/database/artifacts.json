@@ -1,0 +1,361 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 10,
+  "unlock_level": 80,
+  "equipped_slots": 1,
+  "upgrade": {
+    "max_level": 10,
+    "passive_bonus_per_level_pct": 10.0,
+    "active_value_per_level_pct": 5.0,
+    "cost_astral_shards_per_level": 15,
+    "description_ru": "Уровень артефакта 1..10: пассивный бонус +10% от базового за уровень сверх первого, значение активного эффекта +5%; цена уровня — 15 астральных осколков × текущий уровень."
+  },
+  "data": [
+    {
+      "id": "artifact_dawn_heart",
+      "name_ru": "Сердце Рассвета",
+      "description_ru": "Артефакт редкости «Легендарная»: пассивный бонус и активный эффект «Вспышка рассвета».",
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 80,
+      "passive_bonuses_pct": {
+        "hp_pct": 8.0,
+        "healing_power": 10.0
+      },
+      "active": {
+        "id": "artifact_dawn_heart_active",
+        "name_ru": "Вспышка рассвета",
+        "description_ru": "Лечит 30% максимального HP.",
+        "cooldown_sec": 90,
+        "duration_sec": 0,
+        "effect": {
+          "kind": "heal_pct_max_hp",
+          "value": 30.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 200,
+        "astral_shards": 20
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_01_catacombs_first_knight",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_dragon_eye",
+      "name_ru": "Глаз дракона",
+      "description_ru": "Артефакт редкости «Мифическая»: пассивный бонус и активный эффект «Дыхание дракона».",
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 90,
+      "passive_bonuses_pct": {
+        "atk_pct": 10.0,
+        "crit_chance": 3.0
+      },
+      "active": {
+        "id": "artifact_dragon_eye_active",
+        "name_ru": "Дыхание дракона",
+        "description_ru": "Урон 450% от средней атаки по площади.",
+        "cooldown_sec": 75,
+        "duration_sec": 0,
+        "effect": {
+          "kind": "damage_burst_pct_atk",
+          "value": 450.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 350,
+        "astral_shards": 50
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_07_bone_caves_dragons",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_frozen_crown",
+      "name_ru": "Ледяная корона",
+      "description_ru": "Артефакт редкости «Легендарная»: пассивный бонус и активный эффект «Ледяной щит».",
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 80,
+      "passive_bonuses_pct": {
+        "def_pct": 10.0,
+        "cooldown_reduction": 5.0
+      },
+      "active": {
+        "id": "artifact_frozen_crown_active",
+        "name_ru": "Ледяной щит",
+        "description_ru": "Щит на 25% максимального HP на 10 секунд.",
+        "cooldown_sec": 100,
+        "duration_sec": 10,
+        "effect": {
+          "kind": "shield_pct_max_hp",
+          "value": 25.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 200,
+        "astral_shards": 20
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_09_crystal_caves_depths",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_storm_orb",
+      "name_ru": "Сфера шторма",
+      "description_ru": "Артефакт редкости «Мифическая»: пассивный бонус и активный эффект «Гроза».",
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 100,
+      "passive_bonuses_pct": {
+        "attack_speed": 10.0,
+        "crit_damage": 12.0
+      },
+      "active": {
+        "id": "artifact_storm_orb_active",
+        "name_ru": "Гроза",
+        "description_ru": "Скорость атаки +40% на 12 секунд.",
+        "cooldown_sec": 90,
+        "duration_sec": 12,
+        "effect": {
+          "kind": "attack_speed_buff_pct",
+          "value": 40.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 350,
+        "astral_shards": 50
+      },
+      "source": {
+        "kind": "tower",
+        "ref_id": "tower_eternity",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_abyss_chalice",
+      "name_ru": "Чаша бездны",
+      "description_ru": "Артефакт редкости «Божественная»: пассивный бонус и активный эффект «Пир тьмы».",
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "level_req": 120,
+      "passive_bonuses_pct": {
+        "lifesteal": 4.0,
+        "atk_pct": 8.0
+      },
+      "active": {
+        "id": "artifact_abyss_chalice_active",
+        "name_ru": "Пир тьмы",
+        "description_ru": "Вампиризм +15% на 10 секунд.",
+        "cooldown_sec": 110,
+        "duration_sec": 10,
+        "effect": {
+          "kind": "lifesteal_buff_pct",
+          "value": 15.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 500,
+        "astral_shards": 90
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_08_rift_under_abyss_throne",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_sun_scarab",
+      "name_ru": "Солнечный скарабей",
+      "description_ru": "Артефакт редкости «Легендарная»: пассивный бонус и активный эффект «Золотой дождь».",
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "level_req": 80,
+      "passive_bonuses_pct": {
+        "gold_gain": 15.0,
+        "drop_rate": 8.0
+      },
+      "active": {
+        "id": "artifact_sun_scarab_active",
+        "name_ru": "Золотой дождь",
+        "description_ru": "Мгновенно даёт золото в размере 200 базовых наград за монстра уровня героя.",
+        "cooldown_sec": 180,
+        "duration_sec": 0,
+        "effect": {
+          "kind": "gold_burst",
+          "value": 200.0
+        }
+      },
+      "price": {
+        "gold": 500000,
+        "crystals": 0,
+        "astral_shards": 20
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_05_sand_king_tomb_labyrinth",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_sage_codex",
+      "name_ru": "Кодекс мудреца",
+      "description_ru": "Артефакт редкости «Мифическая»: пассивный бонус и активный эффект «Прозрение».",
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "level_req": 90,
+      "passive_bonuses_pct": {
+        "xp_gain": 15.0,
+        "cooldown_reduction": 8.0
+      },
+      "active": {
+        "id": "artifact_sage_codex_active",
+        "name_ru": "Прозрение",
+        "description_ru": "Сбрасывает перезарядку всех умений.",
+        "cooldown_sec": 150,
+        "duration_sec": 0,
+        "effect": {
+          "kind": "cooldown_reset",
+          "value": 100.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 350,
+        "astral_shards": 50
+      },
+      "source": {
+        "kind": "tower",
+        "ref_id": "tower_eternity",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_titan_core",
+      "name_ru": "Ядро титана",
+      "description_ru": "Артефакт редкости «Божественная»: пассивный бонус и активный эффект «Несокрушимость».",
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "level_req": 130,
+      "passive_bonuses_pct": {
+        "hp_pct": 15.0,
+        "def_pct": 12.0,
+        "damage_reduction": 3.0
+      },
+      "active": {
+        "id": "artifact_titan_core_active",
+        "name_ru": "Несокрушимость",
+        "description_ru": "Неуязвимость на 5 секунд.",
+        "cooldown_sec": 140,
+        "duration_sec": 5,
+        "effect": {
+          "kind": "invulnerable_sec",
+          "value": 5.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 500,
+        "astral_shards": 90
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_04_traitors_fortress_depths",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_phoenix_feather",
+      "name_ru": "Перо феникса",
+      "description_ru": "Артефакт редкости «Древняя»: пассивный бонус и активный эффект «Возрождение».",
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "level_req": 150,
+      "passive_bonuses_pct": {
+        "hp_pct": 10.0,
+        "hp_regen_pct": 25.0
+      },
+      "active": {
+        "id": "artifact_phoenix_feather_active",
+        "name_ru": "Возрождение",
+        "description_ru": "При смерти воскрешает с 50% HP (пассивный активный эффект, перезарядка 300 с).",
+        "cooldown_sec": 300,
+        "duration_sec": 0,
+        "effect": {
+          "kind": "revive_pct_max_hp",
+          "value": 50.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 700,
+        "astral_shards": 140
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_06_flame_citadel_furnaces",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    },
+    {
+      "id": "artifact_eternity_hourglass",
+      "name_ru": "Песочные часы Вечности",
+      "description_ru": "Артефакт редкости «Вечная»: пассивный бонус и активный эффект «Остановка времени».",
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "level_req": 180,
+      "passive_bonuses_pct": {
+        "atk_pct": 12.0,
+        "hp_pct": 12.0,
+        "crit_chance": 4.0,
+        "gold_gain": 10.0,
+        "xp_gain": 10.0
+      },
+      "active": {
+        "id": "artifact_eternity_hourglass_active",
+        "name_ru": "Остановка времени",
+        "description_ru": "Атака +50% и шанс крита +20% на 10 секунд.",
+        "cooldown_sec": 160,
+        "duration_sec": 10,
+        "effect": {
+          "kind": "atk_crit_buff_pct",
+          "value": 50.0
+        }
+      },
+      "price": {
+        "gold": 0,
+        "crystals": 1000,
+        "astral_shards": 250
+      },
+      "source": {
+        "kind": "dungeon",
+        "ref_id": "dungeon_10_immortality_temple_halls",
+        "description_ru": "Награда за первое прохождение и редкая добыча."
+      }
+    }
+  ]
+}

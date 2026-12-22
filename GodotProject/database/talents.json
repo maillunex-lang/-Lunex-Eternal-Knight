@@ -1,0 +1,613 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 27,
+  "unlock_level": 20,
+  "points_rule": {
+    "first_point_level": 20,
+    "levels_per_point": 2,
+    "description_ru": "1 очко талантов на уровне 20 и далее каждые 2 уровня: очки = max(0, (уровень - 18) / 2) с округлением вниз."
+  },
+  "respec": {
+    "base_cost_gold": 1000,
+    "cost_gold_per_spent_point": 100,
+    "description_ru": "Сброс всех талантов за золото: 1000 + 100 за каждое вложенное очко."
+  },
+  "branches": [
+    {
+      "id": "power",
+      "name_ru": "Сила"
+    },
+    {
+      "id": "survival",
+      "name_ru": "Выживание"
+    },
+    {
+      "id": "fortune",
+      "name_ru": "Удача"
+    }
+  ],
+  "data": [
+    {
+      "id": "talent_power_keen_edge",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 1,
+      "name_ru": "Острое лезвие",
+      "description_ru": "Атака +2% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "atk_pct": 2.0
+      },
+      "level_req": 20,
+      "requires": null,
+      "position": {
+        "column": 1,
+        "row": 0
+      }
+    },
+    {
+      "id": "talent_power_precise_strikes",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 2,
+      "name_ru": "Точные удары",
+      "description_ru": "Шанс крита +0,6% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "crit_chance": 0.6
+      },
+      "level_req": 35,
+      "requires": {
+        "talent_id": "talent_power_keen_edge",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 1
+      }
+    },
+    {
+      "id": "talent_power_heavy_blows",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 3,
+      "name_ru": "Тяжёлые удары",
+      "description_ru": "Атака +1,5% и урон крита +2% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "atk_pct": 1.5,
+        "crit_damage": 2.0
+      },
+      "level_req": 30,
+      "requires": {
+        "talent_id": "talent_power_keen_edge",
+        "rank": 5
+      },
+      "position": {
+        "column": 0,
+        "row": 2
+      }
+    },
+    {
+      "id": "talent_power_battle_fury",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 4,
+      "name_ru": "Боевая ярость",
+      "description_ru": "Скорость атаки +2% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "attack_speed": 2.0
+      },
+      "level_req": 40,
+      "requires": {
+        "talent_id": "talent_power_heavy_blows",
+        "rank": 3
+      },
+      "position": {
+        "column": 0,
+        "row": 3
+      }
+    },
+    {
+      "id": "talent_power_executioner",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 5,
+      "name_ru": "Палач",
+      "description_ru": "Урон крита +4% и урон по боссам +2% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "crit_damage": 4.0,
+        "boss_damage": 2.0
+      },
+      "level_req": 60,
+      "requires": {
+        "talent_id": "talent_power_precise_strikes",
+        "rank": 5
+      },
+      "position": {
+        "column": 2,
+        "row": 4
+      }
+    },
+    {
+      "id": "talent_power_elemental_mastery",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 6,
+      "name_ru": "Стихийное мастерство",
+      "description_ru": "Атака +1,2% и сокращение перезарядки +1% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "atk_pct": 1.2,
+        "cooldown_reduction": 1.0
+      },
+      "level_req": 70,
+      "requires": {
+        "talent_id": "talent_power_battle_fury",
+        "rank": 3
+      },
+      "position": {
+        "column": 0,
+        "row": 5
+      }
+    },
+    {
+      "id": "talent_power_berserk_heart",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 7,
+      "name_ru": "Сердце берсерка",
+      "description_ru": "Атака +3% и вампиризм +0,4% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "atk_pct": 3.0,
+        "lifesteal": 0.4
+      },
+      "level_req": 80,
+      "requires": {
+        "talent_id": "talent_power_heavy_blows",
+        "rank": 5
+      },
+      "position": {
+        "column": 1,
+        "row": 6
+      }
+    },
+    {
+      "id": "talent_power_titan_strength",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 8,
+      "name_ru": "Сила титана",
+      "description_ru": "Атака +4% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "atk_pct": 4.0
+      },
+      "level_req": 120,
+      "requires": {
+        "talent_id": "talent_power_berserk_heart",
+        "rank": 3
+      },
+      "position": {
+        "column": 1,
+        "row": 7
+      }
+    },
+    {
+      "id": "talent_power_eternal_blade",
+      "branch": "power",
+      "branch_ru": "Сила",
+      "tier": 9,
+      "name_ru": "Вечный клинок",
+      "description_ru": "Атака +15%, шанс крита +3%, урон крита +10%.",
+      "max_rank": 1,
+      "bonus_per_rank": {
+        "atk_pct": 15.0,
+        "crit_chance": 3.0,
+        "crit_damage": 10.0
+      },
+      "level_req": 200,
+      "requires": {
+        "talent_id": "talent_power_titan_strength",
+        "rank": 5
+      },
+      "position": {
+        "column": 1,
+        "row": 8
+      }
+    },
+    {
+      "id": "talent_survival_tough_skin",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 1,
+      "name_ru": "Толстая кожа",
+      "description_ru": "HP +2,5% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "hp_pct": 2.5
+      },
+      "level_req": 20,
+      "requires": null,
+      "position": {
+        "column": 1,
+        "row": 0
+      }
+    },
+    {
+      "id": "talent_survival_regeneration",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 2,
+      "name_ru": "Регенерация",
+      "description_ru": "Восстановление HP +6% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "hp_regen_pct": 6.0
+      },
+      "level_req": 40,
+      "requires": {
+        "talent_id": "talent_survival_tough_skin",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 1
+      }
+    },
+    {
+      "id": "talent_survival_iron_will",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 3,
+      "name_ru": "Железная воля",
+      "description_ru": "Защита +2,5% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "def_pct": 2.5
+      },
+      "level_req": 30,
+      "requires": {
+        "talent_id": "talent_survival_tough_skin",
+        "rank": 5
+      },
+      "position": {
+        "column": 0,
+        "row": 2
+      }
+    },
+    {
+      "id": "talent_survival_shield_mastery",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 4,
+      "name_ru": "Мастерство щита",
+      "description_ru": "Снижение урона +0,8% и защита +1% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "damage_reduction": 0.8,
+        "def_pct": 1.0
+      },
+      "level_req": 60,
+      "requires": {
+        "talent_id": "talent_survival_iron_will",
+        "rank": 5
+      },
+      "position": {
+        "column": 0,
+        "row": 3
+      }
+    },
+    {
+      "id": "talent_survival_second_wind",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 5,
+      "name_ru": "Второе дыхание",
+      "description_ru": "HP +3% и сила лечения +3% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "hp_pct": 3.0,
+        "healing_power": 3.0
+      },
+      "level_req": 70,
+      "requires": {
+        "talent_id": "talent_survival_regeneration",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 4
+      }
+    },
+    {
+      "id": "talent_survival_stone_blood",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 6,
+      "name_ru": "Каменная кровь",
+      "description_ru": "HP +2% и защита +2% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "hp_pct": 2.0,
+        "def_pct": 2.0
+      },
+      "level_req": 90,
+      "requires": {
+        "talent_id": "talent_survival_shield_mastery",
+        "rank": 3
+      },
+      "position": {
+        "column": 0,
+        "row": 5
+      }
+    },
+    {
+      "id": "talent_survival_phoenix_heart",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 7,
+      "name_ru": "Сердце феникса",
+      "description_ru": "HP +5% и снижение урона +1% за ранг.",
+      "max_rank": 3,
+      "bonus_per_rank": {
+        "hp_pct": 5.0,
+        "damage_reduction": 1.0
+      },
+      "level_req": 120,
+      "requires": {
+        "talent_id": "talent_survival_second_wind",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 6
+      }
+    },
+    {
+      "id": "talent_survival_immortal_flesh",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 8,
+      "name_ru": "Бессмертная плоть",
+      "description_ru": "HP +4% и вампиризм +0,5% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "hp_pct": 4.0,
+        "lifesteal": 0.5
+      },
+      "level_req": 160,
+      "requires": {
+        "talent_id": "talent_survival_stone_blood",
+        "rank": 5
+      },
+      "position": {
+        "column": 1,
+        "row": 7
+      }
+    },
+    {
+      "id": "talent_survival_eternal_guardian",
+      "branch": "survival",
+      "branch_ru": "Выживание",
+      "tier": 9,
+      "name_ru": "Вечный страж",
+      "description_ru": "HP +15%, защита +10%, снижение урона +3%.",
+      "max_rank": 1,
+      "bonus_per_rank": {
+        "hp_pct": 15.0,
+        "def_pct": 10.0,
+        "damage_reduction": 3.0
+      },
+      "level_req": 220,
+      "requires": {
+        "talent_id": "talent_survival_immortal_flesh",
+        "rank": 5
+      },
+      "position": {
+        "column": 1,
+        "row": 8
+      }
+    },
+    {
+      "id": "talent_fortune_treasure_hunter",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 1,
+      "name_ru": "Охотник за сокровищами",
+      "description_ru": "Золото +3% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "gold_gain": 3.0
+      },
+      "level_req": 20,
+      "requires": null,
+      "position": {
+        "column": 1,
+        "row": 0
+      }
+    },
+    {
+      "id": "talent_fortune_fast_learner",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 2,
+      "name_ru": "Быстрый ученик",
+      "description_ru": "Опыт +3% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "xp_gain": 3.0
+      },
+      "level_req": 25,
+      "requires": {
+        "talent_id": "talent_fortune_treasure_hunter",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 1
+      }
+    },
+    {
+      "id": "talent_fortune_lucky_find",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 3,
+      "name_ru": "Счастливая находка",
+      "description_ru": "Шанс добычи +2% за ранг.",
+      "max_rank": 10,
+      "bonus_per_rank": {
+        "drop_rate": 2.0
+      },
+      "level_req": 40,
+      "requires": {
+        "talent_id": "talent_fortune_treasure_hunter",
+        "rank": 5
+      },
+      "position": {
+        "column": 0,
+        "row": 2
+      }
+    },
+    {
+      "id": "talent_fortune_swift_feet",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 4,
+      "name_ru": "Быстрые ноги",
+      "description_ru": "Скорость передвижения +2% и скорость атаки +1% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "move_speed": 2.0,
+        "attack_speed": 1.0
+      },
+      "level_req": 50,
+      "requires": {
+        "talent_id": "talent_fortune_fast_learner",
+        "rank": 3
+      },
+      "position": {
+        "column": 2,
+        "row": 3
+      }
+    },
+    {
+      "id": "talent_fortune_golden_touch",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 5,
+      "name_ru": "Золотое касание",
+      "description_ru": "Золото +4% и шанс добычи +1% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "gold_gain": 4.0,
+        "drop_rate": 1.0
+      },
+      "level_req": 70,
+      "requires": {
+        "talent_id": "talent_fortune_lucky_find",
+        "rank": 5
+      },
+      "position": {
+        "column": 0,
+        "row": 4
+      }
+    },
+    {
+      "id": "talent_fortune_sage_path",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 6,
+      "name_ru": "Путь мудреца",
+      "description_ru": "Опыт +4% и сокращение перезарядки +1,5% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "xp_gain": 4.0,
+        "cooldown_reduction": 1.5
+      },
+      "level_req": 80,
+      "requires": {
+        "talent_id": "talent_fortune_fast_learner",
+        "rank": 5
+      },
+      "position": {
+        "column": 2,
+        "row": 5
+      }
+    },
+    {
+      "id": "talent_fortune_fortune_favorite",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 7,
+      "name_ru": "Любимец фортуны",
+      "description_ru": "Шанс крита +0,8% и шанс добычи +2% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "crit_chance": 0.8,
+        "drop_rate": 2.0
+      },
+      "level_req": 110,
+      "requires": {
+        "talent_id": "talent_fortune_golden_touch",
+        "rank": 3
+      },
+      "position": {
+        "column": 1,
+        "row": 6
+      }
+    },
+    {
+      "id": "talent_fortune_astral_luck",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 8,
+      "name_ru": "Астральная удача",
+      "description_ru": "Золото, опыт и шанс добычи +3%/+3%/+2% за ранг.",
+      "max_rank": 5,
+      "bonus_per_rank": {
+        "gold_gain": 3.0,
+        "xp_gain": 3.0,
+        "drop_rate": 2.0
+      },
+      "level_req": 150,
+      "requires": {
+        "talent_id": "talent_fortune_sage_path",
+        "rank": 3
+      },
+      "position": {
+        "column": 1,
+        "row": 7
+      }
+    },
+    {
+      "id": "talent_fortune_eternal_fortune",
+      "branch": "fortune",
+      "branch_ru": "Удача",
+      "tier": 9,
+      "name_ru": "Вечная удача",
+      "description_ru": "Золото и опыт +12%, шанс добычи +8%, шанс крита +2%.",
+      "max_rank": 1,
+      "bonus_per_rank": {
+        "gold_gain": 12.0,
+        "xp_gain": 12.0,
+        "drop_rate": 8.0,
+        "crit_chance": 2.0
+      },
+      "level_req": 200,
+      "requires": {
+        "talent_id": "talent_fortune_astral_luck",
+        "rank": 5
+      },
+      "position": {
+        "column": 1,
+        "row": 8
+      }
+    }
+  ]
+}

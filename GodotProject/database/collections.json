@@ -1,0 +1,1309 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 15,
+  "event_keys_ru": {
+    "kill:<monster_id>": "Победа над монстром (для entries-коллекций монстров)",
+    "own:<target_id>": "Получение крыльев/питомца/скакуна/класса",
+    "kills_total": "Любая победа над монстром",
+    "dungeon_clears_total": "Полное прохождение подземелья",
+    "tower_highest_floor": "Высший пройденный этаж башни (максимум)",
+    "gold_earned_total": "Получено золота",
+    "items_obtained_legendary_plus": "Получен предмет легендарной редкости и выше",
+    "enhance_success_total": "Успешная заточка"
+  },
+  "data": [
+    {
+      "id": "collection_monsters_region_01_dawn",
+      "name_ru": "Монстры Рассвета",
+      "description_ru": "Победите указанных монстров региона нужное число раз.",
+      "category": "monsters",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "monster_normal_001",
+          "target_kind": "monster",
+          "name_ru": "Гоблин-разведчик",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_normal_011",
+          "target_kind": "monster",
+          "name_ru": "Гоблин-воин",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_elite_001",
+          "target_kind": "monster",
+          "name_ru": "Элитный гоблин-разведчик",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_elite_011",
+          "target_kind": "monster",
+          "name_ru": "Элитный гоблин-воин",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_rare_001",
+          "target_kind": "monster",
+          "name_ru": "Сияющий гоблин-разведчик",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_rare_011",
+          "target_kind": "monster",
+          "name_ru": "Сияющий гоблин-воин",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_field_boss_001",
+          "target_kind": "monster",
+          "name_ru": "Гоблин-разведчик — гроза окрестностей",
+          "required_count": 3
+        },
+        {
+          "target_id": "monster_field_boss_011",
+          "target_kind": "monster",
+          "name_ru": "Гоблин-воин — бич путников",
+          "required_count": 3
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 4,
+          "bonuses_pct": {
+            "hp_pct": 1.5
+          },
+          "reward": {
+            "gold": 5000,
+            "crystals": 5
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "atk_pct": 3.0,
+        "hp_pct": 3.0
+      },
+      "completion_reward": {
+        "gold": 50000,
+        "crystals": 30
+      }
+    },
+    {
+      "id": "collection_monsters_region_02_emerald_forest",
+      "name_ru": "Монстры Изумрудного леса",
+      "description_ru": "Победите указанных монстров региона нужное число раз.",
+      "category": "monsters",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "monster_normal_002",
+          "target_kind": "monster",
+          "name_ru": "Лесной волк",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_normal_012",
+          "target_kind": "monster",
+          "name_ru": "Энт-молодняк",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_elite_002",
+          "target_kind": "monster",
+          "name_ru": "Элитный лесной волк",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_elite_012",
+          "target_kind": "monster",
+          "name_ru": "Элитный энт-молодняк",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_rare_002",
+          "target_kind": "monster",
+          "name_ru": "Сияющий лесной волк",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_rare_012",
+          "target_kind": "monster",
+          "name_ru": "Сияющий энт-молодняк",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_field_boss_002",
+          "target_kind": "monster",
+          "name_ru": "Лесной волк — гроза окрестностей",
+          "required_count": 3
+        },
+        {
+          "target_id": "monster_field_boss_012",
+          "target_kind": "monster",
+          "name_ru": "Энт-молодняк — бич путников",
+          "required_count": 3
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 4,
+          "bonuses_pct": {
+            "hp_pct": 1.5
+          },
+          "reward": {
+            "gold": 5000,
+            "crystals": 5
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "atk_pct": 4.0,
+        "gold_gain": 4.0
+      },
+      "completion_reward": {
+        "gold": 50000,
+        "crystals": 30
+      }
+    },
+    {
+      "id": "collection_monsters_region_10_heavens",
+      "name_ru": "Монстры Небес",
+      "description_ru": "Победите указанных монстров региона нужное число раз.",
+      "category": "monsters",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "monster_normal_010",
+          "target_kind": "monster",
+          "name_ru": "Небесный страж",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_normal_020",
+          "target_kind": "monster",
+          "name_ru": "Падший ангел",
+          "required_count": 100
+        },
+        {
+          "target_id": "monster_elite_010",
+          "target_kind": "monster",
+          "name_ru": "Элитный небесный страж",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_elite_020",
+          "target_kind": "monster",
+          "name_ru": "Элитный падший ангел",
+          "required_count": 30
+        },
+        {
+          "target_id": "monster_rare_010",
+          "target_kind": "monster",
+          "name_ru": "Сияющий небесный страж",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_rare_020",
+          "target_kind": "monster",
+          "name_ru": "Сияющий падший ангел",
+          "required_count": 10
+        },
+        {
+          "target_id": "monster_field_boss_010",
+          "target_kind": "monster",
+          "name_ru": "Небесный страж — гроза окрестностей",
+          "required_count": 3
+        },
+        {
+          "target_id": "monster_field_boss_020",
+          "target_kind": "monster",
+          "name_ru": "Падший ангел — бич путников",
+          "required_count": 3
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 4,
+          "bonuses_pct": {
+            "hp_pct": 1.5
+          },
+          "reward": {
+            "gold": 5000,
+            "crystals": 5
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "atk_pct": 8.0,
+        "hp_pct": 8.0,
+        "crit_chance": 2.0
+      },
+      "completion_reward": {
+        "gold": 50000,
+        "crystals": 30
+      }
+    },
+    {
+      "id": "collection_world_bosses",
+      "name_ru": "Мировые боссы",
+      "description_ru": "Победите мирового босса каждого региона.",
+      "category": "bosses",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "monster_world_boss_001",
+          "target_kind": "monster",
+          "name_ru": "Король гоблинов Грызз",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_002",
+          "target_kind": "monster",
+          "name_ru": "Древний энт Корнебород",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_003",
+          "target_kind": "monster",
+          "name_ru": "Лич Морвен, Хранитель склепов",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_004",
+          "target_kind": "monster",
+          "name_ru": "Генерал-изменник Вальтер",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_005",
+          "target_kind": "monster",
+          "name_ru": "Песчаный царь Амон-Рах",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_006",
+          "target_kind": "monster",
+          "name_ru": "Повелитель пепла Игнис",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_007",
+          "target_kind": "monster",
+          "name_ru": "Прародитель драконов Вулкарион",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_008",
+          "target_kind": "monster",
+          "name_ru": "Владыка Бездны Н'Заррот",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_009",
+          "target_kind": "monster",
+          "name_ru": "Королева вечной зимы Снежана",
+          "required_count": 1
+        },
+        {
+          "target_id": "monster_world_boss_010",
+          "target_kind": "monster",
+          "name_ru": "Падший серафим Люциэль",
+          "required_count": 1
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 5,
+          "bonuses_pct": {
+            "boss_damage": 5.0
+          },
+          "reward": {
+            "gold": 100000,
+            "crystals": 50
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "boss_damage": 12.0,
+        "atk_pct": 6.0
+      },
+      "completion_reward": {
+        "gold": 500000,
+        "crystals": 200
+      }
+    },
+    {
+      "id": "collection_field_bosses",
+      "name_ru": "Охотник на боссов полей",
+      "description_ru": "Победите босса полей каждого региона по 5 раз.",
+      "category": "bosses",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "monster_field_boss_001",
+          "target_kind": "monster",
+          "name_ru": "Гоблин-разведчик — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_002",
+          "target_kind": "monster",
+          "name_ru": "Лесной волк — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_003",
+          "target_kind": "monster",
+          "name_ru": "Болотный утопленник — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_004",
+          "target_kind": "monster",
+          "name_ru": "Дезертир — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_005",
+          "target_kind": "monster",
+          "name_ru": "Песчаный скорпион — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_006",
+          "target_kind": "monster",
+          "name_ru": "Пепельный бес — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_007",
+          "target_kind": "monster",
+          "name_ru": "Молодой дракон — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_008",
+          "target_kind": "monster",
+          "name_ru": "Демон Бездны — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_009",
+          "target_kind": "monster",
+          "name_ru": "Ледяной волк — гроза окрестностей",
+          "required_count": 5
+        },
+        {
+          "target_id": "monster_field_boss_010",
+          "target_kind": "monster",
+          "name_ru": "Небесный страж — гроза окрестностей",
+          "required_count": 5
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 5,
+          "bonuses_pct": {
+            "atk_pct": 3.0
+          },
+          "reward": {
+            "gold": 50000,
+            "crystals": 25
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "atk_pct": 6.0,
+        "crit_damage": 8.0
+      },
+      "completion_reward": {
+        "gold": 250000,
+        "crystals": 100
+      }
+    },
+    {
+      "id": "collection_wings",
+      "name_ru": "Коллекция крыльев",
+      "description_ru": "Получите каждый экземпляр хотя бы один раз (событие own:<id>).",
+      "category": "wings",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "wing_001",
+          "target_kind": "wing",
+          "name_ru": "Крылья Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_002",
+          "target_kind": "wing",
+          "name_ru": "Крылья ангела Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_003",
+          "target_kind": "wing",
+          "name_ru": "Крылья дракона Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_004",
+          "target_kind": "wing",
+          "name_ru": "Крылья феникса Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_005",
+          "target_kind": "wing",
+          "name_ru": "Крылья тьмы Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_006",
+          "target_kind": "wing",
+          "name_ru": "Крылья Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_007",
+          "target_kind": "wing",
+          "name_ru": "Крылья ангела Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_008",
+          "target_kind": "wing",
+          "name_ru": "Крылья дракона Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_009",
+          "target_kind": "wing",
+          "name_ru": "Крылья феникса Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_010",
+          "target_kind": "wing",
+          "name_ru": "Крылья тьмы Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_011",
+          "target_kind": "wing",
+          "name_ru": "Крылья Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_012",
+          "target_kind": "wing",
+          "name_ru": "Крылья ангела Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_013",
+          "target_kind": "wing",
+          "name_ru": "Крылья дракона Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_014",
+          "target_kind": "wing",
+          "name_ru": "Крылья феникса Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_015",
+          "target_kind": "wing",
+          "name_ru": "Крылья тьмы Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_016",
+          "target_kind": "wing",
+          "name_ru": "Крылья Пламени",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_017",
+          "target_kind": "wing",
+          "name_ru": "Крылья ангела Пламени",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_018",
+          "target_kind": "wing",
+          "name_ru": "Крылья дракона Пламени",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_019",
+          "target_kind": "wing",
+          "name_ru": "Крылья феникса Пламени",
+          "required_count": 1
+        },
+        {
+          "target_id": "wing_020",
+          "target_kind": "wing",
+          "name_ru": "Крылья тьмы Пламени",
+          "required_count": 1
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 5,
+          "bonuses_pct": {
+            "hp_pct": 2.0
+          },
+          "reward": {
+            "gold": 20000,
+            "crystals": 10
+          }
+        },
+        {
+          "entries_completed": 10,
+          "bonuses_pct": {
+            "atk_pct": 3.0
+          },
+          "reward": {
+            "gold": 80000,
+            "crystals": 30
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "atk_pct": 8.0,
+        "move_speed": 6.0
+      },
+      "completion_reward": {
+        "gold": 300000,
+        "crystals": 150
+      }
+    },
+    {
+      "id": "collection_pets",
+      "name_ru": "Коллекция питомцев",
+      "description_ru": "Получите каждый экземпляр хотя бы один раз (событие own:<id>).",
+      "category": "pets",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "pet_001",
+          "target_kind": "pet",
+          "name_ru": "Дракончик Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_002",
+          "target_kind": "pet",
+          "name_ru": "Феникс Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_003",
+          "target_kind": "pet",
+          "name_ru": "Волчонок Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_004",
+          "target_kind": "pet",
+          "name_ru": "Сова Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_005",
+          "target_kind": "pet",
+          "name_ru": "Слизень Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_006",
+          "target_kind": "pet",
+          "name_ru": "Единорог Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_007",
+          "target_kind": "pet",
+          "name_ru": "Лисёнок Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_008",
+          "target_kind": "pet",
+          "name_ru": "Големчик Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_009",
+          "target_kind": "pet",
+          "name_ru": "Дракончик Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_010",
+          "target_kind": "pet",
+          "name_ru": "Феникс Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_011",
+          "target_kind": "pet",
+          "name_ru": "Волчонок Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_012",
+          "target_kind": "pet",
+          "name_ru": "Сова Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_013",
+          "target_kind": "pet",
+          "name_ru": "Слизень Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_014",
+          "target_kind": "pet",
+          "name_ru": "Единорог Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_015",
+          "target_kind": "pet",
+          "name_ru": "Лисёнок Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_016",
+          "target_kind": "pet",
+          "name_ru": "Големчик Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_017",
+          "target_kind": "pet",
+          "name_ru": "Дракончик Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_018",
+          "target_kind": "pet",
+          "name_ru": "Феникс Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_019",
+          "target_kind": "pet",
+          "name_ru": "Волчонок Теней",
+          "required_count": 1
+        },
+        {
+          "target_id": "pet_020",
+          "target_kind": "pet",
+          "name_ru": "Сова Теней",
+          "required_count": 1
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 5,
+          "bonuses_pct": {
+            "hp_pct": 2.0
+          },
+          "reward": {
+            "gold": 20000,
+            "crystals": 10
+          }
+        },
+        {
+          "entries_completed": 10,
+          "bonuses_pct": {
+            "atk_pct": 3.0
+          },
+          "reward": {
+            "gold": 80000,
+            "crystals": 30
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "xp_gain": 10.0,
+        "gold_gain": 8.0
+      },
+      "completion_reward": {
+        "gold": 300000,
+        "crystals": 150
+      }
+    },
+    {
+      "id": "collection_mounts",
+      "name_ru": "Коллекция скакунов",
+      "description_ru": "Получите каждый экземпляр хотя бы один раз (событие own:<id>).",
+      "category": "mounts",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "mount_001",
+          "target_kind": "mount",
+          "name_ru": "Конь Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_002",
+          "target_kind": "mount",
+          "name_ru": "Волк Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_003",
+          "target_kind": "mount",
+          "name_ru": "Дракон Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_004",
+          "target_kind": "mount",
+          "name_ru": "Грифон Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_005",
+          "target_kind": "mount",
+          "name_ru": "Единорог Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_006",
+          "target_kind": "mount",
+          "name_ru": "Пантера Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_007",
+          "target_kind": "mount",
+          "name_ru": "Олень Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_008",
+          "target_kind": "mount",
+          "name_ru": "Виверна Рассвета",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_009",
+          "target_kind": "mount",
+          "name_ru": "Конь Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_010",
+          "target_kind": "mount",
+          "name_ru": "Волк Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_011",
+          "target_kind": "mount",
+          "name_ru": "Дракон Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_012",
+          "target_kind": "mount",
+          "name_ru": "Грифон Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_013",
+          "target_kind": "mount",
+          "name_ru": "Единорог Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_014",
+          "target_kind": "mount",
+          "name_ru": "Пантера Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_015",
+          "target_kind": "mount",
+          "name_ru": "Олень Зари",
+          "required_count": 1
+        },
+        {
+          "target_id": "mount_016",
+          "target_kind": "mount",
+          "name_ru": "Виверна Зари",
+          "required_count": 1
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 4,
+          "bonuses_pct": {
+            "hp_pct": 2.0
+          },
+          "reward": {
+            "gold": 20000,
+            "crystals": 10
+          }
+        },
+        {
+          "entries_completed": 8,
+          "bonuses_pct": {
+            "atk_pct": 3.0
+          },
+          "reward": {
+            "gold": 80000,
+            "crystals": 30
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "move_speed": 10.0,
+        "hp_pct": 6.0
+      },
+      "completion_reward": {
+        "gold": 300000,
+        "crystals": 150
+      }
+    },
+    {
+      "id": "collection_classes",
+      "name_ru": "Все классы",
+      "description_ru": "Создайте героя каждого класса (событие own:<class_id>, коллекция общая для аккаунта).",
+      "category": "classes",
+      "mode": "entries",
+      "counter_key": null,
+      "aggregation": "sum",
+      "entries": [
+        {
+          "target_id": "paladin",
+          "target_kind": "class",
+          "name_ru": "Паладин",
+          "required_count": 1
+        },
+        {
+          "target_id": "berserk",
+          "target_kind": "class",
+          "name_ru": "Берсерк",
+          "required_count": 1
+        },
+        {
+          "target_id": "assassin",
+          "target_kind": "class",
+          "name_ru": "Ассасин",
+          "required_count": 1
+        },
+        {
+          "target_id": "ranger",
+          "target_kind": "class",
+          "name_ru": "Следопыт",
+          "required_count": 1
+        },
+        {
+          "target_id": "elemental_mage",
+          "target_kind": "class",
+          "name_ru": "Маг стихий",
+          "required_count": 1
+        },
+        {
+          "target_id": "necromancer",
+          "target_kind": "class",
+          "name_ru": "Некромант",
+          "required_count": 1
+        },
+        {
+          "target_id": "priest",
+          "target_kind": "class",
+          "name_ru": "Жрец",
+          "required_count": 1
+        },
+        {
+          "target_id": "dragon_knight",
+          "target_kind": "class",
+          "name_ru": "Рыцарь дракона",
+          "required_count": 1
+        },
+        {
+          "target_id": "blade_dancer",
+          "target_kind": "class",
+          "name_ru": "Танцор клинков",
+          "required_count": 1
+        },
+        {
+          "target_id": "astral_mage",
+          "target_kind": "class",
+          "name_ru": "Астральный маг",
+          "required_count": 1
+        }
+      ],
+      "milestones": [
+        {
+          "entries_completed": 5,
+          "bonuses_pct": {
+            "xp_gain": 5.0
+          },
+          "reward": {
+            "gold": 50000,
+            "crystals": 25
+          }
+        }
+      ],
+      "completion_bonuses_pct": {
+        "xp_gain": 10.0,
+        "atk_pct": 5.0,
+        "hp_pct": 5.0
+      },
+      "completion_reward": {
+        "gold": 200000,
+        "crystals": 100
+      }
+    },
+    {
+      "id": "collection_total_kills",
+      "name_ru": "Истребитель монстров",
+      "description_ru": "Побеждайте монстров в любом режиме (событие kills_total).",
+      "category": "combat",
+      "mode": "counter",
+      "counter_key": "kills_total",
+      "aggregation": "sum",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 1000,
+          "bonuses_pct": {
+            "atk_pct": 1.0
+          },
+          "reward": {
+            "gold": 2000,
+            "crystals": 0
+          }
+        },
+        {
+          "count": 10000,
+          "bonuses_pct": {
+            "atk_pct": 2.0
+          },
+          "reward": {
+            "gold": 20000,
+            "crystals": 10
+          }
+        },
+        {
+          "count": 100000,
+          "bonuses_pct": {
+            "atk_pct": 4.0,
+            "crit_chance": 1.0
+          },
+          "reward": {
+            "gold": 200000,
+            "crystals": 50
+          }
+        },
+        {
+          "count": 1000000,
+          "bonuses_pct": {
+            "atk_pct": 8.0,
+            "crit_chance": 2.0
+          },
+          "reward": {
+            "gold": 2000000,
+            "crystals": 200
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    },
+    {
+      "id": "collection_dungeon_clears",
+      "name_ru": "Покоритель подземелий",
+      "description_ru": "Проходите подземелья полностью (событие dungeon_clears_total).",
+      "category": "dungeons",
+      "mode": "counter",
+      "counter_key": "dungeon_clears_total",
+      "aggregation": "sum",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 10,
+          "bonuses_pct": {
+            "hp_pct": 2.0
+          },
+          "reward": {
+            "gold": 10000,
+            "crystals": 5
+          }
+        },
+        {
+          "count": 50,
+          "bonuses_pct": {
+            "hp_pct": 4.0,
+            "def_pct": 3.0
+          },
+          "reward": {
+            "gold": 80000,
+            "crystals": 30
+          }
+        },
+        {
+          "count": 200,
+          "bonuses_pct": {
+            "hp_pct": 8.0,
+            "def_pct": 6.0
+          },
+          "reward": {
+            "gold": 400000,
+            "crystals": 120
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    },
+    {
+      "id": "collection_tower_floors",
+      "name_ru": "Башня Вечности",
+      "description_ru": "Поднимайтесь по Башне Вечности (событие tower_highest_floor, берётся максимум).",
+      "category": "tower",
+      "mode": "counter",
+      "counter_key": "tower_highest_floor",
+      "aggregation": "max",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 10,
+          "bonuses_pct": {
+            "atk_pct": 2.0
+          },
+          "reward": {
+            "gold": 20000,
+            "crystals": 10
+          }
+        },
+        {
+          "count": 30,
+          "bonuses_pct": {
+            "atk_pct": 4.0,
+            "hp_pct": 3.0
+          },
+          "reward": {
+            "gold": 100000,
+            "crystals": 40
+          }
+        },
+        {
+          "count": 60,
+          "bonuses_pct": {
+            "atk_pct": 7.0,
+            "hp_pct": 6.0
+          },
+          "reward": {
+            "gold": 300000,
+            "crystals": 100
+          }
+        },
+        {
+          "count": 100,
+          "bonuses_pct": {
+            "atk_pct": 12.0,
+            "hp_pct": 10.0,
+            "crit_chance": 3.0
+          },
+          "reward": {
+            "gold": 1000000,
+            "crystals": 300
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    },
+    {
+      "id": "collection_gold_earned",
+      "name_ru": "Золотая жила",
+      "description_ru": "Зарабатывайте золото любым способом (событие gold_earned_total).",
+      "category": "economy",
+      "mode": "counter",
+      "counter_key": "gold_earned_total",
+      "aggregation": "sum",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 100000,
+          "bonuses_pct": {
+            "gold_gain": 2.0
+          },
+          "reward": {
+            "gold": 0,
+            "crystals": 5
+          }
+        },
+        {
+          "count": 1000000,
+          "bonuses_pct": {
+            "gold_gain": 4.0
+          },
+          "reward": {
+            "gold": 0,
+            "crystals": 25
+          }
+        },
+        {
+          "count": 10000000,
+          "bonuses_pct": {
+            "gold_gain": 8.0,
+            "drop_rate": 4.0
+          },
+          "reward": {
+            "gold": 0,
+            "crystals": 100
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    },
+    {
+      "id": "collection_legendary_items",
+      "name_ru": "Легендарная добыча",
+      "description_ru": "Получайте предметы редкости «Легендарная» и выше (событие items_obtained_legendary_plus).",
+      "category": "items",
+      "mode": "counter",
+      "counter_key": "items_obtained_legendary_plus",
+      "aggregation": "sum",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 5,
+          "bonuses_pct": {
+            "drop_rate": 2.0
+          },
+          "reward": {
+            "gold": 30000,
+            "crystals": 10
+          }
+        },
+        {
+          "count": 25,
+          "bonuses_pct": {
+            "drop_rate": 5.0
+          },
+          "reward": {
+            "gold": 150000,
+            "crystals": 40
+          }
+        },
+        {
+          "count": 100,
+          "bonuses_pct": {
+            "drop_rate": 10.0,
+            "atk_pct": 5.0
+          },
+          "reward": {
+            "gold": 600000,
+            "crystals": 150
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    },
+    {
+      "id": "collection_enhance_success",
+      "name_ru": "Мастер заточки",
+      "description_ru": "Успешно затачивайте снаряжение (событие enhance_success_total).",
+      "category": "enhance",
+      "mode": "counter",
+      "counter_key": "enhance_success_total",
+      "aggregation": "sum",
+      "entries": [],
+      "milestones": [],
+      "thresholds": [
+        {
+          "count": 25,
+          "bonuses_pct": {
+            "def_pct": 2.0
+          },
+          "reward": {
+            "gold": 10000,
+            "crystals": 5
+          }
+        },
+        {
+          "count": 100,
+          "bonuses_pct": {
+            "def_pct": 4.0,
+            "atk_pct": 3.0
+          },
+          "reward": {
+            "gold": 80000,
+            "crystals": 30
+          }
+        },
+        {
+          "count": 500,
+          "bonuses_pct": {
+            "def_pct": 8.0,
+            "atk_pct": 6.0
+          },
+          "reward": {
+            "gold": 400000,
+            "crystals": 120
+          }
+        }
+      ],
+      "completion_bonuses_pct": {},
+      "completion_reward": {
+        "gold": 0,
+        "crystals": 0
+      }
+    }
+  ]
+}
