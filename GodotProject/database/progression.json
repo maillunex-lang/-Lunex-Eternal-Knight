@@ -1,0 +1,2405 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 1,
+  "data": {
+    "max_level": 300,
+    "max_immortality_level": 100,
+    "xp_curve": [
+      {
+        "level": 1,
+        "xp_to_next": 150,
+        "xp_total": 150
+      },
+      {
+        "level": 2,
+        "xp_to_next": 460,
+        "xp_total": 610
+      },
+      {
+        "level": 3,
+        "xp_to_next": 913,
+        "xp_total": 1523
+      },
+      {
+        "level": 4,
+        "xp_to_next": 1499,
+        "xp_total": 3022
+      },
+      {
+        "level": 5,
+        "xp_to_next": 2213,
+        "xp_total": 5235
+      },
+      {
+        "level": 6,
+        "xp_to_next": 3051,
+        "xp_total": 8286
+      },
+      {
+        "level": 7,
+        "xp_to_next": 4009,
+        "xp_total": 12295
+      },
+      {
+        "level": 8,
+        "xp_to_next": 5085,
+        "xp_total": 17380
+      },
+      {
+        "level": 9,
+        "xp_to_next": 6275,
+        "xp_total": 23655
+      },
+      {
+        "level": 10,
+        "xp_to_next": 7579,
+        "xp_total": 31234
+      },
+      {
+        "level": 11,
+        "xp_to_next": 8994,
+        "xp_total": 40228
+      },
+      {
+        "level": 12,
+        "xp_to_next": 10519,
+        "xp_total": 50747
+      },
+      {
+        "level": 13,
+        "xp_to_next": 12152,
+        "xp_total": 62899
+      },
+      {
+        "level": 14,
+        "xp_to_next": 13892,
+        "xp_total": 76791
+      },
+      {
+        "level": 15,
+        "xp_to_next": 15738,
+        "xp_total": 92529
+      },
+      {
+        "level": 16,
+        "xp_to_next": 17689,
+        "xp_total": 110218
+      },
+      {
+        "level": 17,
+        "xp_to_next": 19744,
+        "xp_total": 129962
+      },
+      {
+        "level": 18,
+        "xp_to_next": 21901,
+        "xp_total": 151863
+      },
+      {
+        "level": 19,
+        "xp_to_next": 24161,
+        "xp_total": 176024
+      },
+      {
+        "level": 20,
+        "xp_to_next": 26521,
+        "xp_total": 202545
+      },
+      {
+        "level": 21,
+        "xp_to_next": 28982,
+        "xp_total": 231527
+      },
+      {
+        "level": 22,
+        "xp_to_next": 31542,
+        "xp_total": 263069
+      },
+      {
+        "level": 23,
+        "xp_to_next": 34201,
+        "xp_total": 297270
+      },
+      {
+        "level": 24,
+        "xp_to_next": 36959,
+        "xp_total": 334229
+      },
+      {
+        "level": 25,
+        "xp_to_next": 39814,
+        "xp_total": 374043
+      },
+      {
+        "level": 26,
+        "xp_to_next": 42766,
+        "xp_total": 416809
+      },
+      {
+        "level": 27,
+        "xp_to_next": 45815,
+        "xp_total": 462624
+      },
+      {
+        "level": 28,
+        "xp_to_next": 48960,
+        "xp_total": 511584
+      },
+      {
+        "level": 29,
+        "xp_to_next": 52200,
+        "xp_total": 563784
+      },
+      {
+        "level": 30,
+        "xp_to_next": 55534,
+        "xp_total": 619318
+      },
+      {
+        "level": 31,
+        "xp_to_next": 58964,
+        "xp_total": 678282
+      },
+      {
+        "level": 32,
+        "xp_to_next": 62487,
+        "xp_total": 740769
+      },
+      {
+        "level": 33,
+        "xp_to_next": 66104,
+        "xp_total": 806873
+      },
+      {
+        "level": 34,
+        "xp_to_next": 69813,
+        "xp_total": 876686
+      },
+      {
+        "level": 35,
+        "xp_to_next": 73616,
+        "xp_total": 950302
+      },
+      {
+        "level": 36,
+        "xp_to_next": 77511,
+        "xp_total": 1027813
+      },
+      {
+        "level": 37,
+        "xp_to_next": 81497,
+        "xp_total": 1109310
+      },
+      {
+        "level": 38,
+        "xp_to_next": 85575,
+        "xp_total": 1194885
+      },
+      {
+        "level": 39,
+        "xp_to_next": 89744,
+        "xp_total": 1284629
+      },
+      {
+        "level": 40,
+        "xp_to_next": 94004,
+        "xp_total": 1378633
+      },
+      {
+        "level": 41,
+        "xp_to_next": 98355,
+        "xp_total": 1476988
+      },
+      {
+        "level": 42,
+        "xp_to_next": 102795,
+        "xp_total": 1579783
+      },
+      {
+        "level": 43,
+        "xp_to_next": 107325,
+        "xp_total": 1687108
+      },
+      {
+        "level": 44,
+        "xp_to_next": 111945,
+        "xp_total": 1799053
+      },
+      {
+        "level": 45,
+        "xp_to_next": 116654,
+        "xp_total": 1915707
+      },
+      {
+        "level": 46,
+        "xp_to_next": 121452,
+        "xp_total": 2037159
+      },
+      {
+        "level": 47,
+        "xp_to_next": 126338,
+        "xp_total": 2163497
+      },
+      {
+        "level": 48,
+        "xp_to_next": 131312,
+        "xp_total": 2294809
+      },
+      {
+        "level": 49,
+        "xp_to_next": 136375,
+        "xp_total": 2431184
+      },
+      {
+        "level": 50,
+        "xp_to_next": 141525,
+        "xp_total": 2572709
+      },
+      {
+        "level": 51,
+        "xp_to_next": 146763,
+        "xp_total": 2719472
+      },
+      {
+        "level": 52,
+        "xp_to_next": 152087,
+        "xp_total": 2871559
+      },
+      {
+        "level": 53,
+        "xp_to_next": 157499,
+        "xp_total": 3029058
+      },
+      {
+        "level": 54,
+        "xp_to_next": 162998,
+        "xp_total": 3192056
+      },
+      {
+        "level": 55,
+        "xp_to_next": 168583,
+        "xp_total": 3360639
+      },
+      {
+        "level": 56,
+        "xp_to_next": 174254,
+        "xp_total": 3534893
+      },
+      {
+        "level": 57,
+        "xp_to_next": 180011,
+        "xp_total": 3714904
+      },
+      {
+        "level": 58,
+        "xp_to_next": 185853,
+        "xp_total": 3900757
+      },
+      {
+        "level": 59,
+        "xp_to_next": 191782,
+        "xp_total": 4092539
+      },
+      {
+        "level": 60,
+        "xp_to_next": 197795,
+        "xp_total": 4290334
+      },
+      {
+        "level": 61,
+        "xp_to_next": 203894,
+        "xp_total": 4494228
+      },
+      {
+        "level": 62,
+        "xp_to_next": 210078,
+        "xp_total": 4704306
+      },
+      {
+        "level": 63,
+        "xp_to_next": 216346,
+        "xp_total": 4920652
+      },
+      {
+        "level": 64,
+        "xp_to_next": 222699,
+        "xp_total": 5143351
+      },
+      {
+        "level": 65,
+        "xp_to_next": 229136,
+        "xp_total": 5372487
+      },
+      {
+        "level": 66,
+        "xp_to_next": 235657,
+        "xp_total": 5608144
+      },
+      {
+        "level": 67,
+        "xp_to_next": 242262,
+        "xp_total": 5850406
+      },
+      {
+        "level": 68,
+        "xp_to_next": 248950,
+        "xp_total": 6099356
+      },
+      {
+        "level": 69,
+        "xp_to_next": 255723,
+        "xp_total": 6355079
+      },
+      {
+        "level": 70,
+        "xp_to_next": 262578,
+        "xp_total": 6617657
+      },
+      {
+        "level": 71,
+        "xp_to_next": 269517,
+        "xp_total": 6887174
+      },
+      {
+        "level": 72,
+        "xp_to_next": 276538,
+        "xp_total": 7163712
+      },
+      {
+        "level": 73,
+        "xp_to_next": 283643,
+        "xp_total": 7447355
+      },
+      {
+        "level": 74,
+        "xp_to_next": 290830,
+        "xp_total": 7738185
+      },
+      {
+        "level": 75,
+        "xp_to_next": 298099,
+        "xp_total": 8036284
+      },
+      {
+        "level": 76,
+        "xp_to_next": 305451,
+        "xp_total": 8341735
+      },
+      {
+        "level": 77,
+        "xp_to_next": 312885,
+        "xp_total": 8654620
+      },
+      {
+        "level": 78,
+        "xp_to_next": 320400,
+        "xp_total": 8975020
+      },
+      {
+        "level": 79,
+        "xp_to_next": 327998,
+        "xp_total": 9303018
+      },
+      {
+        "level": 80,
+        "xp_to_next": 335677,
+        "xp_total": 9638695
+      },
+      {
+        "level": 81,
+        "xp_to_next": 343438,
+        "xp_total": 9982133
+      },
+      {
+        "level": 82,
+        "xp_to_next": 351280,
+        "xp_total": 10333413
+      },
+      {
+        "level": 83,
+        "xp_to_next": 359204,
+        "xp_total": 10692617
+      },
+      {
+        "level": 84,
+        "xp_to_next": 367208,
+        "xp_total": 11059825
+      },
+      {
+        "level": 85,
+        "xp_to_next": 375293,
+        "xp_total": 11435118
+      },
+      {
+        "level": 86,
+        "xp_to_next": 383459,
+        "xp_total": 11818577
+      },
+      {
+        "level": 87,
+        "xp_to_next": 391706,
+        "xp_total": 12210283
+      },
+      {
+        "level": 88,
+        "xp_to_next": 400033,
+        "xp_total": 12610316
+      },
+      {
+        "level": 89,
+        "xp_to_next": 408440,
+        "xp_total": 13018756
+      },
+      {
+        "level": 90,
+        "xp_to_next": 416928,
+        "xp_total": 13435684
+      },
+      {
+        "level": 91,
+        "xp_to_next": 425496,
+        "xp_total": 13861180
+      },
+      {
+        "level": 92,
+        "xp_to_next": 434143,
+        "xp_total": 14295323
+      },
+      {
+        "level": 93,
+        "xp_to_next": 442871,
+        "xp_total": 14738194
+      },
+      {
+        "level": 94,
+        "xp_to_next": 451678,
+        "xp_total": 15189872
+      },
+      {
+        "level": 95,
+        "xp_to_next": 460565,
+        "xp_total": 15650437
+      },
+      {
+        "level": 96,
+        "xp_to_next": 469531,
+        "xp_total": 16119968
+      },
+      {
+        "level": 97,
+        "xp_to_next": 478576,
+        "xp_total": 16598544
+      },
+      {
+        "level": 98,
+        "xp_to_next": 487701,
+        "xp_total": 17086245
+      },
+      {
+        "level": 99,
+        "xp_to_next": 496904,
+        "xp_total": 17583149
+      },
+      {
+        "level": 100,
+        "xp_to_next": 506187,
+        "xp_total": 18089336
+      },
+      {
+        "level": 101,
+        "xp_to_next": 515548,
+        "xp_total": 18604884
+      },
+      {
+        "level": 102,
+        "xp_to_next": 524988,
+        "xp_total": 19129872
+      },
+      {
+        "level": 103,
+        "xp_to_next": 534507,
+        "xp_total": 19664379
+      },
+      {
+        "level": 104,
+        "xp_to_next": 544104,
+        "xp_total": 20208483
+      },
+      {
+        "level": 105,
+        "xp_to_next": 553779,
+        "xp_total": 20762262
+      },
+      {
+        "level": 106,
+        "xp_to_next": 563533,
+        "xp_total": 21325795
+      },
+      {
+        "level": 107,
+        "xp_to_next": 573365,
+        "xp_total": 21899160
+      },
+      {
+        "level": 108,
+        "xp_to_next": 583275,
+        "xp_total": 22482435
+      },
+      {
+        "level": 109,
+        "xp_to_next": 593262,
+        "xp_total": 23075697
+      },
+      {
+        "level": 110,
+        "xp_to_next": 603328,
+        "xp_total": 23679025
+      },
+      {
+        "level": 111,
+        "xp_to_next": 613471,
+        "xp_total": 24292496
+      },
+      {
+        "level": 112,
+        "xp_to_next": 623692,
+        "xp_total": 24916188
+      },
+      {
+        "level": 113,
+        "xp_to_next": 633990,
+        "xp_total": 25550178
+      },
+      {
+        "level": 114,
+        "xp_to_next": 644366,
+        "xp_total": 26194544
+      },
+      {
+        "level": 115,
+        "xp_to_next": 654819,
+        "xp_total": 26849363
+      },
+      {
+        "level": 116,
+        "xp_to_next": 665349,
+        "xp_total": 27514712
+      },
+      {
+        "level": 117,
+        "xp_to_next": 675956,
+        "xp_total": 28190668
+      },
+      {
+        "level": 118,
+        "xp_to_next": 686640,
+        "xp_total": 28877308
+      },
+      {
+        "level": 119,
+        "xp_to_next": 697401,
+        "xp_total": 29574709
+      },
+      {
+        "level": 120,
+        "xp_to_next": 708239,
+        "xp_total": 30282948
+      },
+      {
+        "level": 121,
+        "xp_to_next": 719154,
+        "xp_total": 31002102
+      },
+      {
+        "level": 122,
+        "xp_to_next": 730145,
+        "xp_total": 31732247
+      },
+      {
+        "level": 123,
+        "xp_to_next": 741212,
+        "xp_total": 32473459
+      },
+      {
+        "level": 124,
+        "xp_to_next": 752356,
+        "xp_total": 33225815
+      },
+      {
+        "level": 125,
+        "xp_to_next": 763577,
+        "xp_total": 33989392
+      },
+      {
+        "level": 126,
+        "xp_to_next": 774873,
+        "xp_total": 34764265
+      },
+      {
+        "level": 127,
+        "xp_to_next": 786246,
+        "xp_total": 35550511
+      },
+      {
+        "level": 128,
+        "xp_to_next": 797695,
+        "xp_total": 36348206
+      },
+      {
+        "level": 129,
+        "xp_to_next": 809219,
+        "xp_total": 37157425
+      },
+      {
+        "level": 130,
+        "xp_to_next": 820820,
+        "xp_total": 37978245
+      },
+      {
+        "level": 131,
+        "xp_to_next": 832496,
+        "xp_total": 38810741
+      },
+      {
+        "level": 132,
+        "xp_to_next": 844248,
+        "xp_total": 39654989
+      },
+      {
+        "level": 133,
+        "xp_to_next": 856075,
+        "xp_total": 40511064
+      },
+      {
+        "level": 134,
+        "xp_to_next": 867979,
+        "xp_total": 41379043
+      },
+      {
+        "level": 135,
+        "xp_to_next": 879957,
+        "xp_total": 42259000
+      },
+      {
+        "level": 136,
+        "xp_to_next": 892011,
+        "xp_total": 43151011
+      },
+      {
+        "level": 137,
+        "xp_to_next": 904140,
+        "xp_total": 44055151
+      },
+      {
+        "level": 138,
+        "xp_to_next": 916344,
+        "xp_total": 44971495
+      },
+      {
+        "level": 139,
+        "xp_to_next": 928624,
+        "xp_total": 45900119
+      },
+      {
+        "level": 140,
+        "xp_to_next": 940978,
+        "xp_total": 46841097
+      },
+      {
+        "level": 141,
+        "xp_to_next": 953407,
+        "xp_total": 47794504
+      },
+      {
+        "level": 142,
+        "xp_to_next": 965911,
+        "xp_total": 48760415
+      },
+      {
+        "level": 143,
+        "xp_to_next": 978490,
+        "xp_total": 49738905
+      },
+      {
+        "level": 144,
+        "xp_to_next": 991144,
+        "xp_total": 50730049
+      },
+      {
+        "level": 145,
+        "xp_to_next": 1003872,
+        "xp_total": 51733921
+      },
+      {
+        "level": 146,
+        "xp_to_next": 1016675,
+        "xp_total": 52750596
+      },
+      {
+        "level": 147,
+        "xp_to_next": 1029552,
+        "xp_total": 53780148
+      },
+      {
+        "level": 148,
+        "xp_to_next": 1042504,
+        "xp_total": 54822652
+      },
+      {
+        "level": 149,
+        "xp_to_next": 1055530,
+        "xp_total": 55878182
+      },
+      {
+        "level": 150,
+        "xp_to_next": 1068630,
+        "xp_total": 56946812
+      },
+      {
+        "level": 151,
+        "xp_to_next": 1081804,
+        "xp_total": 58028616
+      },
+      {
+        "level": 152,
+        "xp_to_next": 1095053,
+        "xp_total": 59123669
+      },
+      {
+        "level": 153,
+        "xp_to_next": 1108375,
+        "xp_total": 60232044
+      },
+      {
+        "level": 154,
+        "xp_to_next": 1121772,
+        "xp_total": 61353816
+      },
+      {
+        "level": 155,
+        "xp_to_next": 1135242,
+        "xp_total": 62489058
+      },
+      {
+        "level": 156,
+        "xp_to_next": 1148786,
+        "xp_total": 63637844
+      },
+      {
+        "level": 157,
+        "xp_to_next": 1162404,
+        "xp_total": 64800248
+      },
+      {
+        "level": 158,
+        "xp_to_next": 1176095,
+        "xp_total": 65976343
+      },
+      {
+        "level": 159,
+        "xp_to_next": 1189860,
+        "xp_total": 67166203
+      },
+      {
+        "level": 160,
+        "xp_to_next": 1203699,
+        "xp_total": 68369902
+      },
+      {
+        "level": 161,
+        "xp_to_next": 1217611,
+        "xp_total": 69587513
+      },
+      {
+        "level": 162,
+        "xp_to_next": 1231596,
+        "xp_total": 70819109
+      },
+      {
+        "level": 163,
+        "xp_to_next": 1245655,
+        "xp_total": 72064764
+      },
+      {
+        "level": 164,
+        "xp_to_next": 1259787,
+        "xp_total": 73324551
+      },
+      {
+        "level": 165,
+        "xp_to_next": 1273992,
+        "xp_total": 74598543
+      },
+      {
+        "level": 166,
+        "xp_to_next": 1288270,
+        "xp_total": 75886813
+      },
+      {
+        "level": 167,
+        "xp_to_next": 1302621,
+        "xp_total": 77189434
+      },
+      {
+        "level": 168,
+        "xp_to_next": 1317045,
+        "xp_total": 78506479
+      },
+      {
+        "level": 169,
+        "xp_to_next": 1331543,
+        "xp_total": 79838022
+      },
+      {
+        "level": 170,
+        "xp_to_next": 1346113,
+        "xp_total": 81184135
+      },
+      {
+        "level": 171,
+        "xp_to_next": 1360755,
+        "xp_total": 82544890
+      },
+      {
+        "level": 172,
+        "xp_to_next": 1375471,
+        "xp_total": 83920361
+      },
+      {
+        "level": 173,
+        "xp_to_next": 1390259,
+        "xp_total": 85310620
+      },
+      {
+        "level": 174,
+        "xp_to_next": 1405120,
+        "xp_total": 86715740
+      },
+      {
+        "level": 175,
+        "xp_to_next": 1420053,
+        "xp_total": 88135793
+      },
+      {
+        "level": 176,
+        "xp_to_next": 1435059,
+        "xp_total": 89570852
+      },
+      {
+        "level": 177,
+        "xp_to_next": 1450137,
+        "xp_total": 91020989
+      },
+      {
+        "level": 178,
+        "xp_to_next": 1465287,
+        "xp_total": 92486276
+      },
+      {
+        "level": 179,
+        "xp_to_next": 1480510,
+        "xp_total": 93966786
+      },
+      {
+        "level": 180,
+        "xp_to_next": 1495805,
+        "xp_total": 95462591
+      },
+      {
+        "level": 181,
+        "xp_to_next": 1511172,
+        "xp_total": 96973763
+      },
+      {
+        "level": 182,
+        "xp_to_next": 1526611,
+        "xp_total": 98500374
+      },
+      {
+        "level": 183,
+        "xp_to_next": 1542123,
+        "xp_total": 100042497
+      },
+      {
+        "level": 184,
+        "xp_to_next": 1557706,
+        "xp_total": 101600203
+      },
+      {
+        "level": 185,
+        "xp_to_next": 1573361,
+        "xp_total": 103173564
+      },
+      {
+        "level": 186,
+        "xp_to_next": 1589088,
+        "xp_total": 104762652
+      },
+      {
+        "level": 187,
+        "xp_to_next": 1604887,
+        "xp_total": 106367539
+      },
+      {
+        "level": 188,
+        "xp_to_next": 1620757,
+        "xp_total": 107988296
+      },
+      {
+        "level": 189,
+        "xp_to_next": 1636700,
+        "xp_total": 109624996
+      },
+      {
+        "level": 190,
+        "xp_to_next": 1652714,
+        "xp_total": 111277710
+      },
+      {
+        "level": 191,
+        "xp_to_next": 1668799,
+        "xp_total": 112946509
+      },
+      {
+        "level": 192,
+        "xp_to_next": 1684956,
+        "xp_total": 114631465
+      },
+      {
+        "level": 193,
+        "xp_to_next": 1701185,
+        "xp_total": 116332650
+      },
+      {
+        "level": 194,
+        "xp_to_next": 1717485,
+        "xp_total": 118050135
+      },
+      {
+        "level": 195,
+        "xp_to_next": 1733856,
+        "xp_total": 119783991
+      },
+      {
+        "level": 196,
+        "xp_to_next": 1750298,
+        "xp_total": 121534289
+      },
+      {
+        "level": 197,
+        "xp_to_next": 1766812,
+        "xp_total": 123301101
+      },
+      {
+        "level": 198,
+        "xp_to_next": 1783397,
+        "xp_total": 125084498
+      },
+      {
+        "level": 199,
+        "xp_to_next": 1800053,
+        "xp_total": 126884551
+      },
+      {
+        "level": 200,
+        "xp_to_next": 1816780,
+        "xp_total": 128701331
+      },
+      {
+        "level": 201,
+        "xp_to_next": 1833579,
+        "xp_total": 130534910
+      },
+      {
+        "level": 202,
+        "xp_to_next": 1850448,
+        "xp_total": 132385358
+      },
+      {
+        "level": 203,
+        "xp_to_next": 1867388,
+        "xp_total": 134252746
+      },
+      {
+        "level": 204,
+        "xp_to_next": 1884399,
+        "xp_total": 136137145
+      },
+      {
+        "level": 205,
+        "xp_to_next": 1901481,
+        "xp_total": 138038626
+      },
+      {
+        "level": 206,
+        "xp_to_next": 1918633,
+        "xp_total": 139957259
+      },
+      {
+        "level": 207,
+        "xp_to_next": 1935857,
+        "xp_total": 141893116
+      },
+      {
+        "level": 208,
+        "xp_to_next": 1953151,
+        "xp_total": 143846267
+      },
+      {
+        "level": 209,
+        "xp_to_next": 1970515,
+        "xp_total": 145816782
+      },
+      {
+        "level": 210,
+        "xp_to_next": 1987950,
+        "xp_total": 147804732
+      },
+      {
+        "level": 211,
+        "xp_to_next": 2005456,
+        "xp_total": 149810188
+      },
+      {
+        "level": 212,
+        "xp_to_next": 2023032,
+        "xp_total": 151833220
+      },
+      {
+        "level": 213,
+        "xp_to_next": 2040679,
+        "xp_total": 153873899
+      },
+      {
+        "level": 214,
+        "xp_to_next": 2058395,
+        "xp_total": 155932294
+      },
+      {
+        "level": 215,
+        "xp_to_next": 2076183,
+        "xp_total": 158008477
+      },
+      {
+        "level": 216,
+        "xp_to_next": 2094040,
+        "xp_total": 160102517
+      },
+      {
+        "level": 217,
+        "xp_to_next": 2111968,
+        "xp_total": 162214485
+      },
+      {
+        "level": 218,
+        "xp_to_next": 2129966,
+        "xp_total": 164344451
+      },
+      {
+        "level": 219,
+        "xp_to_next": 2148034,
+        "xp_total": 166492485
+      },
+      {
+        "level": 220,
+        "xp_to_next": 2166172,
+        "xp_total": 168658657
+      },
+      {
+        "level": 221,
+        "xp_to_next": 2184380,
+        "xp_total": 170843037
+      },
+      {
+        "level": 222,
+        "xp_to_next": 2202658,
+        "xp_total": 173045695
+      },
+      {
+        "level": 223,
+        "xp_to_next": 2221006,
+        "xp_total": 175266701
+      },
+      {
+        "level": 224,
+        "xp_to_next": 2239423,
+        "xp_total": 177506124
+      },
+      {
+        "level": 225,
+        "xp_to_next": 2257911,
+        "xp_total": 179764035
+      },
+      {
+        "level": 226,
+        "xp_to_next": 2276469,
+        "xp_total": 182040504
+      },
+      {
+        "level": 227,
+        "xp_to_next": 2295096,
+        "xp_total": 184335600
+      },
+      {
+        "level": 228,
+        "xp_to_next": 2313793,
+        "xp_total": 186649393
+      },
+      {
+        "level": 229,
+        "xp_to_next": 2332559,
+        "xp_total": 188981952
+      },
+      {
+        "level": 230,
+        "xp_to_next": 2351395,
+        "xp_total": 191333347
+      },
+      {
+        "level": 231,
+        "xp_to_next": 2370301,
+        "xp_total": 193703648
+      },
+      {
+        "level": 232,
+        "xp_to_next": 2389276,
+        "xp_total": 196092924
+      },
+      {
+        "level": 233,
+        "xp_to_next": 2408321,
+        "xp_total": 198501245
+      },
+      {
+        "level": 234,
+        "xp_to_next": 2427435,
+        "xp_total": 200928680
+      },
+      {
+        "level": 235,
+        "xp_to_next": 2446618,
+        "xp_total": 203375298
+      },
+      {
+        "level": 236,
+        "xp_to_next": 2465871,
+        "xp_total": 205841169
+      },
+      {
+        "level": 237,
+        "xp_to_next": 2485193,
+        "xp_total": 208326362
+      },
+      {
+        "level": 238,
+        "xp_to_next": 2504584,
+        "xp_total": 210830946
+      },
+      {
+        "level": 239,
+        "xp_to_next": 2524045,
+        "xp_total": 213354991
+      },
+      {
+        "level": 240,
+        "xp_to_next": 2543574,
+        "xp_total": 215898565
+      },
+      {
+        "level": 241,
+        "xp_to_next": 2563173,
+        "xp_total": 218461738
+      },
+      {
+        "level": 242,
+        "xp_to_next": 2582841,
+        "xp_total": 221044579
+      },
+      {
+        "level": 243,
+        "xp_to_next": 2602578,
+        "xp_total": 223647157
+      },
+      {
+        "level": 244,
+        "xp_to_next": 2622384,
+        "xp_total": 226269541
+      },
+      {
+        "level": 245,
+        "xp_to_next": 2642259,
+        "xp_total": 228911800
+      },
+      {
+        "level": 246,
+        "xp_to_next": 2662202,
+        "xp_total": 231574002
+      },
+      {
+        "level": 247,
+        "xp_to_next": 2682215,
+        "xp_total": 234256217
+      },
+      {
+        "level": 248,
+        "xp_to_next": 2702296,
+        "xp_total": 236958513
+      },
+      {
+        "level": 249,
+        "xp_to_next": 2722446,
+        "xp_total": 239680959
+      },
+      {
+        "level": 250,
+        "xp_to_next": 2742665,
+        "xp_total": 242423624
+      },
+      {
+        "level": 251,
+        "xp_to_next": 2762953,
+        "xp_total": 245186577
+      },
+      {
+        "level": 252,
+        "xp_to_next": 2783309,
+        "xp_total": 247969886
+      },
+      {
+        "level": 253,
+        "xp_to_next": 2803734,
+        "xp_total": 250773620
+      },
+      {
+        "level": 254,
+        "xp_to_next": 2824227,
+        "xp_total": 253597847
+      },
+      {
+        "level": 255,
+        "xp_to_next": 2844789,
+        "xp_total": 256442636
+      },
+      {
+        "level": 256,
+        "xp_to_next": 2865420,
+        "xp_total": 259308056
+      },
+      {
+        "level": 257,
+        "xp_to_next": 2886118,
+        "xp_total": 262194174
+      },
+      {
+        "level": 258,
+        "xp_to_next": 2906886,
+        "xp_total": 265101060
+      },
+      {
+        "level": 259,
+        "xp_to_next": 2927721,
+        "xp_total": 268028781
+      },
+      {
+        "level": 260,
+        "xp_to_next": 2948625,
+        "xp_total": 270977406
+      },
+      {
+        "level": 261,
+        "xp_to_next": 2969598,
+        "xp_total": 273947004
+      },
+      {
+        "level": 262,
+        "xp_to_next": 2990638,
+        "xp_total": 276937642
+      },
+      {
+        "level": 263,
+        "xp_to_next": 3011747,
+        "xp_total": 279949389
+      },
+      {
+        "level": 264,
+        "xp_to_next": 3032924,
+        "xp_total": 282982313
+      },
+      {
+        "level": 265,
+        "xp_to_next": 3054169,
+        "xp_total": 286036482
+      },
+      {
+        "level": 266,
+        "xp_to_next": 3075482,
+        "xp_total": 289111964
+      },
+      {
+        "level": 267,
+        "xp_to_next": 3096863,
+        "xp_total": 292208827
+      },
+      {
+        "level": 268,
+        "xp_to_next": 3118312,
+        "xp_total": 295327139
+      },
+      {
+        "level": 269,
+        "xp_to_next": 3139829,
+        "xp_total": 298466968
+      },
+      {
+        "level": 270,
+        "xp_to_next": 3161414,
+        "xp_total": 301628382
+      },
+      {
+        "level": 271,
+        "xp_to_next": 3183067,
+        "xp_total": 304811449
+      },
+      {
+        "level": 272,
+        "xp_to_next": 3204788,
+        "xp_total": 308016237
+      },
+      {
+        "level": 273,
+        "xp_to_next": 3226577,
+        "xp_total": 311242814
+      },
+      {
+        "level": 274,
+        "xp_to_next": 3248433,
+        "xp_total": 314491247
+      },
+      {
+        "level": 275,
+        "xp_to_next": 3270357,
+        "xp_total": 317761604
+      },
+      {
+        "level": 276,
+        "xp_to_next": 3292349,
+        "xp_total": 321053953
+      },
+      {
+        "level": 277,
+        "xp_to_next": 3314409,
+        "xp_total": 324368362
+      },
+      {
+        "level": 278,
+        "xp_to_next": 3336536,
+        "xp_total": 327704898
+      },
+      {
+        "level": 279,
+        "xp_to_next": 3358731,
+        "xp_total": 331063629
+      },
+      {
+        "level": 280,
+        "xp_to_next": 3380994,
+        "xp_total": 334444623
+      },
+      {
+        "level": 281,
+        "xp_to_next": 3403324,
+        "xp_total": 337847947
+      },
+      {
+        "level": 282,
+        "xp_to_next": 3425721,
+        "xp_total": 341273668
+      },
+      {
+        "level": 283,
+        "xp_to_next": 3448186,
+        "xp_total": 344721854
+      },
+      {
+        "level": 284,
+        "xp_to_next": 3470718,
+        "xp_total": 348192572
+      },
+      {
+        "level": 285,
+        "xp_to_next": 3493318,
+        "xp_total": 351685890
+      },
+      {
+        "level": 286,
+        "xp_to_next": 3515985,
+        "xp_total": 355201875
+      },
+      {
+        "level": 287,
+        "xp_to_next": 3538720,
+        "xp_total": 358740595
+      },
+      {
+        "level": 288,
+        "xp_to_next": 3561521,
+        "xp_total": 362302116
+      },
+      {
+        "level": 289,
+        "xp_to_next": 3584390,
+        "xp_total": 365886506
+      },
+      {
+        "level": 290,
+        "xp_to_next": 3607326,
+        "xp_total": 369493832
+      },
+      {
+        "level": 291,
+        "xp_to_next": 3630330,
+        "xp_total": 373124162
+      },
+      {
+        "level": 292,
+        "xp_to_next": 3653400,
+        "xp_total": 376777562
+      },
+      {
+        "level": 293,
+        "xp_to_next": 3676538,
+        "xp_total": 380454100
+      },
+      {
+        "level": 294,
+        "xp_to_next": 3699743,
+        "xp_total": 384153843
+      },
+      {
+        "level": 295,
+        "xp_to_next": 3723014,
+        "xp_total": 387876857
+      },
+      {
+        "level": 296,
+        "xp_to_next": 3746353,
+        "xp_total": 391623210
+      },
+      {
+        "level": 297,
+        "xp_to_next": 3769759,
+        "xp_total": 395392969
+      },
+      {
+        "level": 298,
+        "xp_to_next": 3793231,
+        "xp_total": 399186200
+      },
+      {
+        "level": 299,
+        "xp_to_next": 3816771,
+        "xp_total": 403002971
+      },
+      {
+        "level": 300,
+        "xp_to_next": 3840377,
+        "xp_total": 406843348
+      }
+    ],
+    "immortality_curve": [
+      {
+        "immortality_level": 1,
+        "xp_to_next": 5000000,
+        "bonus_atk_pct": 0.5,
+        "bonus_hp_pct": 0.5
+      },
+      {
+        "immortality_level": 2,
+        "xp_to_next": 15157165,
+        "bonus_atk_pct": 1.0,
+        "bonus_hp_pct": 1.0
+      },
+      {
+        "immortality_level": 3,
+        "xp_to_next": 28997730,
+        "bonus_atk_pct": 1.5,
+        "bonus_hp_pct": 1.5
+      },
+      {
+        "immortality_level": 4,
+        "xp_to_next": 45947934,
+        "bonus_atk_pct": 2.0,
+        "bonus_hp_pct": 2.0
+      },
+      {
+        "immortality_level": 5,
+        "xp_to_next": 65663195,
+        "bonus_atk_pct": 2.5,
+        "bonus_hp_pct": 2.5
+      },
+      {
+        "immortality_level": 6,
+        "xp_to_next": 87904681,
+        "bonus_atk_pct": 3.0,
+        "bonus_hp_pct": 3.0
+      },
+      {
+        "immortality_level": 7,
+        "xp_to_next": 112493354,
+        "bonus_atk_pct": 3.5,
+        "bonus_hp_pct": 3.5
+      },
+      {
+        "immortality_level": 8,
+        "xp_to_next": 139288090,
+        "bonus_atk_pct": 4.0,
+        "bonus_hp_pct": 4.0
+      },
+      {
+        "immortality_level": 9,
+        "xp_to_next": 168173676,
+        "bonus_atk_pct": 4.5,
+        "bonus_hp_pct": 4.5
+      },
+      {
+        "immortality_level": 10,
+        "xp_to_next": 199053585,
+        "bonus_atk_pct": 5.0,
+        "bonus_hp_pct": 5.0
+      },
+      {
+        "immortality_level": 11,
+        "xp_to_next": 231845302,
+        "bonus_atk_pct": 5.5,
+        "bonus_hp_pct": 5.5
+      },
+      {
+        "immortality_level": 12,
+        "xp_to_next": 266477164,
+        "bonus_atk_pct": 6.0,
+        "bonus_hp_pct": 6.0
+      },
+      {
+        "immortality_level": 13,
+        "xp_to_next": 302886117,
+        "bonus_atk_pct": 6.5,
+        "bonus_hp_pct": 6.5
+      },
+      {
+        "immortality_level": 14,
+        "xp_to_next": 341016082,
+        "bonus_atk_pct": 7.0,
+        "bonus_hp_pct": 7.0
+      },
+      {
+        "immortality_level": 15,
+        "xp_to_next": 380816729,
+        "bonus_atk_pct": 7.5,
+        "bonus_hp_pct": 7.5
+      },
+      {
+        "immortality_level": 16,
+        "xp_to_next": 422242531,
+        "bonus_atk_pct": 8.0,
+        "bonus_hp_pct": 8.0
+      },
+      {
+        "immortality_level": 17,
+        "xp_to_next": 465252031,
+        "bonus_atk_pct": 8.5,
+        "bonus_hp_pct": 8.5
+      },
+      {
+        "immortality_level": 18,
+        "xp_to_next": 509807256,
+        "bonus_atk_pct": 9.0,
+        "bonus_hp_pct": 9.0
+      },
+      {
+        "immortality_level": 19,
+        "xp_to_next": 555873238,
+        "bonus_atk_pct": 9.5,
+        "bonus_hp_pct": 9.5
+      },
+      {
+        "immortality_level": 20,
+        "xp_to_next": 603417633,
+        "bonus_atk_pct": 10.0,
+        "bonus_hp_pct": 10.0
+      },
+      {
+        "immortality_level": 21,
+        "xp_to_next": 652410400,
+        "bonus_atk_pct": 10.5,
+        "bonus_hp_pct": 10.5
+      },
+      {
+        "immortality_level": 22,
+        "xp_to_next": 702823531,
+        "bonus_atk_pct": 11.0,
+        "bonus_hp_pct": 11.0
+      },
+      {
+        "immortality_level": 23,
+        "xp_to_next": 754630826,
+        "bonus_atk_pct": 11.5,
+        "bonus_hp_pct": 11.5
+      },
+      {
+        "immortality_level": 24,
+        "xp_to_next": 807807704,
+        "bonus_atk_pct": 12.0,
+        "bonus_hp_pct": 12.0
+      },
+      {
+        "immortality_level": 25,
+        "xp_to_next": 862331038,
+        "bonus_atk_pct": 12.5,
+        "bonus_hp_pct": 12.5
+      },
+      {
+        "immortality_level": 26,
+        "xp_to_next": 918179011,
+        "bonus_atk_pct": 13.0,
+        "bonus_hp_pct": 13.0
+      },
+      {
+        "immortality_level": 27,
+        "xp_to_next": 975330997,
+        "bonus_atk_pct": 13.5,
+        "bonus_hp_pct": 13.5
+      },
+      {
+        "immortality_level": 28,
+        "xp_to_next": 1033767452,
+        "bonus_atk_pct": 14.0,
+        "bonus_hp_pct": 14.0
+      },
+      {
+        "immortality_level": 29,
+        "xp_to_next": 1093469820,
+        "bonus_atk_pct": 14.5,
+        "bonus_hp_pct": 14.5
+      },
+      {
+        "immortality_level": 30,
+        "xp_to_next": 1154420451,
+        "bonus_atk_pct": 15.0,
+        "bonus_hp_pct": 15.0
+      },
+      {
+        "immortality_level": 31,
+        "xp_to_next": 1216602527,
+        "bonus_atk_pct": 15.5,
+        "bonus_hp_pct": 15.5
+      },
+      {
+        "immortality_level": 32,
+        "xp_to_next": 1280000000,
+        "bonus_atk_pct": 16.0,
+        "bonus_hp_pct": 16.0
+      },
+      {
+        "immortality_level": 33,
+        "xp_to_next": 1344597526,
+        "bonus_atk_pct": 16.5,
+        "bonus_hp_pct": 16.5
+      },
+      {
+        "immortality_level": 34,
+        "xp_to_next": 1410380424,
+        "bonus_atk_pct": 17.0,
+        "bonus_hp_pct": 17.0
+      },
+      {
+        "immortality_level": 35,
+        "xp_to_next": 1477334620,
+        "bonus_atk_pct": 17.5,
+        "bonus_hp_pct": 17.5
+      },
+      {
+        "immortality_level": 36,
+        "xp_to_next": 1545446607,
+        "bonus_atk_pct": 18.0,
+        "bonus_hp_pct": 18.0
+      },
+      {
+        "immortality_level": 37,
+        "xp_to_next": 1614703411,
+        "bonus_atk_pct": 18.5,
+        "bonus_hp_pct": 18.5
+      },
+      {
+        "immortality_level": 38,
+        "xp_to_next": 1685092551,
+        "bonus_atk_pct": 19.0,
+        "bonus_hp_pct": 19.0
+      },
+      {
+        "immortality_level": 39,
+        "xp_to_next": 1756602010,
+        "bonus_atk_pct": 19.5,
+        "bonus_hp_pct": 19.5
+      },
+      {
+        "immortality_level": 40,
+        "xp_to_next": 1829220207,
+        "bonus_atk_pct": 20.0,
+        "bonus_hp_pct": 20.0
+      },
+      {
+        "immortality_level": 41,
+        "xp_to_next": 1902935968,
+        "bonus_atk_pct": 20.5,
+        "bonus_hp_pct": 20.5
+      },
+      {
+        "immortality_level": 42,
+        "xp_to_next": 1977738504,
+        "bonus_atk_pct": 21.0,
+        "bonus_hp_pct": 21.0
+      },
+      {
+        "immortality_level": 43,
+        "xp_to_next": 2053617389,
+        "bonus_atk_pct": 21.5,
+        "bonus_hp_pct": 21.5
+      },
+      {
+        "immortality_level": 44,
+        "xp_to_next": 2130562539,
+        "bonus_atk_pct": 22.0,
+        "bonus_hp_pct": 22.0
+      },
+      {
+        "immortality_level": 45,
+        "xp_to_next": 2208564191,
+        "bonus_atk_pct": 22.5,
+        "bonus_hp_pct": 22.5
+      },
+      {
+        "immortality_level": 46,
+        "xp_to_next": 2287612890,
+        "bonus_atk_pct": 23.0,
+        "bonus_hp_pct": 23.0
+      },
+      {
+        "immortality_level": 47,
+        "xp_to_next": 2367699470,
+        "bonus_atk_pct": 23.5,
+        "bonus_hp_pct": 23.5
+      },
+      {
+        "immortality_level": 48,
+        "xp_to_next": 2448815041,
+        "bonus_atk_pct": 24.0,
+        "bonus_hp_pct": 24.0
+      },
+      {
+        "immortality_level": 49,
+        "xp_to_next": 2530950972,
+        "bonus_atk_pct": 24.5,
+        "bonus_hp_pct": 24.5
+      },
+      {
+        "immortality_level": 50,
+        "xp_to_next": 2614098881,
+        "bonus_atk_pct": 25.0,
+        "bonus_hp_pct": 25.0
+      },
+      {
+        "immortality_level": 51,
+        "xp_to_next": 2698250623,
+        "bonus_atk_pct": 25.5,
+        "bonus_hp_pct": 25.5
+      },
+      {
+        "immortality_level": 52,
+        "xp_to_next": 2783398277,
+        "bonus_atk_pct": 26.0,
+        "bonus_hp_pct": 26.0
+      },
+      {
+        "immortality_level": 53,
+        "xp_to_next": 2869534137,
+        "bonus_atk_pct": 26.5,
+        "bonus_hp_pct": 26.5
+      },
+      {
+        "immortality_level": 54,
+        "xp_to_next": 2956650701,
+        "bonus_atk_pct": 27.0,
+        "bonus_hp_pct": 27.0
+      },
+      {
+        "immortality_level": 55,
+        "xp_to_next": 3044740664,
+        "bonus_atk_pct": 27.5,
+        "bonus_hp_pct": 27.5
+      },
+      {
+        "immortality_level": 56,
+        "xp_to_next": 3133796906,
+        "bonus_atk_pct": 28.0,
+        "bonus_hp_pct": 28.0
+      },
+      {
+        "immortality_level": 57,
+        "xp_to_next": 3223812489,
+        "bonus_atk_pct": 28.5,
+        "bonus_hp_pct": 28.5
+      },
+      {
+        "immortality_level": 58,
+        "xp_to_next": 3314780642,
+        "bonus_atk_pct": 29.0,
+        "bonus_hp_pct": 29.0
+      },
+      {
+        "immortality_level": 59,
+        "xp_to_next": 3406694763,
+        "bonus_atk_pct": 29.5,
+        "bonus_hp_pct": 29.5
+      },
+      {
+        "immortality_level": 60,
+        "xp_to_next": 3499548404,
+        "bonus_atk_pct": 30.0,
+        "bonus_hp_pct": 30.0
+      },
+      {
+        "immortality_level": 61,
+        "xp_to_next": 3593335271,
+        "bonus_atk_pct": 30.5,
+        "bonus_hp_pct": 30.5
+      },
+      {
+        "immortality_level": 62,
+        "xp_to_next": 3688049212,
+        "bonus_atk_pct": 31.0,
+        "bonus_hp_pct": 31.0
+      },
+      {
+        "immortality_level": 63,
+        "xp_to_next": 3783684217,
+        "bonus_atk_pct": 31.5,
+        "bonus_hp_pct": 31.5
+      },
+      {
+        "immortality_level": 64,
+        "xp_to_next": 3880234410,
+        "bonus_atk_pct": 32.0,
+        "bonus_hp_pct": 32.0
+      },
+      {
+        "immortality_level": 65,
+        "xp_to_next": 3977694043,
+        "bonus_atk_pct": 32.5,
+        "bonus_hp_pct": 32.5
+      },
+      {
+        "immortality_level": 66,
+        "xp_to_next": 4076057493,
+        "bonus_atk_pct": 33.0,
+        "bonus_hp_pct": 33.0
+      },
+      {
+        "immortality_level": 67,
+        "xp_to_next": 4175319258,
+        "bonus_atk_pct": 33.5,
+        "bonus_hp_pct": 33.5
+      },
+      {
+        "immortality_level": 68,
+        "xp_to_next": 4275473949,
+        "bonus_atk_pct": 34.0,
+        "bonus_hp_pct": 34.0
+      },
+      {
+        "immortality_level": 69,
+        "xp_to_next": 4376516292,
+        "bonus_atk_pct": 34.5,
+        "bonus_hp_pct": 34.5
+      },
+      {
+        "immortality_level": 70,
+        "xp_to_next": 4478441116,
+        "bonus_atk_pct": 35.0,
+        "bonus_hp_pct": 35.0
+      },
+      {
+        "immortality_level": 71,
+        "xp_to_next": 4581243357,
+        "bonus_atk_pct": 35.5,
+        "bonus_hp_pct": 35.5
+      },
+      {
+        "immortality_level": 72,
+        "xp_to_next": 4684918051,
+        "bonus_atk_pct": 36.0,
+        "bonus_hp_pct": 36.0
+      },
+      {
+        "immortality_level": 73,
+        "xp_to_next": 4789460330,
+        "bonus_atk_pct": 36.5,
+        "bonus_hp_pct": 36.5
+      },
+      {
+        "immortality_level": 74,
+        "xp_to_next": 4894865421,
+        "bonus_atk_pct": 37.0,
+        "bonus_hp_pct": 37.0
+      },
+      {
+        "immortality_level": 75,
+        "xp_to_next": 5001128640,
+        "bonus_atk_pct": 37.5,
+        "bonus_hp_pct": 37.5
+      },
+      {
+        "immortality_level": 76,
+        "xp_to_next": 5108245392,
+        "bonus_atk_pct": 38.0,
+        "bonus_hp_pct": 38.0
+      },
+      {
+        "immortality_level": 77,
+        "xp_to_next": 5216211167,
+        "bonus_atk_pct": 38.5,
+        "bonus_hp_pct": 38.5
+      },
+      {
+        "immortality_level": 78,
+        "xp_to_next": 5325021537,
+        "bonus_atk_pct": 39.0,
+        "bonus_hp_pct": 39.0
+      },
+      {
+        "immortality_level": 79,
+        "xp_to_next": 5434672153,
+        "bonus_atk_pct": 39.5,
+        "bonus_hp_pct": 39.5
+      },
+      {
+        "immortality_level": 80,
+        "xp_to_next": 5545158745,
+        "bonus_atk_pct": 40.0,
+        "bonus_hp_pct": 40.0
+      },
+      {
+        "immortality_level": 81,
+        "xp_to_next": 5656477116,
+        "bonus_atk_pct": 40.5,
+        "bonus_hp_pct": 40.5
+      },
+      {
+        "immortality_level": 82,
+        "xp_to_next": 5768623145,
+        "bonus_atk_pct": 41.0,
+        "bonus_hp_pct": 41.0
+      },
+      {
+        "immortality_level": 83,
+        "xp_to_next": 5881592778,
+        "bonus_atk_pct": 41.5,
+        "bonus_hp_pct": 41.5
+      },
+      {
+        "immortality_level": 84,
+        "xp_to_next": 5995382032,
+        "bonus_atk_pct": 42.0,
+        "bonus_hp_pct": 42.0
+      },
+      {
+        "immortality_level": 85,
+        "xp_to_next": 6109986989,
+        "bonus_atk_pct": 42.5,
+        "bonus_hp_pct": 42.5
+      },
+      {
+        "immortality_level": 86,
+        "xp_to_next": 6225403798,
+        "bonus_atk_pct": 43.0,
+        "bonus_hp_pct": 43.0
+      },
+      {
+        "immortality_level": 87,
+        "xp_to_next": 6341628668,
+        "bonus_atk_pct": 43.5,
+        "bonus_hp_pct": 43.5
+      },
+      {
+        "immortality_level": 88,
+        "xp_to_next": 6458657873,
+        "bonus_atk_pct": 44.0,
+        "bonus_hp_pct": 44.0
+      },
+      {
+        "immortality_level": 89,
+        "xp_to_next": 6576487742,
+        "bonus_atk_pct": 44.5,
+        "bonus_hp_pct": 44.5
+      },
+      {
+        "immortality_level": 90,
+        "xp_to_next": 6695114665,
+        "bonus_atk_pct": 45.0,
+        "bonus_hp_pct": 45.0
+      },
+      {
+        "immortality_level": 91,
+        "xp_to_next": 6814535087,
+        "bonus_atk_pct": 45.5,
+        "bonus_hp_pct": 45.5
+      },
+      {
+        "immortality_level": 92,
+        "xp_to_next": 6934745510,
+        "bonus_atk_pct": 46.0,
+        "bonus_hp_pct": 46.0
+      },
+      {
+        "immortality_level": 93,
+        "xp_to_next": 7055742487,
+        "bonus_atk_pct": 46.5,
+        "bonus_hp_pct": 46.5
+      },
+      {
+        "immortality_level": 94,
+        "xp_to_next": 7177522624,
+        "bonus_atk_pct": 47.0,
+        "bonus_hp_pct": 47.0
+      },
+      {
+        "immortality_level": 95,
+        "xp_to_next": 7300082577,
+        "bonus_atk_pct": 47.5,
+        "bonus_hp_pct": 47.5
+      },
+      {
+        "immortality_level": 96,
+        "xp_to_next": 7423419052,
+        "bonus_atk_pct": 48.0,
+        "bonus_hp_pct": 48.0
+      },
+      {
+        "immortality_level": 97,
+        "xp_to_next": 7547528804,
+        "bonus_atk_pct": 48.5,
+        "bonus_hp_pct": 48.5
+      },
+      {
+        "immortality_level": 98,
+        "xp_to_next": 7672408634,
+        "bonus_atk_pct": 49.0,
+        "bonus_hp_pct": 49.0
+      },
+      {
+        "immortality_level": 99,
+        "xp_to_next": 7798055390,
+        "bonus_atk_pct": 49.5,
+        "bonus_hp_pct": 49.5
+      },
+      {
+        "immortality_level": 100,
+        "xp_to_next": 7924465962,
+        "bonus_atk_pct": 50.0,
+        "bonus_hp_pct": 50.0
+      }
+    ],
+    "unlocks": [
+      {
+        "level": 1,
+        "feature_ru": "Бой"
+      },
+      {
+        "level": 5,
+        "feature_ru": "AUTO-бой"
+      },
+      {
+        "level": 10,
+        "feature_ru": "Питомец"
+      },
+      {
+        "level": 15,
+        "feature_ru": "Заточка"
+      },
+      {
+        "level": 20,
+        "feature_ru": "Скакун"
+      },
+      {
+        "level": 25,
+        "feature_ru": "Подземелья"
+      },
+      {
+        "level": 30,
+        "feature_ru": "Крылья"
+      },
+      {
+        "level": 40,
+        "feature_ru": "Первая профессия"
+      },
+      {
+        "level": 50,
+        "feature_ru": "Руны"
+      },
+      {
+        "level": 60,
+        "feature_ru": "Форма"
+      },
+      {
+        "level": 70,
+        "feature_ru": "Башня испытаний"
+      },
+      {
+        "level": 80,
+        "feature_ru": "Артефакты"
+      },
+      {
+        "level": 100,
+        "feature_ru": "Подкласс"
+      },
+      {
+        "level": 120,
+        "feature_ru": "Созвездия"
+      },
+      {
+        "level": 150,
+        "feature_ru": "Вторая форма"
+      },
+      {
+        "level": 200,
+        "feature_ru": "Профессия III"
+      },
+      {
+        "level": 250,
+        "feature_ru": "Третья форма"
+      },
+      {
+        "level": 300,
+        "feature_ru": "Бессмертие"
+      }
+    ],
+    "enhancement": [
+      {
+        "plus": 1,
+        "success_chance_pct": 100.0,
+        "stat_bonus_pct": 5.0,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 2,
+        "success_chance_pct": 96.6,
+        "stat_bonus_pct": 10.8,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 3,
+        "success_chance_pct": 93.2,
+        "stat_bonus_pct": 17.2,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 4,
+        "success_chance_pct": 89.8,
+        "stat_bonus_pct": 24.0,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 5,
+        "success_chance_pct": 86.4,
+        "stat_bonus_pct": 31.2,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 6,
+        "success_chance_pct": 83.0,
+        "stat_bonus_pct": 38.7,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 7,
+        "success_chance_pct": 79.6,
+        "stat_bonus_pct": 46.5,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 8,
+        "success_chance_pct": 76.2,
+        "stat_bonus_pct": 54.6,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 9,
+        "success_chance_pct": 72.8,
+        "stat_bonus_pct": 63.0,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 10,
+        "success_chance_pct": 69.4,
+        "stat_bonus_pct": 71.6,
+        "fail_penalty": "none",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 11,
+        "success_chance_pct": 66.0,
+        "stat_bonus_pct": 80.5,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 12,
+        "success_chance_pct": 62.6,
+        "stat_bonus_pct": 89.6,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 13,
+        "success_chance_pct": 59.2,
+        "stat_bonus_pct": 98.9,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 14,
+        "success_chance_pct": 55.8,
+        "stat_bonus_pct": 108.4,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 15,
+        "success_chance_pct": 52.4,
+        "stat_bonus_pct": 118.1,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 16,
+        "success_chance_pct": 48.0,
+        "stat_bonus_pct": 128.0,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 17,
+        "success_chance_pct": 43.1,
+        "stat_bonus_pct": 138.1,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 18,
+        "success_chance_pct": 37.8,
+        "stat_bonus_pct": 148.4,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 19,
+        "success_chance_pct": 32.3,
+        "stat_bonus_pct": 158.8,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 20,
+        "success_chance_pct": 26.6,
+        "stat_bonus_pct": 169.4,
+        "fail_penalty": "downgrade_1",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 21,
+        "success_chance_pct": 20.8,
+        "stat_bonus_pct": 180.2,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 22,
+        "success_chance_pct": 14.8,
+        "stat_bonus_pct": 191.2,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 23,
+        "success_chance_pct": 8.6,
+        "stat_bonus_pct": 202.3,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 24,
+        "success_chance_pct": 2.4,
+        "stat_bonus_pct": 213.6,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 25,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 225.0,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 26,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 236.6,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 27,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 248.3,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 28,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 260.2,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 29,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 272.2,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      },
+      {
+        "plus": 30,
+        "success_chance_pct": 1.0,
+        "stat_bonus_pct": 284.3,
+        "fail_penalty": "downgrade_to_20",
+        "protection_stone_from": 11
+      }
+    ],
+    "afk": {
+      "max_offline_hours": 24,
+      "efficiency_pct": 70,
+      "description_ru": "AFK-награды начисляются до 24 часов офлайна с эффективностью 70% от онлайна."
+    }
+  }
+}

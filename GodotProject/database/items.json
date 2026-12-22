@@ -1,0 +1,5900 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 300,
+  "slots": [
+    {
+      "id": "weapon",
+      "name_ru": "Оружие"
+    },
+    {
+      "id": "shield",
+      "name_ru": "Щит / вторая рука"
+    },
+    {
+      "id": "helmet",
+      "name_ru": "Шлем"
+    },
+    {
+      "id": "armor",
+      "name_ru": "Броня"
+    },
+    {
+      "id": "gloves",
+      "name_ru": "Перчатки"
+    },
+    {
+      "id": "boots",
+      "name_ru": "Сапоги"
+    },
+    {
+      "id": "belt",
+      "name_ru": "Пояс"
+    },
+    {
+      "id": "cloak",
+      "name_ru": "Плащ"
+    },
+    {
+      "id": "amulet",
+      "name_ru": "Амулет"
+    },
+    {
+      "id": "ring_1",
+      "name_ru": "Кольцо I"
+    },
+    {
+      "id": "ring_2",
+      "name_ru": "Кольцо II"
+    },
+    {
+      "id": "earring",
+      "name_ru": "Серьга"
+    },
+    {
+      "id": "bracelet",
+      "name_ru": "Браслет"
+    },
+    {
+      "id": "wings",
+      "name_ru": "Крылья"
+    },
+    {
+      "id": "pet_gear",
+      "name_ru": "Снаряжение питомца"
+    },
+    {
+      "id": "mount_gear",
+      "name_ru": "Снаряжение скакуна"
+    },
+    {
+      "id": "artifact",
+      "name_ru": "Артефакт"
+    },
+    {
+      "id": "rune",
+      "name_ru": "Руна"
+    }
+  ],
+  "rarities": [
+    {
+      "id": "common",
+      "name_ru": "Обычная",
+      "color": "#B8B8B8"
+    },
+    {
+      "id": "uncommon",
+      "name_ru": "Необычная",
+      "color": "#4CAF50"
+    },
+    {
+      "id": "rare",
+      "name_ru": "Редкая",
+      "color": "#2196F3"
+    },
+    {
+      "id": "epic",
+      "name_ru": "Эпическая",
+      "color": "#9C27B0"
+    },
+    {
+      "id": "legendary",
+      "name_ru": "Легендарная",
+      "color": "#FF9800"
+    },
+    {
+      "id": "mythic",
+      "name_ru": "Мифическая",
+      "color": "#F44336"
+    },
+    {
+      "id": "divine",
+      "name_ru": "Божественная",
+      "color": "#FFD700"
+    },
+    {
+      "id": "ancient",
+      "name_ru": "Древняя",
+      "color": "#00BCD4"
+    },
+    {
+      "id": "eternal",
+      "name_ru": "Вечная",
+      "color": "#E040FB"
+    },
+    {
+      "id": "primordial",
+      "name_ru": "Первозданная",
+      "color": "#FFFFFF"
+    }
+  ],
+  "weapon_types": [
+    {
+      "id": "sword",
+      "name_ru": "Меч"
+    },
+    {
+      "id": "greatsword",
+      "name_ru": "Двуручный меч"
+    },
+    {
+      "id": "dagger",
+      "name_ru": "Кинжал"
+    },
+    {
+      "id": "bow",
+      "name_ru": "Лук"
+    },
+    {
+      "id": "staff",
+      "name_ru": "Посох"
+    },
+    {
+      "id": "scythe",
+      "name_ru": "Коса"
+    },
+    {
+      "id": "scepter",
+      "name_ru": "Скипетр"
+    },
+    {
+      "id": "spear",
+      "name_ru": "Копьё"
+    },
+    {
+      "id": "twin_blades",
+      "name_ru": "Парные мечи"
+    },
+    {
+      "id": "orb",
+      "name_ru": "Сфера"
+    },
+    {
+      "id": "axe",
+      "name_ru": "Топор"
+    },
+    {
+      "id": "mace",
+      "name_ru": "Булава"
+    },
+    {
+      "id": "crossbow",
+      "name_ru": "Арбалет"
+    },
+    {
+      "id": "wand",
+      "name_ru": "Жезл"
+    },
+    {
+      "id": "claw",
+      "name_ru": "Когти"
+    },
+    {
+      "id": "hammer",
+      "name_ru": "Молот"
+    }
+  ],
+  "data": [
+    {
+      "id": "item_0001",
+      "name_ru": "Меч из бронзы Рассвета",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "sword",
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 14,
+        "def": 1,
+        "hp": 65
+      },
+      "affix_slots": 0,
+      "sell_price": 35
+    },
+    {
+      "id": "item_0002",
+      "name_ru": "Щит из бронзы Рассвета",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 5,
+        "def": 31,
+        "hp": 224
+      },
+      "affix_slots": 3,
+      "sell_price": 120
+    },
+    {
+      "id": "item_0003",
+      "name_ru": "Шлем из бронзы Рассвета",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 3,
+        "def": 21,
+        "hp": 156
+      },
+      "affix_slots": 2,
+      "sell_price": 84
+    },
+    {
+      "id": "item_0004",
+      "name_ru": "Доспех из бронзы Рассвета",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 2,
+        "def": 12,
+        "hp": 87
+      },
+      "affix_slots": 0,
+      "sell_price": 47
+    },
+    {
+      "id": "item_0005",
+      "name_ru": "Перчатки из бронзы Рассвета",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 5,
+        "def": 3,
+        "hp": 247
+      },
+      "affix_slots": 4,
+      "sell_price": 133
+    },
+    {
+      "id": "item_0006",
+      "name_ru": "Сапоги из бронзы Рассвета",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 4,
+        "def": 2,
+        "hp": 178
+      },
+      "affix_slots": 2,
+      "sell_price": 96
+    },
+    {
+      "id": "item_0007",
+      "name_ru": "Пояс из бронзы Рассвета",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 2,
+        "def": 1,
+        "hp": 110
+      },
+      "affix_slots": 1,
+      "sell_price": 59
+    },
+    {
+      "id": "item_0008",
+      "name_ru": "Плащ из бронзы Рассвета",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 6,
+        "def": 4,
+        "hp": 269
+      },
+      "affix_slots": 4,
+      "sell_price": 145
+    },
+    {
+      "id": "item_0009",
+      "name_ru": "Амулет из бронзы Рассвета",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 4,
+        "def": 3,
+        "hp": 201
+      },
+      "affix_slots": 3,
+      "sell_price": 108
+    },
+    {
+      "id": "item_0010",
+      "name_ru": "Кольцо силы из бронзы Рассвета",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 1,
+      "level_req": 10,
+      "base_stats": {
+        "atk": 3,
+        "def": 2,
+        "hp": 133
+      },
+      "affix_slots": 1,
+      "sell_price": 71
+    },
+    {
+      "id": "item_0011",
+      "name_ru": "Кольцо духа из бронзы Рассвета",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 3,
+        "def": 2,
+        "hp": 110
+      },
+      "affix_slots": 0,
+      "sell_price": 60
+    },
+    {
+      "id": "item_0012",
+      "name_ru": "Серьга из бронзы Рассвета",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 10,
+        "def": 6,
+        "hp": 379
+      },
+      "affix_slots": 3,
+      "sell_price": 206
+    },
+    {
+      "id": "item_0013",
+      "name_ru": "Браслет из бронзы Рассвета",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 7,
+        "def": 4,
+        "hp": 264
+      },
+      "affix_slots": 2,
+      "sell_price": 144
+    },
+    {
+      "id": "item_0014",
+      "name_ru": "Крылья из бронзы Рассвета",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 5,
+        "def": 3,
+        "hp": 187
+      },
+      "affix_slots": 1,
+      "sell_price": 102
+    },
+    {
+      "id": "item_0015",
+      "name_ru": "Ошейник из бронзы Рассвета",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 12,
+        "def": 8,
+        "hp": 456
+      },
+      "affix_slots": 4,
+      "sell_price": 249
+    },
+    {
+      "id": "item_0016",
+      "name_ru": "Седло из бронзы Рассвета",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 9,
+        "def": 6,
+        "hp": 340
+      },
+      "affix_slots": 3,
+      "sell_price": 185
+    },
+    {
+      "id": "item_0017",
+      "name_ru": "Артефакт из бронзы Рассвета",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 6,
+        "def": 4,
+        "hp": 225
+      },
+      "affix_slots": 1,
+      "sell_price": 122
+    },
+    {
+      "id": "item_0018",
+      "name_ru": "Руна из бронзы Рассвета",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 3,
+        "def": 2,
+        "hp": 110
+      },
+      "affix_slots": 0,
+      "sell_price": 60
+    },
+    {
+      "id": "item_0019",
+      "name_ru": "Двуручный меч из бронзы Зари",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "greatsword",
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 79,
+        "def": 6,
+        "hp": 379
+      },
+      "affix_slots": 3,
+      "sell_price": 206
+    },
+    {
+      "id": "item_0020",
+      "name_ru": "Щит из бронзы Зари",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 2,
+      "level_req": 20,
+      "base_stats": {
+        "atk": 7,
+        "def": 36,
+        "hp": 264
+      },
+      "affix_slots": 2,
+      "sell_price": 144
+    },
+    {
+      "id": "item_0021",
+      "name_ru": "Шлем из бронзы Зари",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 6,
+        "def": 28,
+        "hp": 209
+      },
+      "affix_slots": 0,
+      "sell_price": 114
+    },
+    {
+      "id": "item_0022",
+      "name_ru": "Доспех из бронзы Зари",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 17,
+        "def": 79,
+        "hp": 589
+      },
+      "affix_slots": 4,
+      "sell_price": 323
+    },
+    {
+      "id": "item_0023",
+      "name_ru": "Перчатки из бронзы Зари",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 12,
+        "def": 8,
+        "hp": 426
+      },
+      "affix_slots": 2,
+      "sell_price": 233
+    },
+    {
+      "id": "item_0024",
+      "name_ru": "Сапоги из бронзы Зари",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 7,
+        "def": 5,
+        "hp": 263
+      },
+      "affix_slots": 1,
+      "sell_price": 144
+    },
+    {
+      "id": "item_0025",
+      "name_ru": "Пояс из бронзы Зари",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 643
+      },
+      "affix_slots": 4,
+      "sell_price": 352
+    },
+    {
+      "id": "item_0026",
+      "name_ru": "Плащ из бронзы Зари",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 13,
+        "def": 9,
+        "hp": 480
+      },
+      "affix_slots": 3,
+      "sell_price": 263
+    },
+    {
+      "id": "item_0027",
+      "name_ru": "Амулет из бронзы Зари",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 10,
+        "def": 7,
+        "hp": 372
+      },
+      "affix_slots": 2,
+      "sell_price": 204
+    },
+    {
+      "id": "item_0028",
+      "name_ru": "Кольцо силы из бронзы Зари",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 6,
+        "def": 4,
+        "hp": 209
+      },
+      "affix_slots": 0,
+      "sell_price": 114
+    },
+    {
+      "id": "item_0029",
+      "name_ru": "Кольцо духа из бронзы Зари",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 17,
+        "def": 11,
+        "hp": 589
+      },
+      "affix_slots": 4,
+      "sell_price": 323
+    },
+    {
+      "id": "item_0030",
+      "name_ru": "Серьга из бронзы Зари",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 3,
+      "level_req": 30,
+      "base_stats": {
+        "atk": 12,
+        "def": 8,
+        "hp": 426
+      },
+      "affix_slots": 2,
+      "sell_price": 233
+    },
+    {
+      "id": "item_0031",
+      "name_ru": "Браслет из бронзы Зари",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 10,
+        "def": 6,
+        "hp": 340
+      },
+      "affix_slots": 1,
+      "sell_price": 187
+    },
+    {
+      "id": "item_0032",
+      "name_ru": "Крылья из бронзы Зари",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 24,
+        "def": 16,
+        "hp": 830
+      },
+      "affix_slots": 4,
+      "sell_price": 456
+    },
+    {
+      "id": "item_0033",
+      "name_ru": "Ошейник из бронзы Зари",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 619
+      },
+      "affix_slots": 3,
+      "sell_price": 340
+    },
+    {
+      "id": "item_0034",
+      "name_ru": "Седло из бронзы Зари",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 12,
+        "def": 8,
+        "hp": 409
+      },
+      "affix_slots": 1,
+      "sell_price": 225
+    },
+    {
+      "id": "item_0035",
+      "name_ru": "Артефакт из бронзы Зари",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 6,
+        "def": 4,
+        "hp": 200
+      },
+      "affix_slots": 0,
+      "sell_price": 110
+    },
+    {
+      "id": "item_0036",
+      "name_ru": "Руна из бронзы Зари",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 20,
+        "def": 13,
+        "hp": 690
+      },
+      "affix_slots": 3,
+      "sell_price": 379
+    },
+    {
+      "id": "item_0037",
+      "name_ru": "Кинжал из бронзы Теней",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "dagger",
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 98,
+        "def": 9,
+        "hp": 480
+      },
+      "affix_slots": 2,
+      "sell_price": 264
+    },
+    {
+      "id": "item_0038",
+      "name_ru": "Щит из бронзы Теней",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 8,
+        "def": 36,
+        "hp": 270
+      },
+      "affix_slots": 0,
+      "sell_price": 148
+    },
+    {
+      "id": "item_0039",
+      "name_ru": "Шлем из бронзы Теней",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 22,
+        "def": 102,
+        "hp": 760
+      },
+      "affix_slots": 4,
+      "sell_price": 418
+    },
+    {
+      "id": "item_0040",
+      "name_ru": "Доспех из бронзы Теней",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 4,
+      "level_req": 40,
+      "base_stats": {
+        "atk": 18,
+        "def": 83,
+        "hp": 619
+      },
+      "affix_slots": 3,
+      "sell_price": 340
+    },
+    {
+      "id": "item_0041",
+      "name_ru": "Перчатки из бронзы Теней",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 15,
+        "def": 10,
+        "hp": 502
+      },
+      "affix_slots": 1,
+      "sell_price": 276
+    },
+    {
+      "id": "item_0042",
+      "name_ru": "Сапоги из бронзы Теней",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 7,
+        "def": 5,
+        "hp": 245
+      },
+      "affix_slots": 0,
+      "sell_price": 135
+    },
+    {
+      "id": "item_0043",
+      "name_ru": "Пояс из бронзы Теней",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 25,
+        "def": 17,
+        "hp": 845
+      },
+      "affix_slots": 3,
+      "sell_price": 465
+    },
+    {
+      "id": "item_0044",
+      "name_ru": "Плащ из бронзы Теней",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 588
+      },
+      "affix_slots": 2,
+      "sell_price": 324
+    },
+    {
+      "id": "item_0045",
+      "name_ru": "Амулет из бронзы Теней",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 10,
+        "def": 6,
+        "hp": 330
+      },
+      "affix_slots": 0,
+      "sell_price": 182
+    },
+    {
+      "id": "item_0046",
+      "name_ru": "Кольцо силы из бронзы Теней",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 28,
+        "def": 19,
+        "hp": 931
+      },
+      "affix_slots": 4,
+      "sell_price": 513
+    },
+    {
+      "id": "item_0047",
+      "name_ru": "Кольцо духа из бронзы Теней",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 20,
+        "def": 13,
+        "hp": 673
+      },
+      "affix_slots": 2,
+      "sell_price": 371
+    },
+    {
+      "id": "item_0048",
+      "name_ru": "Серьга из бронзы Теней",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 12,
+        "def": 8,
+        "hp": 416
+      },
+      "affix_slots": 1,
+      "sell_price": 229
+    },
+    {
+      "id": "item_0049",
+      "name_ru": "Браслет из бронзы Теней",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 31,
+        "def": 20,
+        "hp": 1016
+      },
+      "affix_slots": 4,
+      "sell_price": 560
+    },
+    {
+      "id": "item_0050",
+      "name_ru": "Крылья из бронзы Теней",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 5,
+      "level_req": 50,
+      "base_stats": {
+        "atk": 23,
+        "def": 15,
+        "hp": 759
+      },
+      "affix_slots": 3,
+      "sell_price": 418
+    },
+    {
+      "id": "item_0051",
+      "name_ru": "Ошейник из бронзы Теней",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 594
+      },
+      "affix_slots": 1,
+      "sell_price": 328
+    },
+    {
+      "id": "item_0052",
+      "name_ru": "Седло из бронзы Теней",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 9,
+        "def": 6,
+        "hp": 290
+      },
+      "affix_slots": 0,
+      "sell_price": 160
+    },
+    {
+      "id": "item_0053",
+      "name_ru": "Артефакт из бронзы Теней",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 34,
+        "def": 22,
+        "hp": 1102
+      },
+      "affix_slots": 4,
+      "sell_price": 608
+    },
+    {
+      "id": "item_0054",
+      "name_ru": "Руна из бронзы Теней",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 24,
+        "def": 16,
+        "hp": 797
+      },
+      "affix_slots": 2,
+      "sell_price": 440
+    },
+    {
+      "id": "item_0055",
+      "name_ru": "Лук из бронзы Пламени",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "bow",
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 100,
+        "def": 10,
+        "hp": 493
+      },
+      "affix_slots": 1,
+      "sell_price": 272
+    },
+    {
+      "id": "item_0056",
+      "name_ru": "Щит из бронзы Пламени",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 37,
+        "def": 161,
+        "hp": 1203
+      },
+      "affix_slots": 4,
+      "sell_price": 664
+    },
+    {
+      "id": "item_0057",
+      "name_ru": "Шлем из бронзы Пламени",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 27,
+        "def": 120,
+        "hp": 898
+      },
+      "affix_slots": 3,
+      "sell_price": 495
+    },
+    {
+      "id": "item_0058",
+      "name_ru": "Доспех из бронзы Пламени",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 18,
+        "def": 79,
+        "hp": 594
+      },
+      "affix_slots": 1,
+      "sell_price": 328
+    },
+    {
+      "id": "item_0059",
+      "name_ru": "Перчатки из бронзы Пламени",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 9,
+        "def": 6,
+        "hp": 290
+      },
+      "affix_slots": 0,
+      "sell_price": 160
+    },
+    {
+      "id": "item_0060",
+      "name_ru": "Сапоги из бронзы Пламени",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 6,
+      "level_req": 60,
+      "base_stats": {
+        "atk": 31,
+        "def": 20,
+        "hp": 1000
+      },
+      "affix_slots": 3,
+      "sell_price": 552
+    },
+    {
+      "id": "item_0061",
+      "name_ru": "Пояс из бронзы Пламени",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 25,
+        "def": 16,
+        "hp": 804
+      },
+      "affix_slots": 2,
+      "sell_price": 444
+    },
+    {
+      "id": "item_0062",
+      "name_ru": "Плащ из бронзы Пламени",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 14,
+        "def": 9,
+        "hp": 452
+      },
+      "affix_slots": 0,
+      "sell_price": 249
+    },
+    {
+      "id": "item_0063",
+      "name_ru": "Амулет из бронзы Пламени",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 39,
+        "def": 26,
+        "hp": 1273
+      },
+      "affix_slots": 4,
+      "sell_price": 703
+    },
+    {
+      "id": "item_0064",
+      "name_ru": "Кольцо силы из бронзы Пламени",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 28,
+        "def": 19,
+        "hp": 921
+      },
+      "affix_slots": 2,
+      "sell_price": 508
+    },
+    {
+      "id": "item_0065",
+      "name_ru": "Кольцо духа из бронзы Пламени",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 17,
+        "def": 11,
+        "hp": 569
+      },
+      "affix_slots": 1,
+      "sell_price": 314
+    },
+    {
+      "id": "item_0066",
+      "name_ru": "Серьга из бронзы Пламени",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 10,
+        "def": 7,
+        "hp": 335
+      },
+      "affix_slots": 0,
+      "sell_price": 185
+    },
+    {
+      "id": "item_0067",
+      "name_ru": "Браслет из бронзы Пламени",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 36,
+        "def": 24,
+        "hp": 1155
+      },
+      "affix_slots": 3,
+      "sell_price": 638
+    },
+    {
+      "id": "item_0068",
+      "name_ru": "Крылья из бронзы Пламени",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 25,
+        "def": 16,
+        "hp": 804
+      },
+      "affix_slots": 2,
+      "sell_price": 444
+    },
+    {
+      "id": "item_0069",
+      "name_ru": "Ошейник из бронзы Пламени",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 14,
+        "def": 9,
+        "hp": 452
+      },
+      "affix_slots": 0,
+      "sell_price": 249
+    },
+    {
+      "id": "item_0070",
+      "name_ru": "Седло из бронзы Пламени",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 7,
+      "level_req": 70,
+      "base_stats": {
+        "atk": 39,
+        "def": 26,
+        "hp": 1273
+      },
+      "affix_slots": 4,
+      "sell_price": 703
+    },
+    {
+      "id": "item_0071",
+      "name_ru": "Артефакт из бронзы Пламени",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 33,
+        "def": 22,
+        "hp": 1045
+      },
+      "affix_slots": 2,
+      "sell_price": 577
+    },
+    {
+      "id": "item_0072",
+      "name_ru": "Руна из бронзы Пламени",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 20,
+        "def": 13,
+        "hp": 646
+      },
+      "affix_slots": 1,
+      "sell_price": 357
+    },
+    {
+      "id": "item_0073",
+      "name_ru": "Посох из бронзы Стужи",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "staff",
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 319,
+        "def": 33,
+        "hp": 1577
+      },
+      "affix_slots": 4,
+      "sell_price": 871
+    },
+    {
+      "id": "item_0074",
+      "name_ru": "Щит из бронзы Стужи",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 37,
+        "def": 158,
+        "hp": 1177
+      },
+      "affix_slots": 3,
+      "sell_price": 650
+    },
+    {
+      "id": "item_0075",
+      "name_ru": "Шлем из бронзы Стужи",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 24,
+        "def": 104,
+        "hp": 778
+      },
+      "affix_slots": 1,
+      "sell_price": 430
+    },
+    {
+      "id": "item_0076",
+      "name_ru": "Доспех из бронзы Стужи",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 12,
+        "def": 51,
+        "hp": 380
+      },
+      "affix_slots": 0,
+      "sell_price": 210
+    },
+    {
+      "id": "item_0077",
+      "name_ru": "Перчатки из бронзы Стужи",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 41,
+        "def": 27,
+        "hp": 1311
+      },
+      "affix_slots": 3,
+      "sell_price": 724
+    },
+    {
+      "id": "item_0078",
+      "name_ru": "Сапоги из бронзы Стужи",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 28,
+        "def": 19,
+        "hp": 912
+      },
+      "affix_slots": 2,
+      "sell_price": 504
+    },
+    {
+      "id": "item_0079",
+      "name_ru": "Пояс из бронзы Стужи",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 20,
+        "def": 13,
+        "hp": 646
+      },
+      "affix_slots": 1,
+      "sell_price": 357
+    },
+    {
+      "id": "item_0080",
+      "name_ru": "Плащ из бронзы Стужи",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 8,
+      "level_req": 80,
+      "base_stats": {
+        "atk": 49,
+        "def": 33,
+        "hp": 1577
+      },
+      "affix_slots": 4,
+      "sell_price": 871
+    },
+    {
+      "id": "item_0081",
+      "name_ru": "Амулет из бронзы Стужи",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 41,
+        "def": 27,
+        "hp": 1317
+      },
+      "affix_slots": 3,
+      "sell_price": 728
+    },
+    {
+      "id": "item_0082",
+      "name_ru": "Кольцо силы из бронзы Стужи",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 27,
+        "def": 18,
+        "hp": 871
+      },
+      "affix_slots": 1,
+      "sell_price": 481
+    },
+    {
+      "id": "item_0083",
+      "name_ru": "Кольцо духа из бронзы Стужи",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 13,
+        "def": 9,
+        "hp": 425
+      },
+      "affix_slots": 0,
+      "sell_price": 235
+    },
+    {
+      "id": "item_0084",
+      "name_ru": "Серьга из бронзы Стужи",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 46,
+        "def": 31,
+        "hp": 1466
+      },
+      "affix_slots": 3,
+      "sell_price": 810
+    },
+    {
+      "id": "item_0085",
+      "name_ru": "Браслет из бронзы Стужи",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 32,
+        "def": 21,
+        "hp": 1020
+      },
+      "affix_slots": 2,
+      "sell_price": 564
+    },
+    {
+      "id": "item_0086",
+      "name_ru": "Крылья из бронзы Стужи",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 573
+      },
+      "affix_slots": 0,
+      "sell_price": 317
+    },
+    {
+      "id": "item_0087",
+      "name_ru": "Ошейник из бронзы Стужи",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 51,
+        "def": 34,
+        "hp": 1615
+      },
+      "affix_slots": 4,
+      "sell_price": 893
+    },
+    {
+      "id": "item_0088",
+      "name_ru": "Седло из бронзы Стужи",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 37,
+        "def": 24,
+        "hp": 1168
+      },
+      "affix_slots": 2,
+      "sell_price": 646
+    },
+    {
+      "id": "item_0089",
+      "name_ru": "Артефакт из бронзы Стужи",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 22,
+        "def": 15,
+        "hp": 722
+      },
+      "affix_slots": 1,
+      "sell_price": 399
+    },
+    {
+      "id": "item_0090",
+      "name_ru": "Руна из бронзы Стужи",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 9,
+      "level_req": 90,
+      "base_stats": {
+        "atk": 56,
+        "def": 37,
+        "hp": 1763
+      },
+      "affix_slots": 4,
+      "sell_price": 975
+    },
+    {
+      "id": "item_0091",
+      "name_ru": "Коса из бронзы Грозы",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "scythe",
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 294,
+        "def": 30,
+        "hp": 1456
+      },
+      "affix_slots": 3,
+      "sell_price": 805
+    },
+    {
+      "id": "item_0092",
+      "name_ru": "Щит из бронзы Грозы",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 36,
+        "def": 151,
+        "hp": 1128
+      },
+      "affix_slots": 2,
+      "sell_price": 624
+    },
+    {
+      "id": "item_0093",
+      "name_ru": "Шлем из бронзы Грозы",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 20,
+        "def": 85,
+        "hp": 634
+      },
+      "affix_slots": 0,
+      "sell_price": 351
+    },
+    {
+      "id": "item_0094",
+      "name_ru": "Доспех из бронзы Грозы",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 57,
+        "def": 239,
+        "hp": 1786
+      },
+      "affix_slots": 4,
+      "sell_price": 988
+    },
+    {
+      "id": "item_0095",
+      "name_ru": "Перчатки из бронзы Грозы",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 41,
+        "def": 27,
+        "hp": 1292
+      },
+      "affix_slots": 2,
+      "sell_price": 715
+    },
+    {
+      "id": "item_0096",
+      "name_ru": "Сапоги из бронзы Грозы",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 25,
+        "def": 17,
+        "hp": 799
+      },
+      "affix_slots": 1,
+      "sell_price": 442
+    },
+    {
+      "id": "item_0097",
+      "name_ru": "Пояс из бронзы Грозы",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 62,
+        "def": 41,
+        "hp": 1950
+      },
+      "affix_slots": 4,
+      "sell_price": 1079
+    },
+    {
+      "id": "item_0098",
+      "name_ru": "Плащ из бронзы Грозы",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 46,
+        "def": 30,
+        "hp": 1456
+      },
+      "affix_slots": 3,
+      "sell_price": 805
+    },
+    {
+      "id": "item_0099",
+      "name_ru": "Амулет из бронзы Грозы",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 30,
+        "def": 20,
+        "hp": 963
+      },
+      "affix_slots": 1,
+      "sell_price": 533
+    },
+    {
+      "id": "item_0100",
+      "name_ru": "Кольцо силы из бронзы Грозы",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 10,
+      "level_req": 100,
+      "base_stats": {
+        "atk": 15,
+        "def": 10,
+        "hp": 470
+      },
+      "affix_slots": 0,
+      "sell_price": 260
+    },
+    {
+      "id": "item_0101",
+      "name_ru": "Кольцо духа из бронзы Грозы",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 56,
+        "def": 37,
+        "hp": 1776
+      },
+      "affix_slots": 3,
+      "sell_price": 983
+    },
+    {
+      "id": "item_0102",
+      "name_ru": "Серьга из бронзы Грозы",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 39,
+        "def": 26,
+        "hp": 1236
+      },
+      "affix_slots": 2,
+      "sell_price": 684
+    },
+    {
+      "id": "item_0103",
+      "name_ru": "Браслет из бронзы Грозы",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 22,
+        "def": 14,
+        "hp": 695
+      },
+      "affix_slots": 0,
+      "sell_price": 384
+    },
+    {
+      "id": "item_0104",
+      "name_ru": "Крылья из бронзы Грозы",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 62,
+        "def": 41,
+        "hp": 1957
+      },
+      "affix_slots": 4,
+      "sell_price": 1083
+    },
+    {
+      "id": "item_0105",
+      "name_ru": "Ошейник из бронзы Грозы",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 51,
+        "def": 34,
+        "hp": 1596
+      },
+      "affix_slots": 3,
+      "sell_price": 883
+    },
+    {
+      "id": "item_0106",
+      "name_ru": "Седло из бронзы Грозы",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 33,
+        "def": 22,
+        "hp": 1055
+      },
+      "affix_slots": 1,
+      "sell_price": 584
+    },
+    {
+      "id": "item_0107",
+      "name_ru": "Артефакт из бронзы Грозы",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 16,
+        "def": 11,
+        "hp": 515
+      },
+      "affix_slots": 0,
+      "sell_price": 285
+    },
+    {
+      "id": "item_0108",
+      "name_ru": "Руна из бронзы Грозы",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 56,
+        "def": 37,
+        "hp": 1776
+      },
+      "affix_slots": 3,
+      "sell_price": 983
+    },
+    {
+      "id": "item_0109",
+      "name_ru": "Скипетр из бронзы Леса",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "scepter",
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 249,
+        "def": 26,
+        "hp": 1236
+      },
+      "affix_slots": 2,
+      "sell_price": 684
+    },
+    {
+      "id": "item_0110",
+      "name_ru": "Щит из бронзы Леса",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 11,
+      "level_req": 110,
+      "base_stats": {
+        "atk": 22,
+        "def": 93,
+        "hp": 695
+      },
+      "affix_slots": 0,
+      "sell_price": 384
+    },
+    {
+      "id": "item_0111",
+      "name_ru": "Шлем из бронзы Леса",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 68,
+        "def": 285,
+        "hp": 2128
+      },
+      "affix_slots": 4,
+      "sell_price": 1178
+    },
+    {
+      "id": "item_0112",
+      "name_ru": "Доспех из бронзы Леса",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 49,
+        "def": 206,
+        "hp": 1540
+      },
+      "affix_slots": 2,
+      "sell_price": 852
+    },
+    {
+      "id": "item_0113",
+      "name_ru": "Перчатки из бронзы Леса",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 30,
+        "def": 20,
+        "hp": 952
+      },
+      "affix_slots": 1,
+      "sell_price": 527
+    },
+    {
+      "id": "item_0114",
+      "name_ru": "Сапоги из бронзы Леса",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 74,
+        "def": 49,
+        "hp": 2324
+      },
+      "affix_slots": 4,
+      "sell_price": 1286
+    },
+    {
+      "id": "item_0115",
+      "name_ru": "Пояс из бронзы Леса",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 55,
+        "def": 37,
+        "hp": 1735
+      },
+      "affix_slots": 3,
+      "sell_price": 960
+    },
+    {
+      "id": "item_0116",
+      "name_ru": "Плащ из бронзы Леса",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 36,
+        "def": 24,
+        "hp": 1148
+      },
+      "affix_slots": 1,
+      "sell_price": 635
+    },
+    {
+      "id": "item_0117",
+      "name_ru": "Амулет из бронзы Леса",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 18,
+        "def": 12,
+        "hp": 560
+      },
+      "affix_slots": 0,
+      "sell_price": 310
+    },
+    {
+      "id": "item_0118",
+      "name_ru": "Кольцо силы из бронзы Леса",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 68,
+        "def": 45,
+        "hp": 2128
+      },
+      "affix_slots": 4,
+      "sell_price": 1178
+    },
+    {
+      "id": "item_0119",
+      "name_ru": "Кольцо духа из бронзы Леса",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 49,
+        "def": 33,
+        "hp": 1540
+      },
+      "affix_slots": 2,
+      "sell_price": 852
+    },
+    {
+      "id": "item_0120",
+      "name_ru": "Серьга из бронзы Леса",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 12,
+      "level_req": 120,
+      "base_stats": {
+        "atk": 30,
+        "def": 20,
+        "hp": 952
+      },
+      "affix_slots": 1,
+      "sell_price": 527
+    },
+    {
+      "id": "item_0121",
+      "name_ru": "Браслет из бронзы Леса",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 80,
+        "def": 53,
+        "hp": 2510
+      },
+      "affix_slots": 4,
+      "sell_price": 1390
+    },
+    {
+      "id": "item_0122",
+      "name_ru": "Крылья из бронзы Леса",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 60,
+        "def": 40,
+        "hp": 1875
+      },
+      "affix_slots": 3,
+      "sell_price": 1038
+    },
+    {
+      "id": "item_0123",
+      "name_ru": "Ошейник из бронзы Леса",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 39,
+        "def": 26,
+        "hp": 1240
+      },
+      "affix_slots": 1,
+      "sell_price": 686
+    },
+    {
+      "id": "item_0124",
+      "name_ru": "Седло из бронзы Леса",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 19,
+        "def": 13,
+        "hp": 605
+      },
+      "affix_slots": 0,
+      "sell_price": 335
+    },
+    {
+      "id": "item_0125",
+      "name_ru": "Артефакт из бронзы Леса",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 67,
+        "def": 44,
+        "hp": 2087
+      },
+      "affix_slots": 3,
+      "sell_price": 1155
+    },
+    {
+      "id": "item_0126",
+      "name_ru": "Руна из бронзы Леса",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 46,
+        "def": 31,
+        "hp": 1452
+      },
+      "affix_slots": 2,
+      "sell_price": 804
+    },
+    {
+      "id": "item_0127",
+      "name_ru": "Копьё из бронзы Бездны",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "spear",
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 164,
+        "def": 17,
+        "hp": 816
+      },
+      "affix_slots": 0,
+      "sell_price": 452
+    },
+    {
+      "id": "item_0128",
+      "name_ru": "Щит из бронзы Бездны",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 74,
+        "def": 307,
+        "hp": 2299
+      },
+      "affix_slots": 4,
+      "sell_price": 1273
+    },
+    {
+      "id": "item_0129",
+      "name_ru": "Шлем из бронзы Бездны",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 53,
+        "def": 222,
+        "hp": 1663
+      },
+      "affix_slots": 2,
+      "sell_price": 921
+    },
+    {
+      "id": "item_0130",
+      "name_ru": "Доспех из бронзы Бездны",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 13,
+      "level_req": 130,
+      "base_stats": {
+        "atk": 33,
+        "def": 137,
+        "hp": 1028
+      },
+      "affix_slots": 1,
+      "sell_price": 569
+    },
+    {
+      "id": "item_0131",
+      "name_ru": "Перчатки из бронзы Бездны",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 21,
+        "def": 14,
+        "hp": 650
+      },
+      "affix_slots": 0,
+      "sell_price": 360
+    },
+    {
+      "id": "item_0132",
+      "name_ru": "Сапоги из бронзы Бездны",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 72,
+        "def": 48,
+        "hp": 2242
+      },
+      "affix_slots": 3,
+      "sell_price": 1242
+    },
+    {
+      "id": "item_0133",
+      "name_ru": "Пояс из бронзы Бездны",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 50,
+        "def": 33,
+        "hp": 1560
+      },
+      "affix_slots": 2,
+      "sell_price": 864
+    },
+    {
+      "id": "item_0134",
+      "name_ru": "Плащ из бронзы Бездны",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 28,
+        "def": 18,
+        "hp": 877
+      },
+      "affix_slots": 0,
+      "sell_price": 486
+    },
+    {
+      "id": "item_0135",
+      "name_ru": "Амулет из бронзы Бездны",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 79,
+        "def": 53,
+        "hp": 2470
+      },
+      "affix_slots": 4,
+      "sell_price": 1368
+    },
+    {
+      "id": "item_0136",
+      "name_ru": "Кольцо силы из бронзы Бездны",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 57,
+        "def": 38,
+        "hp": 1787
+      },
+      "affix_slots": 2,
+      "sell_price": 990
+    },
+    {
+      "id": "item_0137",
+      "name_ru": "Кольцо духа из бронзы Бездны",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 35,
+        "def": 23,
+        "hp": 1105
+      },
+      "affix_slots": 1,
+      "sell_price": 612
+    },
+    {
+      "id": "item_0138",
+      "name_ru": "Серьга из бронзы Бездны",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 87,
+        "def": 58,
+        "hp": 2697
+      },
+      "affix_slots": 4,
+      "sell_price": 1494
+    },
+    {
+      "id": "item_0139",
+      "name_ru": "Браслет из бронзы Бездны",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 65,
+        "def": 43,
+        "hp": 2014
+      },
+      "affix_slots": 3,
+      "sell_price": 1115
+    },
+    {
+      "id": "item_0140",
+      "name_ru": "Крылья из бронзы Бездны",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 14,
+      "level_req": 140,
+      "base_stats": {
+        "atk": 43,
+        "def": 28,
+        "hp": 1332
+      },
+      "affix_slots": 1,
+      "sell_price": 737
+    },
+    {
+      "id": "item_0141",
+      "name_ru": "Ошейник из бронзы Бездны",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 22,
+        "def": 15,
+        "hp": 695
+      },
+      "affix_slots": 0,
+      "sell_price": 385
+    },
+    {
+      "id": "item_0142",
+      "name_ru": "Седло из бронзы Бездны",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 77,
+        "def": 51,
+        "hp": 2397
+      },
+      "affix_slots": 3,
+      "sell_price": 1328
+    },
+    {
+      "id": "item_0143",
+      "name_ru": "Артефакт из бронзы Бездны",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 54,
+        "def": 36,
+        "hp": 1668
+      },
+      "affix_slots": 2,
+      "sell_price": 924
+    },
+    {
+      "id": "item_0144",
+      "name_ru": "Руна из бронзы Бездны",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 38,
+        "def": 25,
+        "hp": 1181
+      },
+      "affix_slots": 1,
+      "sell_price": 654
+    },
+    {
+      "id": "item_0145",
+      "name_ru": "Парные мечи из бронзы Небес",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "twin_blades",
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 581,
+        "def": 62,
+        "hp": 2884
+      },
+      "affix_slots": 4,
+      "sell_price": 1597
+    },
+    {
+      "id": "item_0146",
+      "name_ru": "Щит из бронзы Небес",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 69,
+        "def": 288,
+        "hp": 2154
+      },
+      "affix_slots": 3,
+      "sell_price": 1193
+    },
+    {
+      "id": "item_0147",
+      "name_ru": "Шлем из бронзы Небес",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 46,
+        "def": 190,
+        "hp": 1424
+      },
+      "affix_slots": 1,
+      "sell_price": 789
+    },
+    {
+      "id": "item_0148",
+      "name_ru": "Доспех из бронзы Небес",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 22,
+        "def": 93,
+        "hp": 695
+      },
+      "affix_slots": 0,
+      "sell_price": 385
+    },
+    {
+      "id": "item_0149",
+      "name_ru": "Перчатки из бронзы Небес",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 77,
+        "def": 51,
+        "hp": 2397
+      },
+      "affix_slots": 3,
+      "sell_price": 1328
+    },
+    {
+      "id": "item_0150",
+      "name_ru": "Сапоги из бронзы Небес",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 15,
+      "level_req": 150,
+      "base_stats": {
+        "atk": 54,
+        "def": 36,
+        "hp": 1668
+      },
+      "affix_slots": 2,
+      "sell_price": 924
+    },
+    {
+      "id": "item_0151",
+      "name_ru": "Пояс из бронзы Небес",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 32,
+        "def": 21,
+        "hp": 999
+      },
+      "affix_slots": 0,
+      "sell_price": 553
+    },
+    {
+      "id": "item_0152",
+      "name_ru": "Плащ из бронзы Небес",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 91,
+        "def": 60,
+        "hp": 2812
+      },
+      "affix_slots": 4,
+      "sell_price": 1558
+    },
+    {
+      "id": "item_0153",
+      "name_ru": "Амулет из бронзы Небес",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 66,
+        "def": 44,
+        "hp": 2035
+      },
+      "affix_slots": 2,
+      "sell_price": 1127
+    },
+    {
+      "id": "item_0154",
+      "name_ru": "Кольцо силы из бронзы Небес",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 40,
+        "def": 27,
+        "hp": 1258
+      },
+      "affix_slots": 1,
+      "sell_price": 697
+    },
+    {
+      "id": "item_0155",
+      "name_ru": "Кольцо духа из бронзы Небес",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 99,
+        "def": 66,
+        "hp": 3071
+      },
+      "affix_slots": 4,
+      "sell_price": 1701
+    },
+    {
+      "id": "item_0156",
+      "name_ru": "Серьга из бронзы Небес",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 74,
+        "def": 49,
+        "hp": 2293
+      },
+      "affix_slots": 3,
+      "sell_price": 1270
+    },
+    {
+      "id": "item_0157",
+      "name_ru": "Браслет из бронзы Небес",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 57,
+        "def": 38,
+        "hp": 1776
+      },
+      "affix_slots": 2,
+      "sell_price": 984
+    },
+    {
+      "id": "item_0158",
+      "name_ru": "Крылья из бронзы Небес",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 32,
+        "def": 21,
+        "hp": 999
+      },
+      "affix_slots": 0,
+      "sell_price": 553
+    },
+    {
+      "id": "item_0159",
+      "name_ru": "Ошейник из бронзы Небес",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 91,
+        "def": 60,
+        "hp": 2812
+      },
+      "affix_slots": 4,
+      "sell_price": 1558
+    },
+    {
+      "id": "item_0160",
+      "name_ru": "Седло из бронзы Небес",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 16,
+      "level_req": 160,
+      "base_stats": {
+        "atk": 66,
+        "def": 44,
+        "hp": 2035
+      },
+      "affix_slots": 2,
+      "sell_price": 1127
+    },
+    {
+      "id": "item_0161",
+      "name_ru": "Артефакт из бронзы Небес",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 43,
+        "def": 28,
+        "hp": 1334
+      },
+      "affix_slots": 1,
+      "sell_price": 739
+    },
+    {
+      "id": "item_0162",
+      "name_ru": "Руна из бронзы Небес",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 105,
+        "def": 70,
+        "hp": 3257
+      },
+      "affix_slots": 4,
+      "sell_price": 1805
+    },
+    {
+      "id": "item_0163",
+      "name_ru": "Сфера из бронзы Вечности",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "orb",
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 489,
+        "def": 52,
+        "hp": 2433
+      },
+      "affix_slots": 3,
+      "sell_price": 1348
+    },
+    {
+      "id": "item_0164",
+      "name_ru": "Щит из бронзы Вечности",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 52,
+        "def": 215,
+        "hp": 1609
+      },
+      "affix_slots": 1,
+      "sell_price": 891
+    },
+    {
+      "id": "item_0165",
+      "name_ru": "Шлем из бронзы Вечности",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 25,
+        "def": 105,
+        "hp": 785
+      },
+      "affix_slots": 0,
+      "sell_price": 435
+    },
+    {
+      "id": "item_0166",
+      "name_ru": "Доспех из бронзы Вечности",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 87,
+        "def": 362,
+        "hp": 2708
+      },
+      "affix_slots": 3,
+      "sell_price": 1500
+    },
+    {
+      "id": "item_0167",
+      "name_ru": "Перчатки из бронзы Вечности",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 61,
+        "def": 40,
+        "hp": 1884
+      },
+      "affix_slots": 2,
+      "sell_price": 1044
+    },
+    {
+      "id": "item_0168",
+      "name_ru": "Сапоги из бронзы Вечности",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 34,
+        "def": 22,
+        "hp": 1059
+      },
+      "affix_slots": 0,
+      "sell_price": 587
+    },
+    {
+      "id": "item_0169",
+      "name_ru": "Пояс из бронзы Вечности",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 96,
+        "def": 64,
+        "hp": 2983
+      },
+      "affix_slots": 4,
+      "sell_price": 1653
+    },
+    {
+      "id": "item_0170",
+      "name_ru": "Плащ из бронзы Вечности",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 17,
+      "level_req": 170,
+      "base_stats": {
+        "atk": 79,
+        "def": 52,
+        "hp": 2433
+      },
+      "affix_slots": 3,
+      "sell_price": 1348
+    },
+    {
+      "id": "item_0171",
+      "name_ru": "Амулет из бронзы Вечности",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 55,
+        "def": 36,
+        "hp": 1701
+      },
+      "affix_slots": 1,
+      "sell_price": 942
+    },
+    {
+      "id": "item_0172",
+      "name_ru": "Кольцо силы из бронзы Вечности",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 27,
+        "def": 18,
+        "hp": 830
+      },
+      "affix_slots": 0,
+      "sell_price": 460
+    },
+    {
+      "id": "item_0173",
+      "name_ru": "Кольцо духа из бронзы Вечности",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 93,
+        "def": 62,
+        "hp": 2863
+      },
+      "affix_slots": 3,
+      "sell_price": 1586
+    },
+    {
+      "id": "item_0174",
+      "name_ru": "Серьга из бронзы Вечности",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 64,
+        "def": 43,
+        "hp": 1992
+      },
+      "affix_slots": 2,
+      "sell_price": 1104
+    },
+    {
+      "id": "item_0175",
+      "name_ru": "Браслет из бронзы Вечности",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 36,
+        "def": 24,
+        "hp": 1120
+      },
+      "affix_slots": 0,
+      "sell_price": 621
+    },
+    {
+      "id": "item_0176",
+      "name_ru": "Крылья из бронзы Вечности",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 102,
+        "def": 68,
+        "hp": 3154
+      },
+      "affix_slots": 4,
+      "sell_price": 1748
+    },
+    {
+      "id": "item_0177",
+      "name_ru": "Ошейник из бронзы Вечности",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 74,
+        "def": 49,
+        "hp": 2282
+      },
+      "affix_slots": 2,
+      "sell_price": 1265
+    },
+    {
+      "id": "item_0178",
+      "name_ru": "Седло из бронзы Вечности",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 45,
+        "def": 30,
+        "hp": 1411
+      },
+      "affix_slots": 1,
+      "sell_price": 782
+    },
+    {
+      "id": "item_0179",
+      "name_ru": "Артефакт из бронзы Вечности",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 112,
+        "def": 74,
+        "hp": 3444
+      },
+      "affix_slots": 4,
+      "sell_price": 1909
+    },
+    {
+      "id": "item_0180",
+      "name_ru": "Руна из бронзы Вечности",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 18,
+      "level_req": 180,
+      "base_stats": {
+        "atk": 83,
+        "def": 55,
+        "hp": 2572
+      },
+      "affix_slots": 3,
+      "sell_price": 1425
+    },
+    {
+      "id": "item_0181",
+      "name_ru": "Топор из бронзы Дракона",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "axe",
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 360,
+        "def": 38,
+        "hp": 1793
+      },
+      "affix_slots": 1,
+      "sell_price": 994
+    },
+    {
+      "id": "item_0182",
+      "name_ru": "Щит из бронзы Дракона",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 28,
+        "def": 117,
+        "hp": 875
+      },
+      "affix_slots": 0,
+      "sell_price": 485
+    },
+    {
+      "id": "item_0183",
+      "name_ru": "Шлем из бронзы Дракона",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 108,
+        "def": 444,
+        "hp": 3325
+      },
+      "affix_slots": 4,
+      "sell_price": 1843
+    },
+    {
+      "id": "item_0184",
+      "name_ru": "Доспех из бронзы Дракона",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 78,
+        "def": 321,
+        "hp": 2406
+      },
+      "affix_slots": 2,
+      "sell_price": 1333
+    },
+    {
+      "id": "item_0185",
+      "name_ru": "Перчатки из бронзы Дракона",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 48,
+        "def": 32,
+        "hp": 1487
+      },
+      "affix_slots": 1,
+      "sell_price": 824
+    },
+    {
+      "id": "item_0186",
+      "name_ru": "Сапоги из бронзы Дракона",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 118,
+        "def": 78,
+        "hp": 3631
+      },
+      "affix_slots": 4,
+      "sell_price": 2012
+    },
+    {
+      "id": "item_0187",
+      "name_ru": "Пояс из бронзы Дракона",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 88,
+        "def": 58,
+        "hp": 2712
+      },
+      "affix_slots": 3,
+      "sell_price": 1503
+    },
+    {
+      "id": "item_0188",
+      "name_ru": "Плащ из бронзы Дракона",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 58,
+        "def": 38,
+        "hp": 1793
+      },
+      "affix_slots": 1,
+      "sell_price": 994
+    },
+    {
+      "id": "item_0189",
+      "name_ru": "Амулет из бронзы Дракона",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 28,
+        "def": 19,
+        "hp": 875
+      },
+      "affix_slots": 0,
+      "sell_price": 485
+    },
+    {
+      "id": "item_0190",
+      "name_ru": "Кольцо силы из бронзы Дракона",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 19,
+      "level_req": 190,
+      "base_stats": {
+        "atk": 98,
+        "def": 65,
+        "hp": 3018
+      },
+      "affix_slots": 3,
+      "sell_price": 1673
+    },
+    {
+      "id": "item_0191",
+      "name_ru": "Кольцо духа из бронзы Дракона",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 72,
+        "def": 48,
+        "hp": 2208
+      },
+      "affix_slots": 2,
+      "sell_price": 1224
+    },
+    {
+      "id": "item_0192",
+      "name_ru": "Серьга из бронзы Дракона",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 40,
+        "def": 27,
+        "hp": 1242
+      },
+      "affix_slots": 0,
+      "sell_price": 688
+    },
+    {
+      "id": "item_0193",
+      "name_ru": "Браслет из бронзы Дракона",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 114,
+        "def": 76,
+        "hp": 3496
+      },
+      "affix_slots": 4,
+      "sell_price": 1938
+    },
+    {
+      "id": "item_0194",
+      "name_ru": "Крылья из бронзы Дракона",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 82,
+        "def": 55,
+        "hp": 2530
+      },
+      "affix_slots": 2,
+      "sell_price": 1402
+    },
+    {
+      "id": "item_0195",
+      "name_ru": "Ошейник из бронзы Дракона",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 51,
+        "def": 34,
+        "hp": 1564
+      },
+      "affix_slots": 1,
+      "sell_price": 867
+    },
+    {
+      "id": "item_0196",
+      "name_ru": "Седло из бронзы Дракона",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 30,
+        "def": 20,
+        "hp": 920
+      },
+      "affix_slots": 0,
+      "sell_price": 510
+    },
+    {
+      "id": "item_0197",
+      "name_ru": "Артефакт из бронзы Дракона",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 103,
+        "def": 69,
+        "hp": 3173
+      },
+      "affix_slots": 3,
+      "sell_price": 1759
+    },
+    {
+      "id": "item_0198",
+      "name_ru": "Руна из бронзы Дракона",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 72,
+        "def": 48,
+        "hp": 2208
+      },
+      "affix_slots": 2,
+      "sell_price": 1224
+    },
+    {
+      "id": "item_0199",
+      "name_ru": "Булава из бронзы Звёзд",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "mace",
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 249,
+        "def": 27,
+        "hp": 1242
+      },
+      "affix_slots": 0,
+      "sell_price": 688
+    },
+    {
+      "id": "item_0200",
+      "name_ru": "Щит из бронзы Звёзд",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 20,
+      "level_req": 200,
+      "base_stats": {
+        "atk": 114,
+        "def": 467,
+        "hp": 3496
+      },
+      "affix_slots": 4,
+      "sell_price": 1938
+    },
+    {
+      "id": "item_0201",
+      "name_ru": "Шлем из бронзы Звёзд",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 86,
+        "def": 354,
+        "hp": 2653
+      },
+      "affix_slots": 2,
+      "sell_price": 1471
+    },
+    {
+      "id": "item_0202",
+      "name_ru": "Доспех из бронзы Звёзд",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 53,
+        "def": 219,
+        "hp": 1640
+      },
+      "affix_slots": 1,
+      "sell_price": 909
+    },
+    {
+      "id": "item_0203",
+      "name_ru": "Перчатки из бронзы Звёзд",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 130,
+        "def": 87,
+        "hp": 4004
+      },
+      "affix_slots": 4,
+      "sell_price": 2220
+    },
+    {
+      "id": "item_0204",
+      "name_ru": "Сапоги из бронзы Звёзд",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 97,
+        "def": 65,
+        "hp": 2991
+      },
+      "affix_slots": 3,
+      "sell_price": 1658
+    },
+    {
+      "id": "item_0205",
+      "name_ru": "Пояс из бронзы Звёзд",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 64,
+        "def": 43,
+        "hp": 1978
+      },
+      "affix_slots": 1,
+      "sell_price": 1096
+    },
+    {
+      "id": "item_0206",
+      "name_ru": "Плащ из бронзы Звёзд",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 31,
+        "def": 21,
+        "hp": 965
+      },
+      "affix_slots": 0,
+      "sell_price": 535
+    },
+    {
+      "id": "item_0207",
+      "name_ru": "Амулет из бронзы Звёзд",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 108,
+        "def": 72,
+        "hp": 3329
+      },
+      "affix_slots": 3,
+      "sell_price": 1845
+    },
+    {
+      "id": "item_0208",
+      "name_ru": "Кольцо силы из бронзы Звёзд",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 75,
+        "def": 50,
+        "hp": 2316
+      },
+      "affix_slots": 2,
+      "sell_price": 1284
+    },
+    {
+      "id": "item_0209",
+      "name_ru": "Кольцо духа из бронзы Звёзд",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 53,
+        "def": 35,
+        "hp": 1640
+      },
+      "affix_slots": 1,
+      "sell_price": 909
+    },
+    {
+      "id": "item_0210",
+      "name_ru": "Серьга из бронзы Звёзд",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 21,
+      "level_req": 210,
+      "base_stats": {
+        "atk": 130,
+        "def": 87,
+        "hp": 4004
+      },
+      "affix_slots": 4,
+      "sell_price": 2220
+    },
+    {
+      "id": "item_0211",
+      "name_ru": "Браслет из бронзы Звёзд",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 102,
+        "def": 68,
+        "hp": 3130
+      },
+      "affix_slots": 3,
+      "sell_price": 1735
+    },
+    {
+      "id": "item_0212",
+      "name_ru": "Крылья из бронзы Звёзд",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 67,
+        "def": 45,
+        "hp": 2070
+      },
+      "affix_slots": 1,
+      "sell_price": 1148
+    },
+    {
+      "id": "item_0213",
+      "name_ru": "Ошейник из бронзы Звёзд",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 33,
+        "def": 22,
+        "hp": 1010
+      },
+      "affix_slots": 0,
+      "sell_price": 560
+    },
+    {
+      "id": "item_0214",
+      "name_ru": "Седло из бронзы Звёзд",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 113,
+        "def": 75,
+        "hp": 3484
+      },
+      "affix_slots": 3,
+      "sell_price": 1931
+    },
+    {
+      "id": "item_0215",
+      "name_ru": "Артефакт из бронзы Звёзд",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 79,
+        "def": 52,
+        "hp": 2424
+      },
+      "affix_slots": 2,
+      "sell_price": 1344
+    },
+    {
+      "id": "item_0216",
+      "name_ru": "Руна из бронзы Звёзд",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 44,
+        "def": 29,
+        "hp": 1363
+      },
+      "affix_slots": 0,
+      "sell_price": 756
+    },
+    {
+      "id": "item_0217",
+      "name_ru": "Арбалет из бронзы Пепла",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "crossbow",
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 771,
+        "def": 83,
+        "hp": 3838
+      },
+      "affix_slots": 4,
+      "sell_price": 2128
+    },
+    {
+      "id": "item_0218",
+      "name_ru": "Щит из бронзы Пепла",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 90,
+        "def": 371,
+        "hp": 2777
+      },
+      "affix_slots": 2,
+      "sell_price": 1540
+    },
+    {
+      "id": "item_0219",
+      "name_ru": "Шлем из бронзы Пепла",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 56,
+        "def": 229,
+        "hp": 1717
+      },
+      "affix_slots": 1,
+      "sell_price": 952
+    },
+    {
+      "id": "item_0220",
+      "name_ru": "Доспех из бронзы Пепла",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 22,
+      "level_req": 220,
+      "base_stats": {
+        "atk": 136,
+        "def": 560,
+        "hp": 4191
+      },
+      "affix_slots": 4,
+      "sell_price": 2324
+    },
+    {
+      "id": "item_0221",
+      "name_ru": "Перчатки из бронзы Пепла",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 106,
+        "def": 71,
+        "hp": 3270
+      },
+      "affix_slots": 3,
+      "sell_price": 1813
+    },
+    {
+      "id": "item_0222",
+      "name_ru": "Сапоги из бронзы Пепла",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 82,
+        "def": 55,
+        "hp": 2532
+      },
+      "affix_slots": 2,
+      "sell_price": 1404
+    },
+    {
+      "id": "item_0223",
+      "name_ru": "Пояс из бронзы Пепла",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 46,
+        "def": 31,
+        "hp": 1424
+      },
+      "affix_slots": 0,
+      "sell_price": 789
+    },
+    {
+      "id": "item_0224",
+      "name_ru": "Плащ из бронзы Пепла",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 131,
+        "def": 87,
+        "hp": 4009
+      },
+      "affix_slots": 4,
+      "sell_price": 2223
+    },
+    {
+      "id": "item_0225",
+      "name_ru": "Амулет из бронзы Пепла",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 94,
+        "def": 63,
+        "hp": 2901
+      },
+      "affix_slots": 2,
+      "sell_price": 1608
+    },
+    {
+      "id": "item_0226",
+      "name_ru": "Кольцо силы из бронзы Пепла",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 58,
+        "def": 39,
+        "hp": 1793
+      },
+      "affix_slots": 1,
+      "sell_price": 994
+    },
+    {
+      "id": "item_0227",
+      "name_ru": "Кольцо духа из бронзы Пепла",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 143,
+        "def": 95,
+        "hp": 4378
+      },
+      "affix_slots": 4,
+      "sell_price": 2427
+    },
+    {
+      "id": "item_0228",
+      "name_ru": "Серьга из бронзы Пепла",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 106,
+        "def": 71,
+        "hp": 3270
+      },
+      "affix_slots": 3,
+      "sell_price": 1813
+    },
+    {
+      "id": "item_0229",
+      "name_ru": "Браслет из бронзы Пепла",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 70,
+        "def": 47,
+        "hp": 2162
+      },
+      "affix_slots": 1,
+      "sell_price": 1199
+    },
+    {
+      "id": "item_0230",
+      "name_ru": "Крылья из бронзы Пепла",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 23,
+      "level_req": 230,
+      "base_stats": {
+        "atk": 34,
+        "def": 23,
+        "hp": 1055
+      },
+      "affix_slots": 0,
+      "sell_price": 585
+    },
+    {
+      "id": "item_0231",
+      "name_ru": "Ошейник из бронзы Пепла",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 124,
+        "def": 82,
+        "hp": 3794
+      },
+      "affix_slots": 3,
+      "sell_price": 2104
+    },
+    {
+      "id": "item_0232",
+      "name_ru": "Седло из бронзы Пепла",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 86,
+        "def": 57,
+        "hp": 2640
+      },
+      "affix_slots": 2,
+      "sell_price": 1464
+    },
+    {
+      "id": "item_0233",
+      "name_ru": "Артефакт из бронзы Пепла",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 48,
+        "def": 32,
+        "hp": 1485
+      },
+      "affix_slots": 0,
+      "sell_price": 823
+    },
+    {
+      "id": "item_0234",
+      "name_ru": "Руна из бронзы Пепла",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 136,
+        "def": 91,
+        "hp": 4180
+      },
+      "affix_slots": 4,
+      "sell_price": 2318
+    },
+    {
+      "id": "item_0235",
+      "name_ru": "Жезл из бронзы Моря",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "wand",
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 685,
+        "def": 74,
+        "hp": 3409
+      },
+      "affix_slots": 3,
+      "sell_price": 1890
+    },
+    {
+      "id": "item_0236",
+      "name_ru": "Щит из бронзы Моря",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 73,
+        "def": 301,
+        "hp": 2255
+      },
+      "affix_slots": 1,
+      "sell_price": 1250
+    },
+    {
+      "id": "item_0237",
+      "name_ru": "Шлем из бронзы Моря",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 36,
+        "def": 147,
+        "hp": 1100
+      },
+      "affix_slots": 0,
+      "sell_price": 610
+    },
+    {
+      "id": "item_0238",
+      "name_ru": "Доспех из бронзы Моря",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 124,
+        "def": 507,
+        "hp": 3794
+      },
+      "affix_slots": 3,
+      "sell_price": 2104
+    },
+    {
+      "id": "item_0239",
+      "name_ru": "Перчатки из бронзы Моря",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 86,
+        "def": 57,
+        "hp": 2640
+      },
+      "affix_slots": 2,
+      "sell_price": 1464
+    },
+    {
+      "id": "item_0240",
+      "name_ru": "Сапоги из бронзы Моря",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 24,
+      "level_req": 240,
+      "base_stats": {
+        "atk": 48,
+        "def": 32,
+        "hp": 1485
+      },
+      "affix_slots": 0,
+      "sell_price": 823
+    },
+    {
+      "id": "item_0241",
+      "name_ru": "Пояс из бронзы Моря",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 142,
+        "def": 95,
+        "hp": 4351
+      },
+      "affix_slots": 4,
+      "sell_price": 2413
+    },
+    {
+      "id": "item_0242",
+      "name_ru": "Плащ из бронзы Моря",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 103,
+        "def": 68,
+        "hp": 3148
+      },
+      "affix_slots": 2,
+      "sell_price": 1746
+    },
+    {
+      "id": "item_0243",
+      "name_ru": "Амулет из бронзы Моря",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 63,
+        "def": 42,
+        "hp": 1946
+      },
+      "affix_slots": 1,
+      "sell_price": 1079
+    },
+    {
+      "id": "item_0244",
+      "name_ru": "Кольцо силы из бронзы Моря",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 155,
+        "def": 103,
+        "hp": 4751
+      },
+      "affix_slots": 4,
+      "sell_price": 2635
+    },
+    {
+      "id": "item_0245",
+      "name_ru": "Кольцо духа из бронзы Моря",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 116,
+        "def": 77,
+        "hp": 3549
+      },
+      "affix_slots": 3,
+      "sell_price": 1968
+    },
+    {
+      "id": "item_0246",
+      "name_ru": "Серьга из бронзы Моря",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 76,
+        "def": 51,
+        "hp": 2347
+      },
+      "affix_slots": 1,
+      "sell_price": 1301
+    },
+    {
+      "id": "item_0247",
+      "name_ru": "Браслет из бронзы Моря",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 37,
+        "def": 25,
+        "hp": 1145
+      },
+      "affix_slots": 0,
+      "sell_price": 635
+    },
+    {
+      "id": "item_0248",
+      "name_ru": "Крылья из бронзы Моря",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 142,
+        "def": 95,
+        "hp": 4351
+      },
+      "affix_slots": 4,
+      "sell_price": 2413
+    },
+    {
+      "id": "item_0249",
+      "name_ru": "Ошейник из бронзы Моря",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 103,
+        "def": 68,
+        "hp": 3148
+      },
+      "affix_slots": 2,
+      "sell_price": 1746
+    },
+    {
+      "id": "item_0250",
+      "name_ru": "Седло из бронзы Моря",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 25,
+      "level_req": 250,
+      "base_stats": {
+        "atk": 63,
+        "def": 42,
+        "hp": 1946
+      },
+      "affix_slots": 1,
+      "sell_price": 1079
+    },
+    {
+      "id": "item_0251",
+      "name_ru": "Артефакт из бронзы Моря",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 161,
+        "def": 107,
+        "hp": 4938
+      },
+      "affix_slots": 4,
+      "sell_price": 2739
+    },
+    {
+      "id": "item_0252",
+      "name_ru": "Руна из бронзы Моря",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 120,
+        "def": 80,
+        "hp": 3688
+      },
+      "affix_slots": 3,
+      "sell_price": 2045
+    },
+    {
+      "id": "item_0253",
+      "name_ru": "Когти из бронзы Ветра",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "claw",
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 489,
+        "def": 53,
+        "hp": 2439
+      },
+      "affix_slots": 1,
+      "sell_price": 1352
+    },
+    {
+      "id": "item_0254",
+      "name_ru": "Щит из бронзы Ветра",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 39,
+        "def": 159,
+        "hp": 1190
+      },
+      "affix_slots": 0,
+      "sell_price": 660
+    },
+    {
+      "id": "item_0255",
+      "name_ru": "Шлем из бронзы Ветра",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 134,
+        "def": 548,
+        "hp": 4105
+      },
+      "affix_slots": 3,
+      "sell_price": 2277
+    },
+    {
+      "id": "item_0256",
+      "name_ru": "Доспех из бронзы Ветра",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 93,
+        "def": 381,
+        "hp": 2856
+      },
+      "affix_slots": 2,
+      "sell_price": 1584
+    },
+    {
+      "id": "item_0257",
+      "name_ru": "Перчатки из бронзы Ветра",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 52,
+        "def": 35,
+        "hp": 1606
+      },
+      "affix_slots": 0,
+      "sell_price": 891
+    },
+    {
+      "id": "item_0258",
+      "name_ru": "Сапоги из бронзы Ветра",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 148,
+        "def": 98,
+        "hp": 4522
+      },
+      "affix_slots": 4,
+      "sell_price": 2508
+    },
+    {
+      "id": "item_0259",
+      "name_ru": "Пояс из бронзы Ветра",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 107,
+        "def": 71,
+        "hp": 3272
+      },
+      "affix_slots": 2,
+      "sell_price": 1815
+    },
+    {
+      "id": "item_0260",
+      "name_ru": "Плащ из бронзы Ветра",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 26,
+      "level_req": 260,
+      "base_stats": {
+        "atk": 66,
+        "def": 44,
+        "hp": 2023
+      },
+      "affix_slots": 1,
+      "sell_price": 1122
+    },
+    {
+      "id": "item_0261",
+      "name_ru": "Амулет из бронзы Ветра",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 40,
+        "def": 27,
+        "hp": 1235
+      },
+      "affix_slots": 0,
+      "sell_price": 685
+    },
+    {
+      "id": "item_0262",
+      "name_ru": "Кольцо силы из бронзы Ветра",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 139,
+        "def": 93,
+        "hp": 4260
+      },
+      "affix_slots": 3,
+      "sell_price": 2363
+    },
+    {
+      "id": "item_0263",
+      "name_ru": "Кольцо духа из бронзы Ветра",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 97,
+        "def": 64,
+        "hp": 2964
+      },
+      "affix_slots": 2,
+      "sell_price": 1644
+    },
+    {
+      "id": "item_0264",
+      "name_ru": "Серьга из бронзы Ветра",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 54,
+        "def": 36,
+        "hp": 1667
+      },
+      "affix_slots": 0,
+      "sell_price": 924
+    },
+    {
+      "id": "item_0265",
+      "name_ru": "Браслет из бронзы Ветра",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 153,
+        "def": 102,
+        "hp": 4693
+      },
+      "affix_slots": 4,
+      "sell_price": 2603
+    },
+    {
+      "id": "item_0266",
+      "name_ru": "Крылья из бронзы Ветра",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 111,
+        "def": 74,
+        "hp": 3396
+      },
+      "affix_slots": 2,
+      "sell_price": 1883
+    },
+    {
+      "id": "item_0267",
+      "name_ru": "Ошейник из бронзы Ветра",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 68,
+        "def": 45,
+        "hp": 2099
+      },
+      "affix_slots": 1,
+      "sell_price": 1164
+    },
+    {
+      "id": "item_0268",
+      "name_ru": "Седло из бронзы Ветра",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 168,
+        "def": 112,
+        "hp": 5125
+      },
+      "affix_slots": 4,
+      "sell_price": 2842
+    },
+    {
+      "id": "item_0269",
+      "name_ru": "Артефакт из бронзы Ветра",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 125,
+        "def": 83,
+        "hp": 3828
+      },
+      "affix_slots": 3,
+      "sell_price": 2123
+    },
+    {
+      "id": "item_0270",
+      "name_ru": "Руна из бронзы Ветра",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 27,
+      "level_req": 270,
+      "base_stats": {
+        "atk": 83,
+        "def": 55,
+        "hp": 2531
+      },
+      "affix_slots": 1,
+      "sell_price": 1404
+    },
+    {
+      "id": "item_0271",
+      "name_ru": "Молот из бронзы Крови",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "hammer",
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 257,
+        "def": 28,
+        "hp": 1280
+      },
+      "affix_slots": 0,
+      "sell_price": 710
+    },
+    {
+      "id": "item_0272",
+      "name_ru": "Щит из бронзы Крови",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 144,
+        "def": 589,
+        "hp": 4416
+      },
+      "affix_slots": 3,
+      "sell_price": 2449
+    },
+    {
+      "id": "item_0273",
+      "name_ru": "Шлем из бронзы Крови",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 100,
+        "def": 410,
+        "hp": 3072
+      },
+      "affix_slots": 2,
+      "sell_price": 1704
+    },
+    {
+      "id": "item_0274",
+      "name_ru": "Доспех из бронзы Крови",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 71,
+        "def": 290,
+        "hp": 2176
+      },
+      "affix_slots": 1,
+      "sell_price": 1207
+    },
+    {
+      "id": "item_0275",
+      "name_ru": "Перчатки из бронзы Крови",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 174,
+        "def": 116,
+        "hp": 5312
+      },
+      "affix_slots": 4,
+      "sell_price": 2946
+    },
+    {
+      "id": "item_0276",
+      "name_ru": "Сапоги из бронзы Крови",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 130,
+        "def": 86,
+        "hp": 3967
+      },
+      "affix_slots": 3,
+      "sell_price": 2200
+    },
+    {
+      "id": "item_0277",
+      "name_ru": "Пояс из бронзы Крови",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 86,
+        "def": 57,
+        "hp": 2624
+      },
+      "affix_slots": 1,
+      "sell_price": 1455
+    },
+    {
+      "id": "item_0278",
+      "name_ru": "Плащ из бронзы Крови",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 42,
+        "def": 28,
+        "hp": 1280
+      },
+      "affix_slots": 0,
+      "sell_price": 710
+    },
+    {
+      "id": "item_0279",
+      "name_ru": "Амулет из бронзы Крови",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 144,
+        "def": 96,
+        "hp": 4416
+      },
+      "affix_slots": 3,
+      "sell_price": 2449
+    },
+    {
+      "id": "item_0280",
+      "name_ru": "Кольцо силы из бронзы Крови",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 28,
+      "level_req": 280,
+      "base_stats": {
+        "atk": 100,
+        "def": 67,
+        "hp": 3072
+      },
+      "affix_slots": 2,
+      "sell_price": 1704
+    },
+    {
+      "id": "item_0281",
+      "name_ru": "Кольцо духа из бронзы Крови",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 58,
+        "def": 39,
+        "hp": 1788
+      },
+      "affix_slots": 0,
+      "sell_price": 992
+    },
+    {
+      "id": "item_0282",
+      "name_ru": "Серьга из бронзы Крови",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 165,
+        "def": 110,
+        "hp": 5035
+      },
+      "affix_slots": 4,
+      "sell_price": 2793
+    },
+    {
+      "id": "item_0283",
+      "name_ru": "Браслет из бронзы Крови",
+      "slot": "bracelet",
+      "slot_ru": "Браслет",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 119,
+        "def": 79,
+        "hp": 3643
+      },
+      "affix_slots": 2,
+      "sell_price": 2021
+    },
+    {
+      "id": "item_0284",
+      "name_ru": "Крылья из бронзы Крови",
+      "slot": "wings",
+      "slot_ru": "Крылья",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 73,
+        "def": 49,
+        "hp": 2252
+      },
+      "affix_slots": 1,
+      "sell_price": 1249
+    },
+    {
+      "id": "item_0285",
+      "name_ru": "Ошейник из бронзы Крови",
+      "slot": "pet_gear",
+      "slot_ru": "Снаряжение питомца",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 180,
+        "def": 120,
+        "hp": 5498
+      },
+      "affix_slots": 4,
+      "sell_price": 3050
+    },
+    {
+      "id": "item_0286",
+      "name_ru": "Седло из бронзы Крови",
+      "slot": "mount_gear",
+      "slot_ru": "Снаряжение скакуна",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 134,
+        "def": 89,
+        "hp": 4107
+      },
+      "affix_slots": 3,
+      "sell_price": 2278
+    },
+    {
+      "id": "item_0287",
+      "name_ru": "Артефакт из бронзы Крови",
+      "slot": "artifact",
+      "slot_ru": "Артефакт",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 104,
+        "def": 69,
+        "hp": 3180
+      },
+      "affix_slots": 2,
+      "sell_price": 1764
+    },
+    {
+      "id": "item_0288",
+      "name_ru": "Руна из бронзы Крови",
+      "slot": "rune",
+      "slot_ru": "Руна",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 58,
+        "def": 39,
+        "hp": 1788
+      },
+      "affix_slots": 0,
+      "sell_price": 992
+    },
+    {
+      "id": "item_0289",
+      "name_ru": "Меч из бронзы Света",
+      "slot": "weapon",
+      "slot_ru": "Оружие",
+      "weapon_type": "sword",
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 1010,
+        "def": 110,
+        "hp": 5035
+      },
+      "affix_slots": 4,
+      "sell_price": 2793
+    },
+    {
+      "id": "item_0290",
+      "name_ru": "Щит из бронзы Света",
+      "slot": "shield",
+      "slot_ru": "Щит / вторая рука",
+      "weapon_type": null,
+      "rarity": "mythic",
+      "rarity_ru": "Мифическая",
+      "color": "#F44336",
+      "tier": 29,
+      "level_req": 290,
+      "base_stats": {
+        "atk": 119,
+        "def": 486,
+        "hp": 3643
+      },
+      "affix_slots": 2,
+      "sell_price": 2021
+    },
+    {
+      "id": "item_0291",
+      "name_ru": "Шлем из бронзы Света",
+      "slot": "helmet",
+      "slot_ru": "Шлем",
+      "weapon_type": null,
+      "rarity": "rare",
+      "rarity_ru": "Редкая",
+      "color": "#2196F3",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 76,
+        "def": 311,
+        "hp": 2329
+      },
+      "affix_slots": 1,
+      "sell_price": 1292
+    },
+    {
+      "id": "item_0292",
+      "name_ru": "Доспех из бронзы Света",
+      "slot": "armor",
+      "slot_ru": "Броня",
+      "weapon_type": null,
+      "rarity": "primordial",
+      "rarity_ru": "Первозданная",
+      "color": "#FFFFFF",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 186,
+        "def": 759,
+        "hp": 5685
+      },
+      "affix_slots": 4,
+      "sell_price": 3154
+    },
+    {
+      "id": "item_0293",
+      "name_ru": "Перчатки из бронзы Света",
+      "slot": "gloves",
+      "slot_ru": "Перчатки",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 139,
+        "def": 92,
+        "hp": 4246
+      },
+      "affix_slots": 3,
+      "sell_price": 2355
+    },
+    {
+      "id": "item_0294",
+      "name_ru": "Сапоги из бронзы Света",
+      "slot": "boots",
+      "slot_ru": "Сапоги",
+      "weapon_type": null,
+      "rarity": "epic",
+      "rarity_ru": "Эпическая",
+      "color": "#9C27B0",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 92,
+        "def": 61,
+        "hp": 2808
+      },
+      "affix_slots": 1,
+      "sell_price": 1557
+    },
+    {
+      "id": "item_0295",
+      "name_ru": "Пояс из бронзы Света",
+      "slot": "belt",
+      "slot_ru": "Пояс",
+      "weapon_type": null,
+      "rarity": "common",
+      "rarity_ru": "Обычная",
+      "color": "#B8B8B8",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 45,
+        "def": 30,
+        "hp": 1370
+      },
+      "affix_slots": 0,
+      "sell_price": 760
+    },
+    {
+      "id": "item_0296",
+      "name_ru": "Плащ из бронзы Света",
+      "slot": "cloak",
+      "slot_ru": "Плащ",
+      "weapon_type": null,
+      "rarity": "ancient",
+      "rarity_ru": "Древняя",
+      "color": "#00BCD4",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 155,
+        "def": 103,
+        "hp": 4726
+      },
+      "affix_slots": 3,
+      "sell_price": 2622
+    },
+    {
+      "id": "item_0297",
+      "name_ru": "Амулет из бронзы Света",
+      "slot": "amulet",
+      "slot_ru": "Амулет",
+      "weapon_type": null,
+      "rarity": "legendary",
+      "rarity_ru": "Легендарная",
+      "color": "#FF9800",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 108,
+        "def": 72,
+        "hp": 3288
+      },
+      "affix_slots": 2,
+      "sell_price": 1824
+    },
+    {
+      "id": "item_0298",
+      "name_ru": "Кольцо силы из бронзы Света",
+      "slot": "ring_1",
+      "slot_ru": "Кольцо I",
+      "weapon_type": null,
+      "rarity": "uncommon",
+      "rarity_ru": "Необычная",
+      "color": "#4CAF50",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 60,
+        "def": 40,
+        "hp": 1849
+      },
+      "affix_slots": 0,
+      "sell_price": 1026
+    },
+    {
+      "id": "item_0299",
+      "name_ru": "Кольцо духа из бронзы Света",
+      "slot": "ring_2",
+      "slot_ru": "Кольцо II",
+      "weapon_type": null,
+      "rarity": "eternal",
+      "rarity_ru": "Вечная",
+      "color": "#E040FB",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 171,
+        "def": 114,
+        "hp": 5206
+      },
+      "affix_slots": 4,
+      "sell_price": 2888
+    },
+    {
+      "id": "item_0300",
+      "name_ru": "Серьга из бронзы Света",
+      "slot": "earring",
+      "slot_ru": "Серьга",
+      "weapon_type": null,
+      "rarity": "divine",
+      "rarity_ru": "Божественная",
+      "color": "#FFD700",
+      "tier": 30,
+      "level_req": 300,
+      "base_stats": {
+        "atk": 139,
+        "def": 92,
+        "hp": 4246
+      },
+      "affix_slots": 3,
+      "sell_price": 2355
+    }
+  ]
+}

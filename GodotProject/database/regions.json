@@ -1,0 +1,1838 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 10,
+  "data": [
+    {
+      "id": "region_01_dawn",
+      "name_ru": "Рассвет",
+      "level_range": [
+        1,
+        30
+      ],
+      "element": "light",
+      "element_ru": "Свет",
+      "chapter": 1,
+      "locations": [
+        {
+          "id": "region_01_dawn_loc_1",
+          "name_ru": "Деревня Рассвета",
+          "level_range": [
+            1,
+            10
+          ],
+          "chunks": [
+            "region_01_dawn_loc_1_chunk_01",
+            "region_01_dawn_loc_1_chunk_02",
+            "region_01_dawn_loc_1_chunk_03",
+            "region_01_dawn_loc_1_chunk_04",
+            "region_01_dawn_loc_1_chunk_05",
+            "region_01_dawn_loc_1_chunk_06",
+            "region_01_dawn_loc_1_chunk_07",
+            "region_01_dawn_loc_1_chunk_08",
+            "region_01_dawn_loc_1_chunk_09",
+            "region_01_dawn_loc_1_chunk_10",
+            "region_01_dawn_loc_1_chunk_11",
+            "region_01_dawn_loc_1_chunk_12",
+            "region_01_dawn_loc_1_chunk_13",
+            "region_01_dawn_loc_1_chunk_14",
+            "region_01_dawn_loc_1_chunk_15",
+            "region_01_dawn_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_01_dawn_loc_1_spot_1",
+              "name_ru": "Деревня Рассвета: точка фарма 1",
+              "x": 0,
+              "y": 0,
+              "density": 4
+            },
+            {
+              "id": "region_01_dawn_loc_1_spot_2",
+              "name_ru": "Деревня Рассвета: точка фарма 2",
+              "x": 37,
+              "y": 53,
+              "density": 6
+            },
+            {
+              "id": "region_01_dawn_loc_1_spot_3",
+              "name_ru": "Деревня Рассвета: точка фарма 3",
+              "x": 74,
+              "y": 6,
+              "density": 8
+            },
+            {
+              "id": "region_01_dawn_loc_1_spot_4",
+              "name_ru": "Деревня Рассвета: точка фарма 4",
+              "x": 11,
+              "y": 59,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_01_dawn_loc_2",
+          "name_ru": "Золотые поля",
+          "level_range": [
+            11,
+            20
+          ],
+          "chunks": [
+            "region_01_dawn_loc_2_chunk_01",
+            "region_01_dawn_loc_2_chunk_02",
+            "region_01_dawn_loc_2_chunk_03",
+            "region_01_dawn_loc_2_chunk_04",
+            "region_01_dawn_loc_2_chunk_05",
+            "region_01_dawn_loc_2_chunk_06",
+            "region_01_dawn_loc_2_chunk_07",
+            "region_01_dawn_loc_2_chunk_08",
+            "region_01_dawn_loc_2_chunk_09",
+            "region_01_dawn_loc_2_chunk_10",
+            "region_01_dawn_loc_2_chunk_11",
+            "region_01_dawn_loc_2_chunk_12",
+            "region_01_dawn_loc_2_chunk_13",
+            "region_01_dawn_loc_2_chunk_14",
+            "region_01_dawn_loc_2_chunk_15",
+            "region_01_dawn_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_01_dawn_loc_2_spot_1",
+              "name_ru": "Золотые поля: точка фарма 1",
+              "x": 11,
+              "y": 0,
+              "density": 4
+            },
+            {
+              "id": "region_01_dawn_loc_2_spot_2",
+              "name_ru": "Золотые поля: точка фарма 2",
+              "x": 48,
+              "y": 53,
+              "density": 6
+            },
+            {
+              "id": "region_01_dawn_loc_2_spot_3",
+              "name_ru": "Золотые поля: точка фарма 3",
+              "x": 85,
+              "y": 6,
+              "density": 8
+            },
+            {
+              "id": "region_01_dawn_loc_2_spot_4",
+              "name_ru": "Золотые поля: точка фарма 4",
+              "x": 22,
+              "y": 59,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_01_dawn_loc_3",
+          "name_ru": "Руины первого рыцаря",
+          "level_range": [
+            21,
+            30
+          ],
+          "chunks": [
+            "region_01_dawn_loc_3_chunk_01",
+            "region_01_dawn_loc_3_chunk_02",
+            "region_01_dawn_loc_3_chunk_03",
+            "region_01_dawn_loc_3_chunk_04",
+            "region_01_dawn_loc_3_chunk_05",
+            "region_01_dawn_loc_3_chunk_06",
+            "region_01_dawn_loc_3_chunk_07",
+            "region_01_dawn_loc_3_chunk_08",
+            "region_01_dawn_loc_3_chunk_09",
+            "region_01_dawn_loc_3_chunk_10",
+            "region_01_dawn_loc_3_chunk_11",
+            "region_01_dawn_loc_3_chunk_12",
+            "region_01_dawn_loc_3_chunk_13",
+            "region_01_dawn_loc_3_chunk_14",
+            "region_01_dawn_loc_3_chunk_15",
+            "region_01_dawn_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_01_dawn_loc_3_spot_1",
+              "name_ru": "Руины первого рыцаря: точка фарма 1",
+              "x": 22,
+              "y": 0,
+              "density": 4
+            },
+            {
+              "id": "region_01_dawn_loc_3_spot_2",
+              "name_ru": "Руины первого рыцаря: точка фарма 2",
+              "x": 59,
+              "y": 53,
+              "density": 6
+            },
+            {
+              "id": "region_01_dawn_loc_3_spot_3",
+              "name_ru": "Руины первого рыцаря: точка фарма 3",
+              "x": 96,
+              "y": 6,
+              "density": 8
+            },
+            {
+              "id": "region_01_dawn_loc_3_spot_4",
+              "name_ru": "Руины первого рыцаря: точка фарма 4",
+              "x": 33,
+              "y": 59,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_001",
+      "world_boss_name_ru": "Король гоблинов Грызз"
+    },
+    {
+      "id": "region_02_emerald_forest",
+      "name_ru": "Изумрудный лес",
+      "level_range": [
+        31,
+        60
+      ],
+      "element": "nature",
+      "element_ru": "Природа",
+      "chapter": 2,
+      "locations": [
+        {
+          "id": "region_02_emerald_forest_loc_1",
+          "name_ru": "Изумрудный лес",
+          "level_range": [
+            31,
+            40
+          ],
+          "chunks": [
+            "region_02_emerald_forest_loc_1_chunk_01",
+            "region_02_emerald_forest_loc_1_chunk_02",
+            "region_02_emerald_forest_loc_1_chunk_03",
+            "region_02_emerald_forest_loc_1_chunk_04",
+            "region_02_emerald_forest_loc_1_chunk_05",
+            "region_02_emerald_forest_loc_1_chunk_06",
+            "region_02_emerald_forest_loc_1_chunk_07",
+            "region_02_emerald_forest_loc_1_chunk_08",
+            "region_02_emerald_forest_loc_1_chunk_09",
+            "region_02_emerald_forest_loc_1_chunk_10",
+            "region_02_emerald_forest_loc_1_chunk_11",
+            "region_02_emerald_forest_loc_1_chunk_12",
+            "region_02_emerald_forest_loc_1_chunk_13",
+            "region_02_emerald_forest_loc_1_chunk_14",
+            "region_02_emerald_forest_loc_1_chunk_15",
+            "region_02_emerald_forest_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_02_emerald_forest_loc_1_spot_1",
+              "name_ru": "Изумрудный лес: точка фарма 1",
+              "x": 0,
+              "y": 7,
+              "density": 4
+            },
+            {
+              "id": "region_02_emerald_forest_loc_1_spot_2",
+              "name_ru": "Изумрудный лес: точка фарма 2",
+              "x": 37,
+              "y": 60,
+              "density": 6
+            },
+            {
+              "id": "region_02_emerald_forest_loc_1_spot_3",
+              "name_ru": "Изумрудный лес: точка фарма 3",
+              "x": 74,
+              "y": 13,
+              "density": 8
+            },
+            {
+              "id": "region_02_emerald_forest_loc_1_spot_4",
+              "name_ru": "Изумрудный лес: точка фарма 4",
+              "x": 11,
+              "y": 66,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_02_emerald_forest_loc_2",
+          "name_ru": "Долина водопадов",
+          "level_range": [
+            41,
+            50
+          ],
+          "chunks": [
+            "region_02_emerald_forest_loc_2_chunk_01",
+            "region_02_emerald_forest_loc_2_chunk_02",
+            "region_02_emerald_forest_loc_2_chunk_03",
+            "region_02_emerald_forest_loc_2_chunk_04",
+            "region_02_emerald_forest_loc_2_chunk_05",
+            "region_02_emerald_forest_loc_2_chunk_06",
+            "region_02_emerald_forest_loc_2_chunk_07",
+            "region_02_emerald_forest_loc_2_chunk_08",
+            "region_02_emerald_forest_loc_2_chunk_09",
+            "region_02_emerald_forest_loc_2_chunk_10",
+            "region_02_emerald_forest_loc_2_chunk_11",
+            "region_02_emerald_forest_loc_2_chunk_12",
+            "region_02_emerald_forest_loc_2_chunk_13",
+            "region_02_emerald_forest_loc_2_chunk_14",
+            "region_02_emerald_forest_loc_2_chunk_15",
+            "region_02_emerald_forest_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_02_emerald_forest_loc_2_spot_1",
+              "name_ru": "Долина водопадов: точка фарма 1",
+              "x": 11,
+              "y": 7,
+              "density": 4
+            },
+            {
+              "id": "region_02_emerald_forest_loc_2_spot_2",
+              "name_ru": "Долина водопадов: точка фарма 2",
+              "x": 48,
+              "y": 60,
+              "density": 6
+            },
+            {
+              "id": "region_02_emerald_forest_loc_2_spot_3",
+              "name_ru": "Долина водопадов: точка фарма 3",
+              "x": 85,
+              "y": 13,
+              "density": 8
+            },
+            {
+              "id": "region_02_emerald_forest_loc_2_spot_4",
+              "name_ru": "Долина водопадов: точка фарма 4",
+              "x": 22,
+              "y": 66,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_02_emerald_forest_loc_3",
+          "name_ru": "Храм древних духов",
+          "level_range": [
+            51,
+            60
+          ],
+          "chunks": [
+            "region_02_emerald_forest_loc_3_chunk_01",
+            "region_02_emerald_forest_loc_3_chunk_02",
+            "region_02_emerald_forest_loc_3_chunk_03",
+            "region_02_emerald_forest_loc_3_chunk_04",
+            "region_02_emerald_forest_loc_3_chunk_05",
+            "region_02_emerald_forest_loc_3_chunk_06",
+            "region_02_emerald_forest_loc_3_chunk_07",
+            "region_02_emerald_forest_loc_3_chunk_08",
+            "region_02_emerald_forest_loc_3_chunk_09",
+            "region_02_emerald_forest_loc_3_chunk_10",
+            "region_02_emerald_forest_loc_3_chunk_11",
+            "region_02_emerald_forest_loc_3_chunk_12",
+            "region_02_emerald_forest_loc_3_chunk_13",
+            "region_02_emerald_forest_loc_3_chunk_14",
+            "region_02_emerald_forest_loc_3_chunk_15",
+            "region_02_emerald_forest_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_02_emerald_forest_loc_3_spot_1",
+              "name_ru": "Храм древних духов: точка фарма 1",
+              "x": 22,
+              "y": 7,
+              "density": 4
+            },
+            {
+              "id": "region_02_emerald_forest_loc_3_spot_2",
+              "name_ru": "Храм древних духов: точка фарма 2",
+              "x": 59,
+              "y": 60,
+              "density": 6
+            },
+            {
+              "id": "region_02_emerald_forest_loc_3_spot_3",
+              "name_ru": "Храм древних духов: точка фарма 3",
+              "x": 96,
+              "y": 13,
+              "density": 8
+            },
+            {
+              "id": "region_02_emerald_forest_loc_3_spot_4",
+              "name_ru": "Храм древних духов: точка фарма 4",
+              "x": 33,
+              "y": 66,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_002",
+      "world_boss_name_ru": "Древний энт Корнебород"
+    },
+    {
+      "id": "region_03_swamps",
+      "name_ru": "Болота забвения",
+      "level_range": [
+        61,
+        90
+      ],
+      "element": "death",
+      "element_ru": "Смерть",
+      "chapter": 3,
+      "locations": [
+        {
+          "id": "region_03_swamps_loc_1",
+          "name_ru": "Болота забвения",
+          "level_range": [
+            61,
+            70
+          ],
+          "chunks": [
+            "region_03_swamps_loc_1_chunk_01",
+            "region_03_swamps_loc_1_chunk_02",
+            "region_03_swamps_loc_1_chunk_03",
+            "region_03_swamps_loc_1_chunk_04",
+            "region_03_swamps_loc_1_chunk_05",
+            "region_03_swamps_loc_1_chunk_06",
+            "region_03_swamps_loc_1_chunk_07",
+            "region_03_swamps_loc_1_chunk_08",
+            "region_03_swamps_loc_1_chunk_09",
+            "region_03_swamps_loc_1_chunk_10",
+            "region_03_swamps_loc_1_chunk_11",
+            "region_03_swamps_loc_1_chunk_12",
+            "region_03_swamps_loc_1_chunk_13",
+            "region_03_swamps_loc_1_chunk_14",
+            "region_03_swamps_loc_1_chunk_15",
+            "region_03_swamps_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_03_swamps_loc_1_spot_1",
+              "name_ru": "Болота забвения: точка фарма 1",
+              "x": 0,
+              "y": 14,
+              "density": 4
+            },
+            {
+              "id": "region_03_swamps_loc_1_spot_2",
+              "name_ru": "Болота забвения: точка фарма 2",
+              "x": 37,
+              "y": 67,
+              "density": 6
+            },
+            {
+              "id": "region_03_swamps_loc_1_spot_3",
+              "name_ru": "Болота забвения: точка фарма 3",
+              "x": 74,
+              "y": 20,
+              "density": 8
+            },
+            {
+              "id": "region_03_swamps_loc_1_spot_4",
+              "name_ru": "Болота забвения: точка фарма 4",
+              "x": 11,
+              "y": 73,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_03_swamps_loc_2",
+          "name_ru": "Лес призраков",
+          "level_range": [
+            71,
+            80
+          ],
+          "chunks": [
+            "region_03_swamps_loc_2_chunk_01",
+            "region_03_swamps_loc_2_chunk_02",
+            "region_03_swamps_loc_2_chunk_03",
+            "region_03_swamps_loc_2_chunk_04",
+            "region_03_swamps_loc_2_chunk_05",
+            "region_03_swamps_loc_2_chunk_06",
+            "region_03_swamps_loc_2_chunk_07",
+            "region_03_swamps_loc_2_chunk_08",
+            "region_03_swamps_loc_2_chunk_09",
+            "region_03_swamps_loc_2_chunk_10",
+            "region_03_swamps_loc_2_chunk_11",
+            "region_03_swamps_loc_2_chunk_12",
+            "region_03_swamps_loc_2_chunk_13",
+            "region_03_swamps_loc_2_chunk_14",
+            "region_03_swamps_loc_2_chunk_15",
+            "region_03_swamps_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_03_swamps_loc_2_spot_1",
+              "name_ru": "Лес призраков: точка фарма 1",
+              "x": 11,
+              "y": 14,
+              "density": 4
+            },
+            {
+              "id": "region_03_swamps_loc_2_spot_2",
+              "name_ru": "Лес призраков: точка фарма 2",
+              "x": 48,
+              "y": 67,
+              "density": 6
+            },
+            {
+              "id": "region_03_swamps_loc_2_spot_3",
+              "name_ru": "Лес призраков: точка фарма 3",
+              "x": 85,
+              "y": 20,
+              "density": 8
+            },
+            {
+              "id": "region_03_swamps_loc_2_spot_4",
+              "name_ru": "Лес призраков: точка фарма 4",
+              "x": 22,
+              "y": 73,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_03_swamps_loc_3",
+          "name_ru": "Некрополь павших",
+          "level_range": [
+            81,
+            90
+          ],
+          "chunks": [
+            "region_03_swamps_loc_3_chunk_01",
+            "region_03_swamps_loc_3_chunk_02",
+            "region_03_swamps_loc_3_chunk_03",
+            "region_03_swamps_loc_3_chunk_04",
+            "region_03_swamps_loc_3_chunk_05",
+            "region_03_swamps_loc_3_chunk_06",
+            "region_03_swamps_loc_3_chunk_07",
+            "region_03_swamps_loc_3_chunk_08",
+            "region_03_swamps_loc_3_chunk_09",
+            "region_03_swamps_loc_3_chunk_10",
+            "region_03_swamps_loc_3_chunk_11",
+            "region_03_swamps_loc_3_chunk_12",
+            "region_03_swamps_loc_3_chunk_13",
+            "region_03_swamps_loc_3_chunk_14",
+            "region_03_swamps_loc_3_chunk_15",
+            "region_03_swamps_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_03_swamps_loc_3_spot_1",
+              "name_ru": "Некрополь павших: точка фарма 1",
+              "x": 22,
+              "y": 14,
+              "density": 4
+            },
+            {
+              "id": "region_03_swamps_loc_3_spot_2",
+              "name_ru": "Некрополь павших: точка фарма 2",
+              "x": 59,
+              "y": 67,
+              "density": 6
+            },
+            {
+              "id": "region_03_swamps_loc_3_spot_3",
+              "name_ru": "Некрополь павших: точка фарма 3",
+              "x": 96,
+              "y": 20,
+              "density": 8
+            },
+            {
+              "id": "region_03_swamps_loc_3_spot_4",
+              "name_ru": "Некрополь павших: точка фарма 4",
+              "x": 33,
+              "y": 73,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_003",
+      "world_boss_name_ru": "Лич Морвен, Хранитель склепов"
+    },
+    {
+      "id": "region_04_capital",
+      "name_ru": "Столица Этернии",
+      "level_range": [
+        91,
+        120
+      ],
+      "element": "physical",
+      "element_ru": "Физический",
+      "chapter": 4,
+      "locations": [
+        {
+          "id": "region_04_capital_loc_1",
+          "name_ru": "Столица Этернии",
+          "level_range": [
+            91,
+            100
+          ],
+          "chunks": [
+            "region_04_capital_loc_1_chunk_01",
+            "region_04_capital_loc_1_chunk_02",
+            "region_04_capital_loc_1_chunk_03",
+            "region_04_capital_loc_1_chunk_04",
+            "region_04_capital_loc_1_chunk_05",
+            "region_04_capital_loc_1_chunk_06",
+            "region_04_capital_loc_1_chunk_07",
+            "region_04_capital_loc_1_chunk_08",
+            "region_04_capital_loc_1_chunk_09",
+            "region_04_capital_loc_1_chunk_10",
+            "region_04_capital_loc_1_chunk_11",
+            "region_04_capital_loc_1_chunk_12",
+            "region_04_capital_loc_1_chunk_13",
+            "region_04_capital_loc_1_chunk_14",
+            "region_04_capital_loc_1_chunk_15",
+            "region_04_capital_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_04_capital_loc_1_spot_1",
+              "name_ru": "Столица Этернии: точка фарма 1",
+              "x": 0,
+              "y": 21,
+              "density": 4
+            },
+            {
+              "id": "region_04_capital_loc_1_spot_2",
+              "name_ru": "Столица Этернии: точка фарма 2",
+              "x": 37,
+              "y": 74,
+              "density": 6
+            },
+            {
+              "id": "region_04_capital_loc_1_spot_3",
+              "name_ru": "Столица Этернии: точка фарма 3",
+              "x": 74,
+              "y": 27,
+              "density": 8
+            },
+            {
+              "id": "region_04_capital_loc_1_spot_4",
+              "name_ru": "Столица Этернии: точка фарма 4",
+              "x": 11,
+              "y": 80,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_04_capital_loc_2",
+          "name_ru": "Королевские предместья",
+          "level_range": [
+            101,
+            110
+          ],
+          "chunks": [
+            "region_04_capital_loc_2_chunk_01",
+            "region_04_capital_loc_2_chunk_02",
+            "region_04_capital_loc_2_chunk_03",
+            "region_04_capital_loc_2_chunk_04",
+            "region_04_capital_loc_2_chunk_05",
+            "region_04_capital_loc_2_chunk_06",
+            "region_04_capital_loc_2_chunk_07",
+            "region_04_capital_loc_2_chunk_08",
+            "region_04_capital_loc_2_chunk_09",
+            "region_04_capital_loc_2_chunk_10",
+            "region_04_capital_loc_2_chunk_11",
+            "region_04_capital_loc_2_chunk_12",
+            "region_04_capital_loc_2_chunk_13",
+            "region_04_capital_loc_2_chunk_14",
+            "region_04_capital_loc_2_chunk_15",
+            "region_04_capital_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_04_capital_loc_2_spot_1",
+              "name_ru": "Королевские предместья: точка фарма 1",
+              "x": 11,
+              "y": 21,
+              "density": 4
+            },
+            {
+              "id": "region_04_capital_loc_2_spot_2",
+              "name_ru": "Королевские предместья: точка фарма 2",
+              "x": 48,
+              "y": 74,
+              "density": 6
+            },
+            {
+              "id": "region_04_capital_loc_2_spot_3",
+              "name_ru": "Королевские предместья: точка фарма 3",
+              "x": 85,
+              "y": 27,
+              "density": 8
+            },
+            {
+              "id": "region_04_capital_loc_2_spot_4",
+              "name_ru": "Королевские предместья: точка фарма 4",
+              "x": 22,
+              "y": 80,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_04_capital_loc_3",
+          "name_ru": "Крепость изменников",
+          "level_range": [
+            111,
+            120
+          ],
+          "chunks": [
+            "region_04_capital_loc_3_chunk_01",
+            "region_04_capital_loc_3_chunk_02",
+            "region_04_capital_loc_3_chunk_03",
+            "region_04_capital_loc_3_chunk_04",
+            "region_04_capital_loc_3_chunk_05",
+            "region_04_capital_loc_3_chunk_06",
+            "region_04_capital_loc_3_chunk_07",
+            "region_04_capital_loc_3_chunk_08",
+            "region_04_capital_loc_3_chunk_09",
+            "region_04_capital_loc_3_chunk_10",
+            "region_04_capital_loc_3_chunk_11",
+            "region_04_capital_loc_3_chunk_12",
+            "region_04_capital_loc_3_chunk_13",
+            "region_04_capital_loc_3_chunk_14",
+            "region_04_capital_loc_3_chunk_15",
+            "region_04_capital_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_04_capital_loc_3_spot_1",
+              "name_ru": "Крепость изменников: точка фарма 1",
+              "x": 22,
+              "y": 21,
+              "density": 4
+            },
+            {
+              "id": "region_04_capital_loc_3_spot_2",
+              "name_ru": "Крепость изменников: точка фарма 2",
+              "x": 59,
+              "y": 74,
+              "density": 6
+            },
+            {
+              "id": "region_04_capital_loc_3_spot_3",
+              "name_ru": "Крепость изменников: точка фарма 3",
+              "x": 96,
+              "y": 27,
+              "density": 8
+            },
+            {
+              "id": "region_04_capital_loc_3_spot_4",
+              "name_ru": "Крепость изменников: точка фарма 4",
+              "x": 33,
+              "y": 80,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_004",
+      "world_boss_name_ru": "Генерал-изменник Вальтер"
+    },
+    {
+      "id": "region_05_desert",
+      "name_ru": "Пустыня тысячи солнц",
+      "level_range": [
+        121,
+        150
+      ],
+      "element": "fire",
+      "element_ru": "Огонь",
+      "chapter": 5,
+      "locations": [
+        {
+          "id": "region_05_desert_loc_1",
+          "name_ru": "Пустыня тысячи солнц",
+          "level_range": [
+            121,
+            130
+          ],
+          "chunks": [
+            "region_05_desert_loc_1_chunk_01",
+            "region_05_desert_loc_1_chunk_02",
+            "region_05_desert_loc_1_chunk_03",
+            "region_05_desert_loc_1_chunk_04",
+            "region_05_desert_loc_1_chunk_05",
+            "region_05_desert_loc_1_chunk_06",
+            "region_05_desert_loc_1_chunk_07",
+            "region_05_desert_loc_1_chunk_08",
+            "region_05_desert_loc_1_chunk_09",
+            "region_05_desert_loc_1_chunk_10",
+            "region_05_desert_loc_1_chunk_11",
+            "region_05_desert_loc_1_chunk_12",
+            "region_05_desert_loc_1_chunk_13",
+            "region_05_desert_loc_1_chunk_14",
+            "region_05_desert_loc_1_chunk_15",
+            "region_05_desert_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_05_desert_loc_1_spot_1",
+              "name_ru": "Пустыня тысячи солнц: точка фарма 1",
+              "x": 0,
+              "y": 28,
+              "density": 4
+            },
+            {
+              "id": "region_05_desert_loc_1_spot_2",
+              "name_ru": "Пустыня тысячи солнц: точка фарма 2",
+              "x": 37,
+              "y": 81,
+              "density": 6
+            },
+            {
+              "id": "region_05_desert_loc_1_spot_3",
+              "name_ru": "Пустыня тысячи солнц: точка фарма 3",
+              "x": 74,
+              "y": 34,
+              "density": 8
+            },
+            {
+              "id": "region_05_desert_loc_1_spot_4",
+              "name_ru": "Пустыня тысячи солнц: точка фарма 4",
+              "x": 11,
+              "y": 87,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_05_desert_loc_2",
+          "name_ru": "Оазис миражей",
+          "level_range": [
+            131,
+            140
+          ],
+          "chunks": [
+            "region_05_desert_loc_2_chunk_01",
+            "region_05_desert_loc_2_chunk_02",
+            "region_05_desert_loc_2_chunk_03",
+            "region_05_desert_loc_2_chunk_04",
+            "region_05_desert_loc_2_chunk_05",
+            "region_05_desert_loc_2_chunk_06",
+            "region_05_desert_loc_2_chunk_07",
+            "region_05_desert_loc_2_chunk_08",
+            "region_05_desert_loc_2_chunk_09",
+            "region_05_desert_loc_2_chunk_10",
+            "region_05_desert_loc_2_chunk_11",
+            "region_05_desert_loc_2_chunk_12",
+            "region_05_desert_loc_2_chunk_13",
+            "region_05_desert_loc_2_chunk_14",
+            "region_05_desert_loc_2_chunk_15",
+            "region_05_desert_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_05_desert_loc_2_spot_1",
+              "name_ru": "Оазис миражей: точка фарма 1",
+              "x": 11,
+              "y": 28,
+              "density": 4
+            },
+            {
+              "id": "region_05_desert_loc_2_spot_2",
+              "name_ru": "Оазис миражей: точка фарма 2",
+              "x": 48,
+              "y": 81,
+              "density": 6
+            },
+            {
+              "id": "region_05_desert_loc_2_spot_3",
+              "name_ru": "Оазис миражей: точка фарма 3",
+              "x": 85,
+              "y": 34,
+              "density": 8
+            },
+            {
+              "id": "region_05_desert_loc_2_spot_4",
+              "name_ru": "Оазис миражей: точка фарма 4",
+              "x": 22,
+              "y": 87,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_05_desert_loc_3",
+          "name_ru": "Гробница песчаного царя",
+          "level_range": [
+            141,
+            150
+          ],
+          "chunks": [
+            "region_05_desert_loc_3_chunk_01",
+            "region_05_desert_loc_3_chunk_02",
+            "region_05_desert_loc_3_chunk_03",
+            "region_05_desert_loc_3_chunk_04",
+            "region_05_desert_loc_3_chunk_05",
+            "region_05_desert_loc_3_chunk_06",
+            "region_05_desert_loc_3_chunk_07",
+            "region_05_desert_loc_3_chunk_08",
+            "region_05_desert_loc_3_chunk_09",
+            "region_05_desert_loc_3_chunk_10",
+            "region_05_desert_loc_3_chunk_11",
+            "region_05_desert_loc_3_chunk_12",
+            "region_05_desert_loc_3_chunk_13",
+            "region_05_desert_loc_3_chunk_14",
+            "region_05_desert_loc_3_chunk_15",
+            "region_05_desert_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_05_desert_loc_3_spot_1",
+              "name_ru": "Гробница песчаного царя: точка фарма 1",
+              "x": 22,
+              "y": 28,
+              "density": 4
+            },
+            {
+              "id": "region_05_desert_loc_3_spot_2",
+              "name_ru": "Гробница песчаного царя: точка фарма 2",
+              "x": 59,
+              "y": 81,
+              "density": 6
+            },
+            {
+              "id": "region_05_desert_loc_3_spot_3",
+              "name_ru": "Гробница песчаного царя: точка фарма 3",
+              "x": 96,
+              "y": 34,
+              "density": 8
+            },
+            {
+              "id": "region_05_desert_loc_3_spot_4",
+              "name_ru": "Гробница песчаного царя: точка фарма 4",
+              "x": 33,
+              "y": 87,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_005",
+      "world_boss_name_ru": "Песчаный царь Амон-Рах"
+    },
+    {
+      "id": "region_06_ash_wastes",
+      "name_ru": "Пепельные пустоши",
+      "level_range": [
+        151,
+        180
+      ],
+      "element": "flame",
+      "element_ru": "Пламя",
+      "chapter": 6,
+      "locations": [
+        {
+          "id": "region_06_ash_wastes_loc_1",
+          "name_ru": "Пепельные пустоши",
+          "level_range": [
+            151,
+            160
+          ],
+          "chunks": [
+            "region_06_ash_wastes_loc_1_chunk_01",
+            "region_06_ash_wastes_loc_1_chunk_02",
+            "region_06_ash_wastes_loc_1_chunk_03",
+            "region_06_ash_wastes_loc_1_chunk_04",
+            "region_06_ash_wastes_loc_1_chunk_05",
+            "region_06_ash_wastes_loc_1_chunk_06",
+            "region_06_ash_wastes_loc_1_chunk_07",
+            "region_06_ash_wastes_loc_1_chunk_08",
+            "region_06_ash_wastes_loc_1_chunk_09",
+            "region_06_ash_wastes_loc_1_chunk_10",
+            "region_06_ash_wastes_loc_1_chunk_11",
+            "region_06_ash_wastes_loc_1_chunk_12",
+            "region_06_ash_wastes_loc_1_chunk_13",
+            "region_06_ash_wastes_loc_1_chunk_14",
+            "region_06_ash_wastes_loc_1_chunk_15",
+            "region_06_ash_wastes_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_06_ash_wastes_loc_1_spot_1",
+              "name_ru": "Пепельные пустоши: точка фарма 1",
+              "x": 0,
+              "y": 35,
+              "density": 4
+            },
+            {
+              "id": "region_06_ash_wastes_loc_1_spot_2",
+              "name_ru": "Пепельные пустоши: точка фарма 2",
+              "x": 37,
+              "y": 88,
+              "density": 6
+            },
+            {
+              "id": "region_06_ash_wastes_loc_1_spot_3",
+              "name_ru": "Пепельные пустоши: точка фарма 3",
+              "x": 74,
+              "y": 41,
+              "density": 8
+            },
+            {
+              "id": "region_06_ash_wastes_loc_1_spot_4",
+              "name_ru": "Пепельные пустоши: точка фарма 4",
+              "x": 11,
+              "y": 94,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_06_ash_wastes_loc_2",
+          "name_ru": "Обсидиановые шахты",
+          "level_range": [
+            161,
+            170
+          ],
+          "chunks": [
+            "region_06_ash_wastes_loc_2_chunk_01",
+            "region_06_ash_wastes_loc_2_chunk_02",
+            "region_06_ash_wastes_loc_2_chunk_03",
+            "region_06_ash_wastes_loc_2_chunk_04",
+            "region_06_ash_wastes_loc_2_chunk_05",
+            "region_06_ash_wastes_loc_2_chunk_06",
+            "region_06_ash_wastes_loc_2_chunk_07",
+            "region_06_ash_wastes_loc_2_chunk_08",
+            "region_06_ash_wastes_loc_2_chunk_09",
+            "region_06_ash_wastes_loc_2_chunk_10",
+            "region_06_ash_wastes_loc_2_chunk_11",
+            "region_06_ash_wastes_loc_2_chunk_12",
+            "region_06_ash_wastes_loc_2_chunk_13",
+            "region_06_ash_wastes_loc_2_chunk_14",
+            "region_06_ash_wastes_loc_2_chunk_15",
+            "region_06_ash_wastes_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_06_ash_wastes_loc_2_spot_1",
+              "name_ru": "Обсидиановые шахты: точка фарма 1",
+              "x": 11,
+              "y": 35,
+              "density": 4
+            },
+            {
+              "id": "region_06_ash_wastes_loc_2_spot_2",
+              "name_ru": "Обсидиановые шахты: точка фарма 2",
+              "x": 48,
+              "y": 88,
+              "density": 6
+            },
+            {
+              "id": "region_06_ash_wastes_loc_2_spot_3",
+              "name_ru": "Обсидиановые шахты: точка фарма 3",
+              "x": 85,
+              "y": 41,
+              "density": 8
+            },
+            {
+              "id": "region_06_ash_wastes_loc_2_spot_4",
+              "name_ru": "Обсидиановые шахты: точка фарма 4",
+              "x": 22,
+              "y": 94,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_06_ash_wastes_loc_3",
+          "name_ru": "Цитадель пламени",
+          "level_range": [
+            171,
+            180
+          ],
+          "chunks": [
+            "region_06_ash_wastes_loc_3_chunk_01",
+            "region_06_ash_wastes_loc_3_chunk_02",
+            "region_06_ash_wastes_loc_3_chunk_03",
+            "region_06_ash_wastes_loc_3_chunk_04",
+            "region_06_ash_wastes_loc_3_chunk_05",
+            "region_06_ash_wastes_loc_3_chunk_06",
+            "region_06_ash_wastes_loc_3_chunk_07",
+            "region_06_ash_wastes_loc_3_chunk_08",
+            "region_06_ash_wastes_loc_3_chunk_09",
+            "region_06_ash_wastes_loc_3_chunk_10",
+            "region_06_ash_wastes_loc_3_chunk_11",
+            "region_06_ash_wastes_loc_3_chunk_12",
+            "region_06_ash_wastes_loc_3_chunk_13",
+            "region_06_ash_wastes_loc_3_chunk_14",
+            "region_06_ash_wastes_loc_3_chunk_15",
+            "region_06_ash_wastes_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_06_ash_wastes_loc_3_spot_1",
+              "name_ru": "Цитадель пламени: точка фарма 1",
+              "x": 22,
+              "y": 35,
+              "density": 4
+            },
+            {
+              "id": "region_06_ash_wastes_loc_3_spot_2",
+              "name_ru": "Цитадель пламени: точка фарма 2",
+              "x": 59,
+              "y": 88,
+              "density": 6
+            },
+            {
+              "id": "region_06_ash_wastes_loc_3_spot_3",
+              "name_ru": "Цитадель пламени: точка фарма 3",
+              "x": 96,
+              "y": 41,
+              "density": 8
+            },
+            {
+              "id": "region_06_ash_wastes_loc_3_spot_4",
+              "name_ru": "Цитадель пламени: точка фарма 4",
+              "x": 33,
+              "y": 94,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_006",
+      "world_boss_name_ru": "Повелитель пепла Игнис"
+    },
+    {
+      "id": "region_07_dragon_valley",
+      "name_ru": "Долина драконов",
+      "level_range": [
+        181,
+        210
+      ],
+      "element": "flame",
+      "element_ru": "Пламя",
+      "chapter": 7,
+      "locations": [
+        {
+          "id": "region_07_dragon_valley_loc_1",
+          "name_ru": "Долина драконов",
+          "level_range": [
+            181,
+            190
+          ],
+          "chunks": [
+            "region_07_dragon_valley_loc_1_chunk_01",
+            "region_07_dragon_valley_loc_1_chunk_02",
+            "region_07_dragon_valley_loc_1_chunk_03",
+            "region_07_dragon_valley_loc_1_chunk_04",
+            "region_07_dragon_valley_loc_1_chunk_05",
+            "region_07_dragon_valley_loc_1_chunk_06",
+            "region_07_dragon_valley_loc_1_chunk_07",
+            "region_07_dragon_valley_loc_1_chunk_08",
+            "region_07_dragon_valley_loc_1_chunk_09",
+            "region_07_dragon_valley_loc_1_chunk_10",
+            "region_07_dragon_valley_loc_1_chunk_11",
+            "region_07_dragon_valley_loc_1_chunk_12",
+            "region_07_dragon_valley_loc_1_chunk_13",
+            "region_07_dragon_valley_loc_1_chunk_14",
+            "region_07_dragon_valley_loc_1_chunk_15",
+            "region_07_dragon_valley_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_07_dragon_valley_loc_1_spot_1",
+              "name_ru": "Долина драконов: точка фарма 1",
+              "x": 0,
+              "y": 42,
+              "density": 4
+            },
+            {
+              "id": "region_07_dragon_valley_loc_1_spot_2",
+              "name_ru": "Долина драконов: точка фарма 2",
+              "x": 37,
+              "y": 95,
+              "density": 6
+            },
+            {
+              "id": "region_07_dragon_valley_loc_1_spot_3",
+              "name_ru": "Долина драконов: точка фарма 3",
+              "x": 74,
+              "y": 48,
+              "density": 8
+            },
+            {
+              "id": "region_07_dragon_valley_loc_1_spot_4",
+              "name_ru": "Долина драконов: точка фарма 4",
+              "x": 11,
+              "y": 1,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_07_dragon_valley_loc_2",
+          "name_ru": "Костяное ущелье",
+          "level_range": [
+            191,
+            200
+          ],
+          "chunks": [
+            "region_07_dragon_valley_loc_2_chunk_01",
+            "region_07_dragon_valley_loc_2_chunk_02",
+            "region_07_dragon_valley_loc_2_chunk_03",
+            "region_07_dragon_valley_loc_2_chunk_04",
+            "region_07_dragon_valley_loc_2_chunk_05",
+            "region_07_dragon_valley_loc_2_chunk_06",
+            "region_07_dragon_valley_loc_2_chunk_07",
+            "region_07_dragon_valley_loc_2_chunk_08",
+            "region_07_dragon_valley_loc_2_chunk_09",
+            "region_07_dragon_valley_loc_2_chunk_10",
+            "region_07_dragon_valley_loc_2_chunk_11",
+            "region_07_dragon_valley_loc_2_chunk_12",
+            "region_07_dragon_valley_loc_2_chunk_13",
+            "region_07_dragon_valley_loc_2_chunk_14",
+            "region_07_dragon_valley_loc_2_chunk_15",
+            "region_07_dragon_valley_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_07_dragon_valley_loc_2_spot_1",
+              "name_ru": "Костяное ущелье: точка фарма 1",
+              "x": 11,
+              "y": 42,
+              "density": 4
+            },
+            {
+              "id": "region_07_dragon_valley_loc_2_spot_2",
+              "name_ru": "Костяное ущелье: точка фарма 2",
+              "x": 48,
+              "y": 95,
+              "density": 6
+            },
+            {
+              "id": "region_07_dragon_valley_loc_2_spot_3",
+              "name_ru": "Костяное ущелье: точка фарма 3",
+              "x": 85,
+              "y": 48,
+              "density": 8
+            },
+            {
+              "id": "region_07_dragon_valley_loc_2_spot_4",
+              "name_ru": "Костяное ущелье: точка фарма 4",
+              "x": 22,
+              "y": 1,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_07_dragon_valley_loc_3",
+          "name_ru": "Гнездо прародителя",
+          "level_range": [
+            201,
+            210
+          ],
+          "chunks": [
+            "region_07_dragon_valley_loc_3_chunk_01",
+            "region_07_dragon_valley_loc_3_chunk_02",
+            "region_07_dragon_valley_loc_3_chunk_03",
+            "region_07_dragon_valley_loc_3_chunk_04",
+            "region_07_dragon_valley_loc_3_chunk_05",
+            "region_07_dragon_valley_loc_3_chunk_06",
+            "region_07_dragon_valley_loc_3_chunk_07",
+            "region_07_dragon_valley_loc_3_chunk_08",
+            "region_07_dragon_valley_loc_3_chunk_09",
+            "region_07_dragon_valley_loc_3_chunk_10",
+            "region_07_dragon_valley_loc_3_chunk_11",
+            "region_07_dragon_valley_loc_3_chunk_12",
+            "region_07_dragon_valley_loc_3_chunk_13",
+            "region_07_dragon_valley_loc_3_chunk_14",
+            "region_07_dragon_valley_loc_3_chunk_15",
+            "region_07_dragon_valley_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_07_dragon_valley_loc_3_spot_1",
+              "name_ru": "Гнездо прародителя: точка фарма 1",
+              "x": 22,
+              "y": 42,
+              "density": 4
+            },
+            {
+              "id": "region_07_dragon_valley_loc_3_spot_2",
+              "name_ru": "Гнездо прародителя: точка фарма 2",
+              "x": 59,
+              "y": 95,
+              "density": 6
+            },
+            {
+              "id": "region_07_dragon_valley_loc_3_spot_3",
+              "name_ru": "Гнездо прародителя: точка фарма 3",
+              "x": 96,
+              "y": 48,
+              "density": 8
+            },
+            {
+              "id": "region_07_dragon_valley_loc_3_spot_4",
+              "name_ru": "Гнездо прародителя: точка фарма 4",
+              "x": 33,
+              "y": 1,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_007",
+      "world_boss_name_ru": "Прародитель драконов Вулкарион"
+    },
+    {
+      "id": "region_08_abyss",
+      "name_ru": "Проклятая долина",
+      "level_range": [
+        211,
+        240
+      ],
+      "element": "shadow",
+      "element_ru": "Тень",
+      "chapter": 8,
+      "locations": [
+        {
+          "id": "region_08_abyss_loc_1",
+          "name_ru": "Проклятая долина",
+          "level_range": [
+            211,
+            220
+          ],
+          "chunks": [
+            "region_08_abyss_loc_1_chunk_01",
+            "region_08_abyss_loc_1_chunk_02",
+            "region_08_abyss_loc_1_chunk_03",
+            "region_08_abyss_loc_1_chunk_04",
+            "region_08_abyss_loc_1_chunk_05",
+            "region_08_abyss_loc_1_chunk_06",
+            "region_08_abyss_loc_1_chunk_07",
+            "region_08_abyss_loc_1_chunk_08",
+            "region_08_abyss_loc_1_chunk_09",
+            "region_08_abyss_loc_1_chunk_10",
+            "region_08_abyss_loc_1_chunk_11",
+            "region_08_abyss_loc_1_chunk_12",
+            "region_08_abyss_loc_1_chunk_13",
+            "region_08_abyss_loc_1_chunk_14",
+            "region_08_abyss_loc_1_chunk_15",
+            "region_08_abyss_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_08_abyss_loc_1_spot_1",
+              "name_ru": "Проклятая долина: точка фарма 1",
+              "x": 0,
+              "y": 49,
+              "density": 4
+            },
+            {
+              "id": "region_08_abyss_loc_1_spot_2",
+              "name_ru": "Проклятая долина: точка фарма 2",
+              "x": 37,
+              "y": 2,
+              "density": 6
+            },
+            {
+              "id": "region_08_abyss_loc_1_spot_3",
+              "name_ru": "Проклятая долина: точка фарма 3",
+              "x": 74,
+              "y": 55,
+              "density": 8
+            },
+            {
+              "id": "region_08_abyss_loc_1_spot_4",
+              "name_ru": "Проклятая долина: точка фарма 4",
+              "x": 11,
+              "y": 8,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_08_abyss_loc_2",
+          "name_ru": "Разлом реальности",
+          "level_range": [
+            221,
+            230
+          ],
+          "chunks": [
+            "region_08_abyss_loc_2_chunk_01",
+            "region_08_abyss_loc_2_chunk_02",
+            "region_08_abyss_loc_2_chunk_03",
+            "region_08_abyss_loc_2_chunk_04",
+            "region_08_abyss_loc_2_chunk_05",
+            "region_08_abyss_loc_2_chunk_06",
+            "region_08_abyss_loc_2_chunk_07",
+            "region_08_abyss_loc_2_chunk_08",
+            "region_08_abyss_loc_2_chunk_09",
+            "region_08_abyss_loc_2_chunk_10",
+            "region_08_abyss_loc_2_chunk_11",
+            "region_08_abyss_loc_2_chunk_12",
+            "region_08_abyss_loc_2_chunk_13",
+            "region_08_abyss_loc_2_chunk_14",
+            "region_08_abyss_loc_2_chunk_15",
+            "region_08_abyss_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_08_abyss_loc_2_spot_1",
+              "name_ru": "Разлом реальности: точка фарма 1",
+              "x": 11,
+              "y": 49,
+              "density": 4
+            },
+            {
+              "id": "region_08_abyss_loc_2_spot_2",
+              "name_ru": "Разлом реальности: точка фарма 2",
+              "x": 48,
+              "y": 2,
+              "density": 6
+            },
+            {
+              "id": "region_08_abyss_loc_2_spot_3",
+              "name_ru": "Разлом реальности: точка фарма 3",
+              "x": 85,
+              "y": 55,
+              "density": 8
+            },
+            {
+              "id": "region_08_abyss_loc_2_spot_4",
+              "name_ru": "Разлом реальности: точка фарма 4",
+              "x": 22,
+              "y": 8,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_08_abyss_loc_3",
+          "name_ru": "Трон Бездны",
+          "level_range": [
+            231,
+            240
+          ],
+          "chunks": [
+            "region_08_abyss_loc_3_chunk_01",
+            "region_08_abyss_loc_3_chunk_02",
+            "region_08_abyss_loc_3_chunk_03",
+            "region_08_abyss_loc_3_chunk_04",
+            "region_08_abyss_loc_3_chunk_05",
+            "region_08_abyss_loc_3_chunk_06",
+            "region_08_abyss_loc_3_chunk_07",
+            "region_08_abyss_loc_3_chunk_08",
+            "region_08_abyss_loc_3_chunk_09",
+            "region_08_abyss_loc_3_chunk_10",
+            "region_08_abyss_loc_3_chunk_11",
+            "region_08_abyss_loc_3_chunk_12",
+            "region_08_abyss_loc_3_chunk_13",
+            "region_08_abyss_loc_3_chunk_14",
+            "region_08_abyss_loc_3_chunk_15",
+            "region_08_abyss_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_08_abyss_loc_3_spot_1",
+              "name_ru": "Трон Бездны: точка фарма 1",
+              "x": 22,
+              "y": 49,
+              "density": 4
+            },
+            {
+              "id": "region_08_abyss_loc_3_spot_2",
+              "name_ru": "Трон Бездны: точка фарма 2",
+              "x": 59,
+              "y": 2,
+              "density": 6
+            },
+            {
+              "id": "region_08_abyss_loc_3_spot_3",
+              "name_ru": "Трон Бездны: точка фарма 3",
+              "x": 96,
+              "y": 55,
+              "density": 8
+            },
+            {
+              "id": "region_08_abyss_loc_3_spot_4",
+              "name_ru": "Трон Бездны: точка фарма 4",
+              "x": 33,
+              "y": 8,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_008",
+      "world_boss_name_ru": "Владыка Бездны Н'Заррот"
+    },
+    {
+      "id": "region_09_frozen",
+      "name_ru": "Ледяные равнины",
+      "level_range": [
+        241,
+        270
+      ],
+      "element": "ice",
+      "element_ru": "Лёд",
+      "chapter": 9,
+      "locations": [
+        {
+          "id": "region_09_frozen_loc_1",
+          "name_ru": "Ледяные равнины",
+          "level_range": [
+            241,
+            250
+          ],
+          "chunks": [
+            "region_09_frozen_loc_1_chunk_01",
+            "region_09_frozen_loc_1_chunk_02",
+            "region_09_frozen_loc_1_chunk_03",
+            "region_09_frozen_loc_1_chunk_04",
+            "region_09_frozen_loc_1_chunk_05",
+            "region_09_frozen_loc_1_chunk_06",
+            "region_09_frozen_loc_1_chunk_07",
+            "region_09_frozen_loc_1_chunk_08",
+            "region_09_frozen_loc_1_chunk_09",
+            "region_09_frozen_loc_1_chunk_10",
+            "region_09_frozen_loc_1_chunk_11",
+            "region_09_frozen_loc_1_chunk_12",
+            "region_09_frozen_loc_1_chunk_13",
+            "region_09_frozen_loc_1_chunk_14",
+            "region_09_frozen_loc_1_chunk_15",
+            "region_09_frozen_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_09_frozen_loc_1_spot_1",
+              "name_ru": "Ледяные равнины: точка фарма 1",
+              "x": 0,
+              "y": 56,
+              "density": 4
+            },
+            {
+              "id": "region_09_frozen_loc_1_spot_2",
+              "name_ru": "Ледяные равнины: точка фарма 2",
+              "x": 37,
+              "y": 9,
+              "density": 6
+            },
+            {
+              "id": "region_09_frozen_loc_1_spot_3",
+              "name_ru": "Ледяные равнины: точка фарма 3",
+              "x": 74,
+              "y": 62,
+              "density": 8
+            },
+            {
+              "id": "region_09_frozen_loc_1_spot_4",
+              "name_ru": "Ледяные равнины: точка фарма 4",
+              "x": 11,
+              "y": 15,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_09_frozen_loc_2",
+          "name_ru": "Хрустальные пещеры",
+          "level_range": [
+            251,
+            260
+          ],
+          "chunks": [
+            "region_09_frozen_loc_2_chunk_01",
+            "region_09_frozen_loc_2_chunk_02",
+            "region_09_frozen_loc_2_chunk_03",
+            "region_09_frozen_loc_2_chunk_04",
+            "region_09_frozen_loc_2_chunk_05",
+            "region_09_frozen_loc_2_chunk_06",
+            "region_09_frozen_loc_2_chunk_07",
+            "region_09_frozen_loc_2_chunk_08",
+            "region_09_frozen_loc_2_chunk_09",
+            "region_09_frozen_loc_2_chunk_10",
+            "region_09_frozen_loc_2_chunk_11",
+            "region_09_frozen_loc_2_chunk_12",
+            "region_09_frozen_loc_2_chunk_13",
+            "region_09_frozen_loc_2_chunk_14",
+            "region_09_frozen_loc_2_chunk_15",
+            "region_09_frozen_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_09_frozen_loc_2_spot_1",
+              "name_ru": "Хрустальные пещеры: точка фарма 1",
+              "x": 11,
+              "y": 56,
+              "density": 4
+            },
+            {
+              "id": "region_09_frozen_loc_2_spot_2",
+              "name_ru": "Хрустальные пещеры: точка фарма 2",
+              "x": 48,
+              "y": 9,
+              "density": 6
+            },
+            {
+              "id": "region_09_frozen_loc_2_spot_3",
+              "name_ru": "Хрустальные пещеры: точка фарма 3",
+              "x": 85,
+              "y": 62,
+              "density": 8
+            },
+            {
+              "id": "region_09_frozen_loc_2_spot_4",
+              "name_ru": "Хрустальные пещеры: точка фарма 4",
+              "x": 22,
+              "y": 15,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_09_frozen_loc_3",
+          "name_ru": "Дворец вечной зимы",
+          "level_range": [
+            261,
+            270
+          ],
+          "chunks": [
+            "region_09_frozen_loc_3_chunk_01",
+            "region_09_frozen_loc_3_chunk_02",
+            "region_09_frozen_loc_3_chunk_03",
+            "region_09_frozen_loc_3_chunk_04",
+            "region_09_frozen_loc_3_chunk_05",
+            "region_09_frozen_loc_3_chunk_06",
+            "region_09_frozen_loc_3_chunk_07",
+            "region_09_frozen_loc_3_chunk_08",
+            "region_09_frozen_loc_3_chunk_09",
+            "region_09_frozen_loc_3_chunk_10",
+            "region_09_frozen_loc_3_chunk_11",
+            "region_09_frozen_loc_3_chunk_12",
+            "region_09_frozen_loc_3_chunk_13",
+            "region_09_frozen_loc_3_chunk_14",
+            "region_09_frozen_loc_3_chunk_15",
+            "region_09_frozen_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_09_frozen_loc_3_spot_1",
+              "name_ru": "Дворец вечной зимы: точка фарма 1",
+              "x": 22,
+              "y": 56,
+              "density": 4
+            },
+            {
+              "id": "region_09_frozen_loc_3_spot_2",
+              "name_ru": "Дворец вечной зимы: точка фарма 2",
+              "x": 59,
+              "y": 9,
+              "density": 6
+            },
+            {
+              "id": "region_09_frozen_loc_3_spot_3",
+              "name_ru": "Дворец вечной зимы: точка фарма 3",
+              "x": 96,
+              "y": 62,
+              "density": 8
+            },
+            {
+              "id": "region_09_frozen_loc_3_spot_4",
+              "name_ru": "Дворец вечной зимы: точка фарма 4",
+              "x": 33,
+              "y": 15,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_009",
+      "world_boss_name_ru": "Королева вечной зимы Снежана"
+    },
+    {
+      "id": "region_10_heavens",
+      "name_ru": "Небеса",
+      "level_range": [
+        271,
+        300
+      ],
+      "element": "light",
+      "element_ru": "Свет",
+      "chapter": 10,
+      "locations": [
+        {
+          "id": "region_10_heavens_loc_1",
+          "name_ru": "Парящие острова",
+          "level_range": [
+            271,
+            280
+          ],
+          "chunks": [
+            "region_10_heavens_loc_1_chunk_01",
+            "region_10_heavens_loc_1_chunk_02",
+            "region_10_heavens_loc_1_chunk_03",
+            "region_10_heavens_loc_1_chunk_04",
+            "region_10_heavens_loc_1_chunk_05",
+            "region_10_heavens_loc_1_chunk_06",
+            "region_10_heavens_loc_1_chunk_07",
+            "region_10_heavens_loc_1_chunk_08",
+            "region_10_heavens_loc_1_chunk_09",
+            "region_10_heavens_loc_1_chunk_10",
+            "region_10_heavens_loc_1_chunk_11",
+            "region_10_heavens_loc_1_chunk_12",
+            "region_10_heavens_loc_1_chunk_13",
+            "region_10_heavens_loc_1_chunk_14",
+            "region_10_heavens_loc_1_chunk_15",
+            "region_10_heavens_loc_1_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_10_heavens_loc_1_spot_1",
+              "name_ru": "Парящие острова: точка фарма 1",
+              "x": 0,
+              "y": 63,
+              "density": 4
+            },
+            {
+              "id": "region_10_heavens_loc_1_spot_2",
+              "name_ru": "Парящие острова: точка фарма 2",
+              "x": 37,
+              "y": 16,
+              "density": 6
+            },
+            {
+              "id": "region_10_heavens_loc_1_spot_3",
+              "name_ru": "Парящие острова: точка фарма 3",
+              "x": 74,
+              "y": 69,
+              "density": 8
+            },
+            {
+              "id": "region_10_heavens_loc_1_spot_4",
+              "name_ru": "Парящие острова: точка фарма 4",
+              "x": 11,
+              "y": 22,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_10_heavens_loc_2",
+          "name_ru": "Небесное святилище",
+          "level_range": [
+            281,
+            290
+          ],
+          "chunks": [
+            "region_10_heavens_loc_2_chunk_01",
+            "region_10_heavens_loc_2_chunk_02",
+            "region_10_heavens_loc_2_chunk_03",
+            "region_10_heavens_loc_2_chunk_04",
+            "region_10_heavens_loc_2_chunk_05",
+            "region_10_heavens_loc_2_chunk_06",
+            "region_10_heavens_loc_2_chunk_07",
+            "region_10_heavens_loc_2_chunk_08",
+            "region_10_heavens_loc_2_chunk_09",
+            "region_10_heavens_loc_2_chunk_10",
+            "region_10_heavens_loc_2_chunk_11",
+            "region_10_heavens_loc_2_chunk_12",
+            "region_10_heavens_loc_2_chunk_13",
+            "region_10_heavens_loc_2_chunk_14",
+            "region_10_heavens_loc_2_chunk_15",
+            "region_10_heavens_loc_2_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_10_heavens_loc_2_spot_1",
+              "name_ru": "Небесное святилище: точка фарма 1",
+              "x": 11,
+              "y": 63,
+              "density": 4
+            },
+            {
+              "id": "region_10_heavens_loc_2_spot_2",
+              "name_ru": "Небесное святилище: точка фарма 2",
+              "x": 48,
+              "y": 16,
+              "density": 6
+            },
+            {
+              "id": "region_10_heavens_loc_2_spot_3",
+              "name_ru": "Небесное святилище: точка фарма 3",
+              "x": 85,
+              "y": 69,
+              "density": 8
+            },
+            {
+              "id": "region_10_heavens_loc_2_spot_4",
+              "name_ru": "Небесное святилище: точка фарма 4",
+              "x": 22,
+              "y": 22,
+              "density": 10
+            }
+          ]
+        },
+        {
+          "id": "region_10_heavens_loc_3",
+          "name_ru": "Храм бессмертия",
+          "level_range": [
+            291,
+            300
+          ],
+          "chunks": [
+            "region_10_heavens_loc_3_chunk_01",
+            "region_10_heavens_loc_3_chunk_02",
+            "region_10_heavens_loc_3_chunk_03",
+            "region_10_heavens_loc_3_chunk_04",
+            "region_10_heavens_loc_3_chunk_05",
+            "region_10_heavens_loc_3_chunk_06",
+            "region_10_heavens_loc_3_chunk_07",
+            "region_10_heavens_loc_3_chunk_08",
+            "region_10_heavens_loc_3_chunk_09",
+            "region_10_heavens_loc_3_chunk_10",
+            "region_10_heavens_loc_3_chunk_11",
+            "region_10_heavens_loc_3_chunk_12",
+            "region_10_heavens_loc_3_chunk_13",
+            "region_10_heavens_loc_3_chunk_14",
+            "region_10_heavens_loc_3_chunk_15",
+            "region_10_heavens_loc_3_chunk_16"
+          ],
+          "spots": [
+            {
+              "id": "region_10_heavens_loc_3_spot_1",
+              "name_ru": "Храм бессмертия: точка фарма 1",
+              "x": 22,
+              "y": 63,
+              "density": 4
+            },
+            {
+              "id": "region_10_heavens_loc_3_spot_2",
+              "name_ru": "Храм бессмертия: точка фарма 2",
+              "x": 59,
+              "y": 16,
+              "density": 6
+            },
+            {
+              "id": "region_10_heavens_loc_3_spot_3",
+              "name_ru": "Храм бессмертия: точка фарма 3",
+              "x": 96,
+              "y": 69,
+              "density": 8
+            },
+            {
+              "id": "region_10_heavens_loc_3_spot_4",
+              "name_ru": "Храм бессмертия: точка фарма 4",
+              "x": 33,
+              "y": 22,
+              "density": 10
+            }
+          ]
+        }
+      ],
+      "world_boss_id": "monster_world_boss_010",
+      "world_boss_name_ru": "Падший серафим Люциэль"
+    }
+  ]
+}

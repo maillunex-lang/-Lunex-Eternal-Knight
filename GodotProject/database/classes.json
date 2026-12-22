@@ -1,0 +1,875 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 10,
+  "stats_ru": {
+    "str": "Сила",
+    "agi": "Ловкость",
+    "int": "Интеллект",
+    "vit": "Выносливость",
+    "spi": "Дух",
+    "luk": "Удача"
+  },
+  "elements_ru": {
+    "light": "Свет",
+    "blood": "Кровь",
+    "shadow": "Тень",
+    "nature": "Природа",
+    "fire": "Огонь",
+    "ice": "Лёд",
+    "lightning": "Молния",
+    "death": "Смерть",
+    "healing": "Лечение",
+    "flame": "Пламя",
+    "wind": "Ветер",
+    "gravity": "Гравитация",
+    "earth": "Земля",
+    "water": "Вода",
+    "poison": "Яд",
+    "arcane": "Тайная магия",
+    "physical": "Физический"
+  },
+  "data": [
+    {
+      "id": "paladin",
+      "name_ru": "Паладин",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Меч и щит",
+      "elements": [
+        "light"
+      ],
+      "elements_ru": [
+        "Свет"
+      ],
+      "ultimate_ru": "Небесный меч",
+      "role_ru": "Танк / поддержка",
+      "description_ru": "Рыцарь рассвета, чья вера превращает щит в стену света, а меч — в приговор тьме.",
+      "resource": {
+        "id": "faith",
+        "name_ru": "Вера",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 16,
+        "agi": 8,
+        "int": 10,
+        "vit": 18,
+        "spi": 14,
+        "luk": 8
+      },
+      "growth_per_level": {
+        "str": 2.6,
+        "agi": 0.9,
+        "int": 1.4,
+        "vit": 3.2,
+        "spi": 2.0,
+        "luk": 0.7
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Хранитель рассвета"
+            },
+            {
+              "level": 100,
+              "name_ru": "Рыцарь света"
+            },
+            {
+              "level": 200,
+              "name_ru": "Паладин небес"
+            },
+            {
+              "level": 300,
+              "name_ru": "Вечный хранитель"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Каратель"
+            },
+            {
+              "level": 100,
+              "name_ru": "Инквизитор"
+            },
+            {
+              "level": 200,
+              "name_ru": "Судья богов"
+            },
+            {
+              "level": 300,
+              "name_ru": "Архангел возмездия"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "berserk",
+      "name_ru": "Берсерк",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Двуручный меч",
+      "elements": [
+        "blood",
+        "fire"
+      ],
+      "elements_ru": [
+        "Кровь",
+        "Огонь"
+      ],
+      "ultimate_ru": "Огненный титан",
+      "role_ru": "Боец ближнего боя",
+      "description_ru": "Воин, который питается собственной болью: чем ближе смерть, тем страшнее его клинок.",
+      "resource": {
+        "id": "rage",
+        "name_ru": "Ярость",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 20,
+        "agi": 10,
+        "int": 4,
+        "vit": 16,
+        "spi": 6,
+        "luk": 10
+      },
+      "growth_per_level": {
+        "str": 3.4,
+        "agi": 1.2,
+        "int": 0.5,
+        "vit": 2.8,
+        "spi": 0.7,
+        "luk": 1.0
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Разрушитель"
+            },
+            {
+              "level": 100,
+              "name_ru": "Мясник битв"
+            },
+            {
+              "level": 200,
+              "name_ru": "Владыка резни"
+            },
+            {
+              "level": 300,
+              "name_ru": "Аватар войны"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Кровавый воин"
+            },
+            {
+              "level": 100,
+              "name_ru": "Пожиратель боли"
+            },
+            {
+              "level": 200,
+              "name_ru": "Титан крови"
+            },
+            {
+              "level": 300,
+              "name_ru": "Бессмертный берсерк"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "assassin",
+      "name_ru": "Ассасин",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Парные кинжалы",
+      "elements": [
+        "shadow",
+        "poison"
+      ],
+      "elements_ru": [
+        "Тень",
+        "Яд"
+      ],
+      "ultimate_ru": "Теневые копии",
+      "role_ru": "Убийца / взрывной урон",
+      "description_ru": "Тень, которая успевает нанести десять ударов раньше, чем жертва заметит первый.",
+      "resource": {
+        "id": "energy",
+        "name_ru": "Энергия",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 12,
+        "agi": 20,
+        "int": 8,
+        "vit": 10,
+        "spi": 6,
+        "luk": 16
+      },
+      "growth_per_level": {
+        "str": 1.8,
+        "agi": 3.4,
+        "int": 1.0,
+        "vit": 1.6,
+        "spi": 0.7,
+        "luk": 2.2
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Тень"
+            },
+            {
+              "level": 100,
+              "name_ru": "Ночной клинок"
+            },
+            {
+              "level": 200,
+              "name_ru": "Мастер теней"
+            },
+            {
+              "level": 300,
+              "name_ru": "Живая тьма"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Отравитель"
+            },
+            {
+              "level": 100,
+              "name_ru": "Алхимик смерти"
+            },
+            {
+              "level": 200,
+              "name_ru": "Владыка ядов"
+            },
+            {
+              "level": 300,
+              "name_ru": "Чума в человеческом облике"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ranger",
+      "name_ru": "Следопыт",
+      "gender": "female",
+      "gender_ru": "Женский",
+      "weapon_ru": "Лук",
+      "elements": [
+        "nature",
+        "wind"
+      ],
+      "elements_ru": [
+        "Природа",
+        "Ветер"
+      ],
+      "ultimate_ru": "Буря стрел",
+      "role_ru": "Стрелок / контроль",
+      "description_ru": "Охотница изумрудных лесов: её стрелы находят цель сквозь листву, туман и время.",
+      "resource": {
+        "id": "focus",
+        "name_ru": "Концентрация",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 10,
+        "agi": 19,
+        "int": 9,
+        "vit": 11,
+        "spi": 12,
+        "luk": 13
+      },
+      "growth_per_level": {
+        "str": 1.4,
+        "agi": 3.1,
+        "int": 1.1,
+        "vit": 1.8,
+        "spi": 1.6,
+        "luk": 1.8
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Охотница"
+            },
+            {
+              "level": 100,
+              "name_ru": "Снайпер зари"
+            },
+            {
+              "level": 200,
+              "name_ru": "Соколиный глаз"
+            },
+            {
+              "level": 300,
+              "name_ru": "Легенда дальних земель"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Хранительница леса"
+            },
+            {
+              "level": 100,
+              "name_ru": "Друид-лучница"
+            },
+            {
+              "level": 200,
+              "name_ru": "Голос природы"
+            },
+            {
+              "level": 300,
+              "name_ru": "Мать дикой чащи"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "elemental_mage",
+      "name_ru": "Маг стихий",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Посох",
+      "elements": [
+        "fire",
+        "ice",
+        "lightning"
+      ],
+      "elements_ru": [
+        "Огонь",
+        "Лёд",
+        "Молния"
+      ],
+      "ultimate_ru": "Катаклизм",
+      "role_ru": "Маг урона по площади",
+      "description_ru": "Повелитель трёх стихий: пламя, стужа и гроза повинуются одному взмаху посоха.",
+      "resource": {
+        "id": "mana",
+        "name_ru": "Мана",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 6,
+        "agi": 9,
+        "int": 21,
+        "vit": 10,
+        "spi": 15,
+        "luk": 9
+      },
+      "growth_per_level": {
+        "str": 0.7,
+        "agi": 1.0,
+        "int": 3.6,
+        "vit": 1.6,
+        "spi": 2.2,
+        "luk": 0.9
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Пиромант"
+            },
+            {
+              "level": 100,
+              "name_ru": "Повелитель пламени"
+            },
+            {
+              "level": 200,
+              "name_ru": "Архимаг огня"
+            },
+            {
+              "level": 300,
+              "name_ru": "Живое солнце"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Громовержец"
+            },
+            {
+              "level": 100,
+              "name_ru": "Владыка бури"
+            },
+            {
+              "level": 200,
+              "name_ru": "Архимаг стихий"
+            },
+            {
+              "level": 300,
+              "name_ru": "Сердце катаклизма"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "necromancer",
+      "name_ru": "Некромант",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Коса",
+      "elements": [
+        "death",
+        "shadow"
+      ],
+      "elements_ru": [
+        "Смерть",
+        "Тень"
+      ],
+      "ultimate_ru": "Армия нежити",
+      "role_ru": "Призыватель",
+      "description_ru": "Жнец, для которого кладбище — не конец пути, а начало войска.",
+      "resource": {
+        "id": "souls",
+        "name_ru": "Души",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 8,
+        "agi": 8,
+        "int": 20,
+        "vit": 11,
+        "spi": 16,
+        "luk": 7
+      },
+      "growth_per_level": {
+        "str": 0.9,
+        "agi": 0.9,
+        "int": 3.3,
+        "vit": 1.8,
+        "spi": 2.4,
+        "luk": 0.7
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Призыватель нежити"
+            },
+            {
+              "level": 100,
+              "name_ru": "Владыка склепов"
+            },
+            {
+              "level": 200,
+              "name_ru": "Король мёртвых"
+            },
+            {
+              "level": 300,
+              "name_ru": "Император вечной ночи"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Жнец душ"
+            },
+            {
+              "level": 100,
+              "name_ru": "Пожиратель жизней"
+            },
+            {
+              "level": 200,
+              "name_ru": "Судья загробного мира"
+            },
+            {
+              "level": 300,
+              "name_ru": "Сама Смерть"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "priest",
+      "name_ru": "Жрец",
+      "gender": "female",
+      "gender_ru": "Женский",
+      "weapon_ru": "Скипетр",
+      "elements": [
+        "light",
+        "healing"
+      ],
+      "elements_ru": [
+        "Свет",
+        "Лечение"
+      ],
+      "ultimate_ru": "Небесный ангел",
+      "role_ru": "Целитель / поддержка",
+      "description_ru": "Служительница света, чья молитва поднимает павших и испепеляет нежить.",
+      "resource": {
+        "id": "mana",
+        "name_ru": "Мана",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 7,
+        "agi": 9,
+        "int": 16,
+        "vit": 12,
+        "spi": 20,
+        "luk": 10
+      },
+      "growth_per_level": {
+        "str": 0.8,
+        "agi": 1.0,
+        "int": 2.4,
+        "vit": 2.0,
+        "spi": 3.4,
+        "luk": 1.0
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Целительница"
+            },
+            {
+              "level": 100,
+              "name_ru": "Хранительница жизни"
+            },
+            {
+              "level": 200,
+              "name_ru": "Святая мать"
+            },
+            {
+              "level": 300,
+              "name_ru": "Живая благодать"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Экзорцистка"
+            },
+            {
+              "level": 100,
+              "name_ru": "Карающая длань"
+            },
+            {
+              "level": 200,
+              "name_ru": "Гнев небес"
+            },
+            {
+              "level": 300,
+              "name_ru": "Ангел суда"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dragon_knight",
+      "name_ru": "Рыцарь дракона",
+      "gender": "male",
+      "gender_ru": "Мужской",
+      "weapon_ru": "Копьё",
+      "elements": [
+        "flame",
+        "fire"
+      ],
+      "elements_ru": [
+        "Пламя",
+        "Огонь"
+      ],
+      "ultimate_ru": "Призыв дракона",
+      "role_ru": "Боец / призыватель",
+      "description_ru": "Воин с драконьей кровью в жилах: его копьё дышит пламенем древнего прародителя.",
+      "resource": {
+        "id": "dragon_blood",
+        "name_ru": "Кровь дракона",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 18,
+        "agi": 11,
+        "int": 10,
+        "vit": 15,
+        "spi": 9,
+        "luk": 11
+      },
+      "growth_per_level": {
+        "str": 3.0,
+        "agi": 1.4,
+        "int": 1.4,
+        "vit": 2.6,
+        "spi": 1.1,
+        "luk": 1.2
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Драконий всадник"
+            },
+            {
+              "level": 100,
+              "name_ru": "Повелитель неба"
+            },
+            {
+              "level": 200,
+              "name_ru": "Наследник прародителя"
+            },
+            {
+              "level": 300,
+              "name_ru": "Живой дракон"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Пожиратель пламени"
+            },
+            {
+              "level": 100,
+              "name_ru": "Сердце вулкана"
+            },
+            {
+              "level": 200,
+              "name_ru": "Владыка пепла"
+            },
+            {
+              "level": 300,
+              "name_ru": "Вечное пламя"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "blade_dancer",
+      "name_ru": "Танцор клинков",
+      "gender": "female",
+      "gender_ru": "Женский",
+      "weapon_ru": "Парные мечи",
+      "elements": [
+        "wind",
+        "physical"
+      ],
+      "elements_ru": [
+        "Ветер",
+        "Физический"
+      ],
+      "ultimate_ru": "Вихрь клинков",
+      "role_ru": "Боец ближнего боя / скорость",
+      "description_ru": "Её бой — танец, в котором каждый пируэт заканчивается вспышкой двух клинков.",
+      "resource": {
+        "id": "rhythm",
+        "name_ru": "Ритм",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 13,
+        "agi": 20,
+        "int": 7,
+        "vit": 11,
+        "spi": 10,
+        "luk": 14
+      },
+      "growth_per_level": {
+        "str": 1.9,
+        "agi": 3.3,
+        "int": 0.9,
+        "vit": 1.8,
+        "spi": 1.3,
+        "luk": 1.9
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Танцовщица ветра"
+            },
+            {
+              "level": 100,
+              "name_ru": "Гроза клинков"
+            },
+            {
+              "level": 200,
+              "name_ru": "Мастерица вихря"
+            },
+            {
+              "level": 300,
+              "name_ru": "Богиня танца смерти"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Дуэлянтка"
+            },
+            {
+              "level": 100,
+              "name_ru": "Королева арены"
+            },
+            {
+              "level": 200,
+              "name_ru": "Недосягаемая"
+            },
+            {
+              "level": 300,
+              "name_ru": "Легенда тысячи дуэлей"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "astral_mage",
+      "name_ru": "Астральный маг",
+      "gender": "female",
+      "gender_ru": "Женский",
+      "weapon_ru": "Сферы",
+      "elements": [
+        "gravity",
+        "arcane"
+      ],
+      "elements_ru": [
+        "Гравитация",
+        "Тайная магия"
+      ],
+      "ultimate_ru": "Чёрная дыра",
+      "role_ru": "Маг контроля / урон",
+      "description_ru": "Читает судьбу по звёздам и сгибает само пространство вокруг своих сфер.",
+      "resource": {
+        "id": "starlight",
+        "name_ru": "Звёздный свет",
+        "max": 100,
+        "regen_per_sec": 5.0
+      },
+      "base_stats": {
+        "str": 6,
+        "agi": 11,
+        "int": 20,
+        "vit": 10,
+        "spi": 16,
+        "luk": 12
+      },
+      "growth_per_level": {
+        "str": 0.7,
+        "agi": 1.3,
+        "int": 3.4,
+        "vit": 1.6,
+        "spi": 2.4,
+        "luk": 1.4
+      },
+      "professions": [
+        {
+          "branch": 1,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Астральная странница"
+            },
+            {
+              "level": 100,
+              "name_ru": "Звездочёт судьбы"
+            },
+            {
+              "level": 200,
+              "name_ru": "Владычица созвездий"
+            },
+            {
+              "level": 300,
+              "name_ru": "Хранительница вечности"
+            }
+          ]
+        },
+        {
+          "branch": 2,
+          "stages": [
+            {
+              "level": 40,
+              "name_ru": "Повелительница гравитации"
+            },
+            {
+              "level": 100,
+              "name_ru": "Архитектор пространства"
+            },
+            {
+              "level": 200,
+              "name_ru": "Мать чёрных дыр"
+            },
+            {
+              "level": 300,
+              "name_ru": "Сердце вселенной"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

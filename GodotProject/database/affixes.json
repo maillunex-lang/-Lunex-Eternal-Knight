@@ -1,0 +1,1008 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 100,
+  "data": [
+    {
+      "id": "affix_001",
+      "name_ru": "Свирепый — к атаке (ур. 1)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_002",
+      "name_ru": "«камня» — к защите (ур. 1)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_003",
+      "name_ru": "Живучий — к здоровью (ур. 1)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_004",
+      "name_ru": "«сокола» — к шансу крита (ур. 1)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_005",
+      "name_ru": "Сокрушающий — к урону крита (ур. 1)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_006",
+      "name_ru": "«ветра» — к скорости атаки (ур. 1)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_007",
+      "name_ru": "Лёгкий — к скорости движения (ур. 1)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_008",
+      "name_ru": "«звёзд» — к опыту (ур. 1)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_009",
+      "name_ru": "Щедрый — к золоту (ур. 1)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_010",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 1)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 1,
+      "value_min": 0.5,
+      "value_max": 1.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_011",
+      "name_ru": "Свирепый — к атаке (ур. 2)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_012",
+      "name_ru": "«камня» — к защите (ур. 2)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_013",
+      "name_ru": "Живучий — к здоровью (ур. 2)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_014",
+      "name_ru": "«сокола» — к шансу крита (ур. 2)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_015",
+      "name_ru": "Сокрушающий — к урону крита (ур. 2)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_016",
+      "name_ru": "«ветра» — к скорости атаки (ур. 2)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_017",
+      "name_ru": "Лёгкий — к скорости движения (ур. 2)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_018",
+      "name_ru": "«звёзд» — к опыту (ур. 2)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_019",
+      "name_ru": "Щедрый — к золоту (ур. 2)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_020",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 2)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 2,
+      "value_min": 1.0,
+      "value_max": 3.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_021",
+      "name_ru": "Свирепый — к атаке (ур. 3)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_022",
+      "name_ru": "«камня» — к защите (ур. 3)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_023",
+      "name_ru": "Живучий — к здоровью (ур. 3)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_024",
+      "name_ru": "«сокола» — к шансу крита (ур. 3)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_025",
+      "name_ru": "Сокрушающий — к урону крита (ур. 3)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_026",
+      "name_ru": "«ветра» — к скорости атаки (ур. 3)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_027",
+      "name_ru": "Лёгкий — к скорости движения (ур. 3)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_028",
+      "name_ru": "«звёзд» — к опыту (ур. 3)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_029",
+      "name_ru": "Щедрый — к золоту (ур. 3)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_030",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 3)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 3,
+      "value_min": 1.5,
+      "value_max": 4.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_031",
+      "name_ru": "Свирепый — к атаке (ур. 4)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_032",
+      "name_ru": "«камня» — к защите (ур. 4)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_033",
+      "name_ru": "Живучий — к здоровью (ур. 4)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_034",
+      "name_ru": "«сокола» — к шансу крита (ур. 4)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_035",
+      "name_ru": "Сокрушающий — к урону крита (ур. 4)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_036",
+      "name_ru": "«ветра» — к скорости атаки (ур. 4)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_037",
+      "name_ru": "Лёгкий — к скорости движения (ур. 4)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_038",
+      "name_ru": "«звёзд» — к опыту (ур. 4)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_039",
+      "name_ru": "Щедрый — к золоту (ур. 4)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_040",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 4)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 4,
+      "value_min": 2.0,
+      "value_max": 6.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_041",
+      "name_ru": "Свирепый — к атаке (ур. 5)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_042",
+      "name_ru": "«камня» — к защите (ур. 5)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_043",
+      "name_ru": "Живучий — к здоровью (ур. 5)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_044",
+      "name_ru": "«сокола» — к шансу крита (ур. 5)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_045",
+      "name_ru": "Сокрушающий — к урону крита (ур. 5)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_046",
+      "name_ru": "«ветра» — к скорости атаки (ур. 5)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_047",
+      "name_ru": "Лёгкий — к скорости движения (ур. 5)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_048",
+      "name_ru": "«звёзд» — к опыту (ур. 5)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_049",
+      "name_ru": "Щедрый — к золоту (ур. 5)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_050",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 5)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 5,
+      "value_min": 2.5,
+      "value_max": 7.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_051",
+      "name_ru": "Свирепый — к атаке (ур. 6)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_052",
+      "name_ru": "«камня» — к защите (ур. 6)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_053",
+      "name_ru": "Живучий — к здоровью (ур. 6)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_054",
+      "name_ru": "«сокола» — к шансу крита (ур. 6)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_055",
+      "name_ru": "Сокрушающий — к урону крита (ур. 6)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_056",
+      "name_ru": "«ветра» — к скорости атаки (ур. 6)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_057",
+      "name_ru": "Лёгкий — к скорости движения (ур. 6)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_058",
+      "name_ru": "«звёзд» — к опыту (ур. 6)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_059",
+      "name_ru": "Щедрый — к золоту (ур. 6)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_060",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 6)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 6,
+      "value_min": 3.0,
+      "value_max": 9.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_061",
+      "name_ru": "Свирепый — к атаке (ур. 7)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_062",
+      "name_ru": "«камня» — к защите (ур. 7)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_063",
+      "name_ru": "Живучий — к здоровью (ур. 7)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_064",
+      "name_ru": "«сокола» — к шансу крита (ур. 7)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_065",
+      "name_ru": "Сокрушающий — к урону крита (ур. 7)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_066",
+      "name_ru": "«ветра» — к скорости атаки (ур. 7)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_067",
+      "name_ru": "Лёгкий — к скорости движения (ур. 7)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_068",
+      "name_ru": "«звёзд» — к опыту (ур. 7)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_069",
+      "name_ru": "Щедрый — к золоту (ур. 7)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_070",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 7)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 7,
+      "value_min": 3.5,
+      "value_max": 10.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_071",
+      "name_ru": "Свирепый — к атаке (ур. 8)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_072",
+      "name_ru": "«камня» — к защите (ур. 8)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_073",
+      "name_ru": "Живучий — к здоровью (ур. 8)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_074",
+      "name_ru": "«сокола» — к шансу крита (ур. 8)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_075",
+      "name_ru": "Сокрушающий — к урону крита (ур. 8)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_076",
+      "name_ru": "«ветра» — к скорости атаки (ур. 8)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_077",
+      "name_ru": "Лёгкий — к скорости движения (ур. 8)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_078",
+      "name_ru": "«звёзд» — к опыту (ур. 8)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_079",
+      "name_ru": "Щедрый — к золоту (ур. 8)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_080",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 8)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 8,
+      "value_min": 4.0,
+      "value_max": 12.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_081",
+      "name_ru": "Свирепый — к атаке (ур. 9)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_082",
+      "name_ru": "«камня» — к защите (ур. 9)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_083",
+      "name_ru": "Живучий — к здоровью (ур. 9)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_084",
+      "name_ru": "«сокола» — к шансу крита (ур. 9)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_085",
+      "name_ru": "Сокрушающий — к урону крита (ур. 9)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_086",
+      "name_ru": "«ветра» — к скорости атаки (ур. 9)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_087",
+      "name_ru": "Лёгкий — к скорости движения (ур. 9)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_088",
+      "name_ru": "«звёзд» — к опыту (ур. 9)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_089",
+      "name_ru": "Щедрый — к золоту (ур. 9)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_090",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 9)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 9,
+      "value_min": 4.5,
+      "value_max": 13.5,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_091",
+      "name_ru": "Свирепый — к атаке (ур. 10)",
+      "kind": "prefix",
+      "stat": "atk_pct",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_092",
+      "name_ru": "«камня» — к защите (ур. 10)",
+      "kind": "suffix",
+      "stat": "def_pct",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_093",
+      "name_ru": "Живучий — к здоровью (ур. 10)",
+      "kind": "prefix",
+      "stat": "hp_pct",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_094",
+      "name_ru": "«сокола» — к шансу крита (ур. 10)",
+      "kind": "suffix",
+      "stat": "crit_chance",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_095",
+      "name_ru": "Сокрушающий — к урону крита (ур. 10)",
+      "kind": "prefix",
+      "stat": "crit_damage",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_096",
+      "name_ru": "«ветра» — к скорости атаки (ур. 10)",
+      "kind": "suffix",
+      "stat": "attack_speed",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_097",
+      "name_ru": "Лёгкий — к скорости движения (ур. 10)",
+      "kind": "prefix",
+      "stat": "move_speed",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_098",
+      "name_ru": "«звёзд» — к опыту (ур. 10)",
+      "kind": "suffix",
+      "stat": "xp_gain",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_099",
+      "name_ru": "Щедрый — к золоту (ур. 10)",
+      "kind": "prefix",
+      "stat": "gold_gain",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    },
+    {
+      "id": "affix_100",
+      "name_ru": "«судьбы» — к шансу добычи (ур. 10)",
+      "kind": "suffix",
+      "stat": "drop_rate",
+      "tier": 10,
+      "value_min": 5.0,
+      "value_max": 15.0,
+      "unit": "percent"
+    }
+  ]
+}

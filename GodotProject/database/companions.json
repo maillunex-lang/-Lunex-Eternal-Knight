@@ -1,0 +1,859 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 1,
+  "counts": {
+    "wings": 20,
+    "pets": 20,
+    "mounts": 16
+  },
+  "data": {
+    "wings": [
+      {
+        "id": "wing_001",
+        "name_ru": "Крылья Рассвета",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 10,
+        "bonuses": {
+          "atk_pct": 2.0,
+          "crit_damage": 1.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_002",
+        "name_ru": "Крылья ангела Рассвета",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 15,
+        "bonuses": {
+          "crit_damage": 2.8,
+          "move_speed": 1.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_003",
+        "name_ru": "Крылья дракона Рассвета",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 20,
+        "bonuses": {
+          "move_speed": 3.6,
+          "hp_pct": 2.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_004",
+        "name_ru": "Крылья феникса Рассвета",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 25,
+        "bonuses": {
+          "hp_pct": 4.4,
+          "atk_pct": 2.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_005",
+        "name_ru": "Крылья тьмы Рассвета",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 30,
+        "bonuses": {
+          "atk_pct": 5.2,
+          "crit_damage": 3.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_006",
+        "name_ru": "Крылья Зари",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 35,
+        "bonuses": {
+          "crit_damage": 6.0,
+          "move_speed": 3.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_007",
+        "name_ru": "Крылья ангела Зари",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "eternal",
+        "rarity_ru": "Вечная",
+        "color": "#E040FB",
+        "unlock_level": 40,
+        "bonuses": {
+          "move_speed": 6.8,
+          "hp_pct": 4.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_008",
+        "name_ru": "Крылья дракона Зари",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "uncommon",
+        "rarity_ru": "Необычная",
+        "color": "#4CAF50",
+        "unlock_level": 45,
+        "bonuses": {
+          "hp_pct": 7.6,
+          "atk_pct": 4.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_009",
+        "name_ru": "Крылья феникса Зари",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "legendary",
+        "rarity_ru": "Легендарная",
+        "color": "#FF9800",
+        "unlock_level": 50,
+        "bonuses": {
+          "atk_pct": 8.4,
+          "crit_damage": 5.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_010",
+        "name_ru": "Крылья тьмы Зари",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "ancient",
+        "rarity_ru": "Древняя",
+        "color": "#00BCD4",
+        "unlock_level": 55,
+        "bonuses": {
+          "crit_damage": 9.2,
+          "move_speed": 5.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_011",
+        "name_ru": "Крылья Теней",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 60,
+        "bonuses": {
+          "move_speed": 10.0,
+          "hp_pct": 6.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_012",
+        "name_ru": "Крылья ангела Теней",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 65,
+        "bonuses": {
+          "hp_pct": 10.8,
+          "atk_pct": 6.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_013",
+        "name_ru": "Крылья дракона Теней",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 70,
+        "bonuses": {
+          "atk_pct": 11.6,
+          "crit_damage": 7.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_014",
+        "name_ru": "Крылья феникса Теней",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 75,
+        "bonuses": {
+          "crit_damage": 12.4,
+          "move_speed": 7.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_015",
+        "name_ru": "Крылья тьмы Теней",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 80,
+        "bonuses": {
+          "move_speed": 13.2,
+          "hp_pct": 8.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_016",
+        "name_ru": "Крылья Пламени",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 85,
+        "bonuses": {
+          "hp_pct": 14.0,
+          "atk_pct": 8.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_017",
+        "name_ru": "Крылья ангела Пламени",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "eternal",
+        "rarity_ru": "Вечная",
+        "color": "#E040FB",
+        "unlock_level": 90,
+        "bonuses": {
+          "atk_pct": 14.8,
+          "crit_damage": 9.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_018",
+        "name_ru": "Крылья дракона Пламени",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "uncommon",
+        "rarity_ru": "Необычная",
+        "color": "#4CAF50",
+        "unlock_level": 95,
+        "bonuses": {
+          "crit_damage": 15.6,
+          "move_speed": 9.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_019",
+        "name_ru": "Крылья феникса Пламени",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "legendary",
+        "rarity_ru": "Легендарная",
+        "color": "#FF9800",
+        "unlock_level": 100,
+        "bonuses": {
+          "move_speed": 16.4,
+          "hp_pct": 10.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "wing_020",
+        "name_ru": "Крылья тьмы Пламени",
+        "kind": "wing",
+        "kind_ru": "Крылья",
+        "rarity": "ancient",
+        "rarity_ru": "Древняя",
+        "color": "#00BCD4",
+        "unlock_level": 105,
+        "bonuses": {
+          "hp_pct": 17.2,
+          "atk_pct": 10.5
+        },
+        "speed_bonus_pct": 0
+      }
+    ],
+    "pets": [
+      {
+        "id": "pet_001",
+        "name_ru": "Дракончик Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 10,
+        "bonuses": {
+          "xp_gain": 2.0,
+          "gold_gain": 1.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_002",
+        "name_ru": "Феникс Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 15,
+        "bonuses": {
+          "gold_gain": 2.8,
+          "drop_rate": 1.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_003",
+        "name_ru": "Волчонок Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 20,
+        "bonuses": {
+          "drop_rate": 3.6,
+          "atk_pct": 2.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_004",
+        "name_ru": "Сова Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 25,
+        "bonuses": {
+          "atk_pct": 4.4,
+          "xp_gain": 2.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_005",
+        "name_ru": "Слизень Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 30,
+        "bonuses": {
+          "xp_gain": 5.2,
+          "gold_gain": 3.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_006",
+        "name_ru": "Единорог Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 35,
+        "bonuses": {
+          "gold_gain": 6.0,
+          "drop_rate": 3.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_007",
+        "name_ru": "Лисёнок Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "eternal",
+        "rarity_ru": "Вечная",
+        "color": "#E040FB",
+        "unlock_level": 40,
+        "bonuses": {
+          "drop_rate": 6.8,
+          "atk_pct": 4.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_008",
+        "name_ru": "Големчик Рассвета",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "uncommon",
+        "rarity_ru": "Необычная",
+        "color": "#4CAF50",
+        "unlock_level": 45,
+        "bonuses": {
+          "atk_pct": 7.6,
+          "xp_gain": 4.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_009",
+        "name_ru": "Дракончик Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "legendary",
+        "rarity_ru": "Легендарная",
+        "color": "#FF9800",
+        "unlock_level": 50,
+        "bonuses": {
+          "xp_gain": 8.4,
+          "gold_gain": 5.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_010",
+        "name_ru": "Феникс Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "ancient",
+        "rarity_ru": "Древняя",
+        "color": "#00BCD4",
+        "unlock_level": 55,
+        "bonuses": {
+          "gold_gain": 9.2,
+          "drop_rate": 5.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_011",
+        "name_ru": "Волчонок Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 60,
+        "bonuses": {
+          "drop_rate": 10.0,
+          "atk_pct": 6.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_012",
+        "name_ru": "Сова Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 65,
+        "bonuses": {
+          "atk_pct": 10.8,
+          "xp_gain": 6.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_013",
+        "name_ru": "Слизень Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 70,
+        "bonuses": {
+          "xp_gain": 11.6,
+          "gold_gain": 7.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_014",
+        "name_ru": "Единорог Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 75,
+        "bonuses": {
+          "gold_gain": 12.4,
+          "drop_rate": 7.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_015",
+        "name_ru": "Лисёнок Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 80,
+        "bonuses": {
+          "drop_rate": 13.2,
+          "atk_pct": 8.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_016",
+        "name_ru": "Големчик Зари",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 85,
+        "bonuses": {
+          "atk_pct": 14.0,
+          "xp_gain": 8.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_017",
+        "name_ru": "Дракончик Теней",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "eternal",
+        "rarity_ru": "Вечная",
+        "color": "#E040FB",
+        "unlock_level": 90,
+        "bonuses": {
+          "xp_gain": 14.8,
+          "gold_gain": 9.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_018",
+        "name_ru": "Феникс Теней",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "uncommon",
+        "rarity_ru": "Необычная",
+        "color": "#4CAF50",
+        "unlock_level": 95,
+        "bonuses": {
+          "gold_gain": 15.6,
+          "drop_rate": 9.5
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_019",
+        "name_ru": "Волчонок Теней",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "legendary",
+        "rarity_ru": "Легендарная",
+        "color": "#FF9800",
+        "unlock_level": 100,
+        "bonuses": {
+          "drop_rate": 16.4,
+          "atk_pct": 10.0
+        },
+        "speed_bonus_pct": 0
+      },
+      {
+        "id": "pet_020",
+        "name_ru": "Сова Теней",
+        "kind": "pet",
+        "kind_ru": "Питомец",
+        "rarity": "ancient",
+        "rarity_ru": "Древняя",
+        "color": "#00BCD4",
+        "unlock_level": 105,
+        "bonuses": {
+          "atk_pct": 17.2,
+          "xp_gain": 10.5
+        },
+        "speed_bonus_pct": 0
+      }
+    ],
+    "mounts": [
+      {
+        "id": "mount_001",
+        "name_ru": "Конь Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 10,
+        "bonuses": {
+          "move_speed": 2.0,
+          "hp_pct": 1.0
+        },
+        "speed_bonus_pct": 5.0
+      },
+      {
+        "id": "mount_002",
+        "name_ru": "Волк Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 15,
+        "bonuses": {
+          "hp_pct": 2.8,
+          "def_pct": 1.5
+        },
+        "speed_bonus_pct": 6.2
+      },
+      {
+        "id": "mount_003",
+        "name_ru": "Дракон Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 20,
+        "bonuses": {
+          "def_pct": 3.6,
+          "xp_gain": 2.0
+        },
+        "speed_bonus_pct": 7.4
+      },
+      {
+        "id": "mount_004",
+        "name_ru": "Грифон Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 25,
+        "bonuses": {
+          "xp_gain": 4.4,
+          "move_speed": 2.5
+        },
+        "speed_bonus_pct": 8.6
+      },
+      {
+        "id": "mount_005",
+        "name_ru": "Единорог Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 30,
+        "bonuses": {
+          "move_speed": 5.2,
+          "hp_pct": 3.0
+        },
+        "speed_bonus_pct": 9.8
+      },
+      {
+        "id": "mount_006",
+        "name_ru": "Пантера Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 35,
+        "bonuses": {
+          "hp_pct": 6.0,
+          "def_pct": 3.5
+        },
+        "speed_bonus_pct": 11.0
+      },
+      {
+        "id": "mount_007",
+        "name_ru": "Олень Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "eternal",
+        "rarity_ru": "Вечная",
+        "color": "#E040FB",
+        "unlock_level": 40,
+        "bonuses": {
+          "def_pct": 6.8,
+          "xp_gain": 4.0
+        },
+        "speed_bonus_pct": 12.2
+      },
+      {
+        "id": "mount_008",
+        "name_ru": "Виверна Рассвета",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "uncommon",
+        "rarity_ru": "Необычная",
+        "color": "#4CAF50",
+        "unlock_level": 45,
+        "bonuses": {
+          "xp_gain": 7.6,
+          "move_speed": 4.5
+        },
+        "speed_bonus_pct": 13.4
+      },
+      {
+        "id": "mount_009",
+        "name_ru": "Конь Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "legendary",
+        "rarity_ru": "Легендарная",
+        "color": "#FF9800",
+        "unlock_level": 50,
+        "bonuses": {
+          "move_speed": 8.4,
+          "hp_pct": 5.0
+        },
+        "speed_bonus_pct": 14.6
+      },
+      {
+        "id": "mount_010",
+        "name_ru": "Волк Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "ancient",
+        "rarity_ru": "Древняя",
+        "color": "#00BCD4",
+        "unlock_level": 55,
+        "bonuses": {
+          "hp_pct": 9.2,
+          "def_pct": 5.5
+        },
+        "speed_bonus_pct": 15.8
+      },
+      {
+        "id": "mount_011",
+        "name_ru": "Дракон Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "common",
+        "rarity_ru": "Обычная",
+        "color": "#B8B8B8",
+        "unlock_level": 60,
+        "bonuses": {
+          "def_pct": 10.0,
+          "xp_gain": 6.0
+        },
+        "speed_bonus_pct": 17.0
+      },
+      {
+        "id": "mount_012",
+        "name_ru": "Грифон Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "epic",
+        "rarity_ru": "Эпическая",
+        "color": "#9C27B0",
+        "unlock_level": 65,
+        "bonuses": {
+          "xp_gain": 10.8,
+          "move_speed": 6.5
+        },
+        "speed_bonus_pct": 18.2
+      },
+      {
+        "id": "mount_013",
+        "name_ru": "Единорог Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "divine",
+        "rarity_ru": "Божественная",
+        "color": "#FFD700",
+        "unlock_level": 70,
+        "bonuses": {
+          "move_speed": 11.6,
+          "hp_pct": 7.0
+        },
+        "speed_bonus_pct": 19.4
+      },
+      {
+        "id": "mount_014",
+        "name_ru": "Пантера Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "primordial",
+        "rarity_ru": "Первозданная",
+        "color": "#FFFFFF",
+        "unlock_level": 75,
+        "bonuses": {
+          "hp_pct": 12.4,
+          "def_pct": 7.5
+        },
+        "speed_bonus_pct": 20.6
+      },
+      {
+        "id": "mount_015",
+        "name_ru": "Олень Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "rare",
+        "rarity_ru": "Редкая",
+        "color": "#2196F3",
+        "unlock_level": 80,
+        "bonuses": {
+          "def_pct": 13.2,
+          "xp_gain": 8.0
+        },
+        "speed_bonus_pct": 21.8
+      },
+      {
+        "id": "mount_016",
+        "name_ru": "Виверна Зари",
+        "kind": "mount",
+        "kind_ru": "Скакун",
+        "rarity": "mythic",
+        "rarity_ru": "Мифическая",
+        "color": "#F44336",
+        "unlock_level": 85,
+        "bonuses": {
+          "xp_gain": 14.0,
+          "move_speed": 8.5
+        },
+        "speed_bonus_pct": 23.0
+      }
+    ]
+  }
+}
