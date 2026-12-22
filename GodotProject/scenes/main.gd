@@ -8,14 +8,56 @@ const CombatScript := preload("res://gameplay/combat.gd")
 
 const WORLD_SIZE := Vector2(2048, 2048)
 const CLASS_DEFS := [
-	{"id": "paladin", "name": "Паладин", "desc": "Меч и щит · свет · Небесный меч", "portrait": 0,
+	{"id": "paladin", "name": "Паладин", "desc": "Меч и щит · свет", "portrait": 0, "ult": "⚔ НЕБЕСНЫЙ МЕЧ", "tint": Color(1, 0.9, 0.6),
 		"primary": {"strength": 16, "agility": 8, "intellect": 8, "endurance": 16, "spirit": 12, "luck": 8}},
-	{"id": "ranger", "name": "Следопыт", "desc": "Лук · природа · Буря стрел", "portrait": 1,
-		"primary": {"strength": 10, "agility": 18, "intellect": 9, "endurance": 10, "spirit": 10, "luck": 13}},
-	{"id": "priest", "name": "Жрец", "desc": "Скипетр · лечение · Небесный ангел", "portrait": 2,
-		"primary": {"strength": 8, "agility": 9, "intellect": 14, "endurance": 11, "spirit": 18, "luck": 10}},
-	{"id": "assassin", "name": "Ассасин", "desc": "Парные кинжалы · тень · Теневые копии", "portrait": 3,
+	{"id": "berserk", "name": "Берсерк", "desc": "Двуручный меч · кровь и огонь", "portrait": 0, "ult": "🔥 ОГНЕННЫЙ ТИТАН", "tint": Color(1, 0.55, 0.4),
+		"primary": {"strength": 19, "agility": 10, "intellect": 5, "endurance": 15, "spirit": 7, "luck": 9}},
+	{"id": "assassin", "name": "Ассасин", "desc": "Парные кинжалы · тень", "portrait": 3, "ult": "🌑 ТЕНЕВЫЕ КОПИИ", "tint": Color(0.75, 0.6, 1),
 		"primary": {"strength": 13, "agility": 19, "intellect": 8, "endurance": 9, "spirit": 8, "luck": 15}},
+	{"id": "ranger", "name": "Следопыт", "desc": "Лук · природа", "portrait": 1, "ult": "🏹 БУРЯ СТРЕЛ", "tint": Color(0.6, 1, 0.65),
+		"primary": {"strength": 10, "agility": 18, "intellect": 9, "endurance": 10, "spirit": 10, "luck": 13}},
+	{"id": "elemental_mage", "name": "Маг стихий", "desc": "Посох · стихии", "portrait": 2, "ult": "🌋 КАТАКЛИЗМ", "tint": Color(1, 0.7, 0.45),
+		"primary": {"strength": 6, "agility": 9, "intellect": 19, "endurance": 9, "spirit": 13, "luck": 10}},
+	{"id": "necromancer", "name": "Некромант", "desc": "Коса · смерть", "portrait": 3, "ult": "💀 АРМИЯ НЕЖИТИ", "tint": Color(0.65, 0.9, 0.75),
+		"primary": {"strength": 8, "agility": 9, "intellect": 17, "endurance": 11, "spirit": 14, "luck": 8}},
+	{"id": "priest", "name": "Жрец", "desc": "Скипетр · лечение", "portrait": 2, "ult": "👼 НЕБЕСНЫЙ АНГЕЛ", "tint": Color(1, 0.95, 0.8),
+		"primary": {"strength": 8, "agility": 9, "intellect": 14, "endurance": 11, "spirit": 18, "luck": 10}},
+	{"id": "dragon_knight", "name": "Рыцарь дракона", "desc": "Копьё · пламя", "portrait": 0, "ult": "🐉 ПРИЗЫВ ДРАКОНА", "tint": Color(1, 0.6, 0.5),
+		"primary": {"strength": 17, "agility": 11, "intellect": 9, "endurance": 15, "spirit": 10, "luck": 9}},
+	{"id": "blade_dancer", "name": "Танцор клинков", "desc": "Парные мечи · ветер", "portrait": 1, "ult": "🌪 ВИХРЬ КЛИНКОВ", "tint": Color(0.7, 0.95, 1),
+		"primary": {"strength": 14, "agility": 18, "intellect": 8, "endurance": 10, "spirit": 9, "luck": 13}},
+	{"id": "astral_mage", "name": "Астральный маг", "desc": "Сферы · гравитация", "portrait": 2, "ult": "🕳 ЧЁРНАЯ ДЫРА", "tint": Color(0.8, 0.7, 1),
+		"primary": {"strength": 6, "agility": 10, "intellect": 18, "endurance": 9, "spirit": 15, "luck": 11}},
+]
+const REGION_DEFS := [
+	{"name": "Рассвет", "loc": "Деревня Рассвета", "lvl": 1, "tint": Color(1, 1, 1), "prefix": ""},
+	{"name": "Изумрудный лес", "loc": "Долина водопадов", "lvl": 31, "tint": Color(0.75, 1.05, 0.8), "prefix": "Лесной "},
+	{"name": "Болота забвения", "loc": "Некрополь павших", "lvl": 61, "tint": Color(0.7, 0.85, 0.75), "prefix": "Болотный "},
+	{"name": "Столица Этернии", "loc": "Крепость изменников", "lvl": 91, "tint": Color(1.05, 0.98, 0.9), "prefix": "Столичный "},
+	{"name": "Пустыня тысячи солнц", "loc": "Гробница песчаного царя", "lvl": 121, "tint": Color(1.15, 0.95, 0.7), "prefix": "Песчаный "},
+	{"name": "Пепельные пустоши", "loc": "Цитадель пламени", "lvl": 151, "tint": Color(1.1, 0.75, 0.65), "prefix": "Пепельный "},
+	{"name": "Долина драконов", "loc": "Гнездо прародителя", "lvl": 181, "tint": Color(1.05, 0.85, 0.75), "prefix": "Драконий "},
+	{"name": "Проклятая долина", "loc": "Трон Бездны", "lvl": 211, "tint": Color(0.75, 0.7, 0.95), "prefix": "Проклятый "},
+	{"name": "Ледяные равнины", "loc": "Дворец вечной зимы", "lvl": 241, "tint": Color(0.85, 0.95, 1.1), "prefix": "Ледяной "},
+	{"name": "Небеса", "loc": "Храм бессмертия", "lvl": 271, "tint": Color(1.1, 1.05, 0.95), "prefix": "Небесный "},
+]
+const WING_DEFS := [
+	{"name": "Крылья рассвета", "cost": 0, "atk_pct": 0.05},
+	{"name": "Огненные крылья", "cost": 1500, "atk_pct": 0.10},
+	{"name": "Теневые крылья", "cost": 6000, "atk_pct": 0.16},
+	{"name": "Драконьи крылья", "cost": 20000, "atk_pct": 0.25},
+]
+const MOUNT_DEFS := [
+	{"name": "Боевой конь", "cost": 0, "speed_pct": 0.10},
+	{"name": "Единорог", "cost": 2500, "speed_pct": 0.18},
+	{"name": "Грифон", "cost": 9000, "speed_pct": 0.28},
+	{"name": "Дракон", "cost": 30000, "speed_pct": 0.40},
+]
+const PET_DEFS := [
+	{"name": "Дракончик Игнис", "cost": 0, "hp_pct": 0.05},
+	{"name": "Дух волка", "cost": 1200, "hp_pct": 0.10},
+	{"name": "Сова мудрости", "cost": 5000, "hp_pct": 0.16},
+	{"name": "Големчик", "cost": 16000, "hp_pct": 0.25},
 ]
 const MONSTER_DEFS := [
 	{"name": "Каменный хранитель", "sprite": 0, "hp": 9.0, "atk": 1.6, "scale": 0.62, "boss": true},
@@ -95,6 +137,19 @@ var letterbox_top: ColorRect
 var letterbox_bottom: ColorRect
 var ult_title: Label
 var audio_player: AudioStreamPlayer
+var music_player: AudioStreamPlayer
+var sfx_players: Array = []
+var ground_sprites: Array = []
+var wing_sprite: Sprite2D
+var pet_sprite: Sprite2D
+var mount_sprite: Sprite2D
+var pet_pos := Vector2(900, 1200)
+var pet_atk_cd := 0.0
+var mode := "world"  # world | dungeon | tower
+var mode_wave := 0
+var mode_waves_total := 0
+var mode_kills_needed := 0
+var window_buttons: VBoxContainer
 
 func _ready() -> void:
 	rng.randomize()
@@ -111,8 +166,25 @@ func _ready() -> void:
 	if "--screenshot" in args or OS.has_feature("editor"):
 		pass
 	for a in args:
-		if a.begins_with("--screenshot"):
+		if a.begins_with("--class="):
+			state.class_id = a.trim_prefix("--class=")
+		if a.begins_with("--zone="):
+			state.region_index = clampi(int(a.trim_prefix("--zone=")), 0, 9)
+		if a == "--companions":
+			state.wing_index = 0
+			state.pet_index = 0
+			state.mount_index = 0
+	if "--screenshot-title" in args:
+		await get_tree().create_timer(1.2).timeout
+		get_viewport().get_texture().get_image().save_png("res://../Screenshots/screenshot_title.png")
+		print("SCREENSHOT_OK")
+		get_tree().quit()
+		return
+	for a in args:
+		if a.begins_with("--screenshot") and a != "--screenshot-title":
 			_start_world()
+			if "--dungeon" in args:
+				_enter_dungeon(0)
 			await get_tree().create_timer(1.6).timeout
 			var img := get_viewport().get_texture().get_image()
 			img.save_png("res://../Screenshots/screenshot_game.png")
@@ -134,13 +206,20 @@ func _load_textures() -> void:
 		names.append("icon_%d" % i)
 	for i in 4:
 		names.append("portrait_%d" % i)
+		names.append("wing_%d" % i)
+		names.append("pet_%d" % i)
+		names.append("mount_%d" % i)
+	for c in CLASS_DEFS:
+		names.append("portrait_" + str(c["id"]))
+		for f in 5:
+			names.append("class_%s_%d" % [c["id"], f])
 	for n in names:
 		var path := "res://assets/%s.png" % n
 		if ResourceLoader.exists(path):
 			textures[n] = load(path)
 
 func _load_database() -> void:
-	for n in ["classes", "skills", "regions", "monsters", "items", "quests", "companions", "progression"]:
+	for n in ["classes", "skills", "regions", "monsters", "items", "quests", "companions", "progression", "dungeons"]:
 		var path := "res://database/%s.json" % n
 		if FileAccess.file_exists(path):
 			var parsed: Variant = JSON.parse_string(FileAccess.get_file_as_string(path))
@@ -154,8 +233,12 @@ func _style(bg: Color, border: Color, radius: int = 18) -> StyleBoxFlat:
 	var s := StyleBoxFlat.new()
 	s.bg_color = bg
 	s.border_color = border
-	s.set_border_width_all(2)
+	s.set_border_width_all(3)
 	s.set_corner_radius_all(radius)
+	s.shadow_color = Color(0, 0, 0, 0.55)
+	s.shadow_size = 10
+	s.shadow_offset = Vector2(0, 4)
+	s.anti_aliasing = true
 	s.content_margin_left = 18; s.content_margin_right = 18
 	s.content_margin_top = 12; s.content_margin_bottom = 12
 	return s
@@ -207,24 +290,27 @@ func _build_title(had_save: bool) -> void:
 	var hint := _label("Выберите класс героя", 34, Color(0.9, 0.92, 1))
 	hint.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	vbox.add_child(hint)
-	var row := HBoxContainer.new()
-	row.alignment = BoxContainer.ALIGNMENT_CENTER
-	row.add_theme_constant_override("separation", 14)
-	vbox.add_child(row)
+	var grid := GridContainer.new()
+	grid.columns = 5
+	grid.add_theme_constant_override("h_separation", 12)
+	grid.add_theme_constant_override("v_separation", 10)
+	var grid_center := CenterContainer.new()
+	grid_center.add_child(grid)
+	vbox.add_child(grid_center)
 	for i in CLASS_DEFS.size():
 		var c: Dictionary = CLASS_DEFS[i]
 		var card := VBoxContainer.new()
 		var btn := TextureButton.new()
-		btn.texture_normal = _tex("portrait_%d" % int(c["portrait"]))
-		btn.custom_minimum_size = Vector2(230, 300)
+		btn.texture_normal = _portrait_tex(c)
+		btn.custom_minimum_size = Vector2(192, 240)
 		btn.ignore_texture_size = true
 		btn.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_COVERED
 		btn.pressed.connect(_on_class_chosen.bind(str(c["id"])))
 		card.add_child(btn)
-		var nm := _label(str(c["name"]), 32, Color(1, 0.9, 0.6))
+		var nm := _label(str(c["name"]), 22, Color(1, 0.9, 0.6))
 		nm.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		card.add_child(nm)
-		row.add_child(card)
+		grid.add_child(card)
 	var start := _button("▶  Играть" + ("  (продолжить, ур. %d)" % state.level if had_save else ""), 44)
 	start.custom_minimum_size = Vector2(560, 110)
 	var center := CenterContainer.new()
@@ -237,6 +323,10 @@ func _build_title(had_save: bool) -> void:
 	var spacer := Control.new()
 	spacer.custom_minimum_size = Vector2(1, 70)
 	vbox.add_child(spacer)
+
+func _portrait_tex(c: Dictionary) -> Texture2D:
+	var t := _tex("portrait_" + str(c["id"]))
+	return t if t else _tex("portrait_%d" % int(c["portrait"]))
 
 func _on_class_chosen(class_id: String) -> void:
 	state.class_id = class_id
@@ -260,6 +350,14 @@ func _recalc_stats() -> void:
 		bonus["phys_atk"] = float(bonus.get("phys_atk", 0.0)) + float(item.get("atk", 0)) * (1.0 + enh * 0.12)
 		bonus["hp"] = float(bonus.get("hp", 0.0)) + float(item.get("hp", 0)) * (1.0 + enh * 0.12)
 	hero_stats = CombatScript.derive_stats(primary, state.level, bonus)
+	if state.wing_index >= 0:
+		var pct: float = float(WING_DEFS[state.wing_index]["atk_pct"])
+		hero_stats["phys_atk"] = float(hero_stats["phys_atk"]) * (1.0 + pct)
+		hero_stats["mag_atk"] = float(hero_stats["mag_atk"]) * (1.0 + pct)
+	if state.pet_index >= 0:
+		hero_stats["hp"] = float(hero_stats["hp"]) * (1.0 + float(PET_DEFS[state.pet_index]["hp_pct"]))
+	if state.mount_index >= 0:
+		hero_stats["move_speed"] = float(hero_stats["move_speed"]) * (1.0 + float(MOUNT_DEFS[state.mount_index]["speed_pct"]))
 
 func _start_world() -> void:
 	if in_world:
@@ -272,6 +370,7 @@ func _start_world() -> void:
 	hero_mp = float(hero_stats["mp"])
 	_build_world()
 	_build_hud()
+	_play_music("music_world")
 	# AFK-награда за время отсутствия.
 	var now := int(Time.get_unix_time_from_system())
 	if state.last_seen_unix > 0:
@@ -304,6 +403,7 @@ func _build_world() -> void:
 			g.material = mat
 			g.z_index = -100
 			world_root.add_child(g)
+			ground_sprites.append(g)
 	# Пруд магической воды.
 	var pond := ColorRect.new()
 	pond.position = Vector2(1380, 420)
@@ -330,6 +430,20 @@ func _build_world() -> void:
 	# Герой.
 	hero_shadow = _make_shadow(90.0)
 	world_root.add_child(hero_shadow)
+	wing_sprite = Sprite2D.new()
+	wing_sprite.scale = Vector2.ONE * 0.55
+	wing_sprite.offset = Vector2(0, -300)
+	wing_sprite.z_index = -5
+	world_root.add_child(wing_sprite)
+	mount_sprite = Sprite2D.new()
+	mount_sprite.scale = Vector2.ONE * 0.62
+	mount_sprite.offset = Vector2(0, -170)
+	mount_sprite.z_index = -4
+	world_root.add_child(mount_sprite)
+	pet_sprite = Sprite2D.new()
+	pet_sprite.scale = Vector2.ONE * 0.5
+	pet_sprite.offset = Vector2(0, -150)
+	world_root.add_child(pet_sprite)
 	hero = Sprite2D.new()
 	hero.texture = _tex("hero_0")
 	hero.scale = Vector2.ONE * 0.52
@@ -354,6 +468,8 @@ func _build_world() -> void:
 	vig.material = pmat
 	vig.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	post.add_child(vig)
+	_apply_region_visual()
+	_refresh_companions()
 	for i in 7:
 		_spawn_monster(false)
 
@@ -372,7 +488,7 @@ func _make_shadow(radius: float) -> Sprite2D:
 func _bar(color: Color, height: float) -> ProgressBar:
 	var b := ProgressBar.new()
 	b.min_value = 0; b.max_value = 100; b.value = 100
-	b.custom_minimum_size = Vector2(420, height)
+	b.custom_minimum_size = Vector2(330, height)
 	b.show_percentage = false
 	b.add_theme_stylebox_override("background", _style(Color(0.05, 0.05, 0.1, 0.85), Color(0.85, 0.68, 0.3, 0.8), 10))
 	b.add_theme_stylebox_override("fill", _style(color, color, 10))
@@ -390,7 +506,7 @@ func _build_hud() -> void:
 	row.add_theme_constant_override("separation", 16)
 	top.add_child(row)
 	var portrait := TextureRect.new()
-	portrait.texture = _tex("portrait_%d" % int(_class_def()["portrait"]))
+	portrait.texture = _portrait_tex(_class_def())
 	portrait.custom_minimum_size = Vector2(120, 120)
 	portrait.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	portrait.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
@@ -398,7 +514,7 @@ func _build_hud() -> void:
 	var bars := VBoxContainer.new()
 	bars.add_theme_constant_override("separation", 6)
 	row.add_child(bars)
-	info_label = _label("", 34, Color(1, 0.9, 0.6))
+	info_label = _label("", 30, Color(1, 0.9, 0.6))
 	bars.add_child(info_label)
 	hp_bar = _bar(Color(0.85, 0.2, 0.25), 30)
 	bars.add_child(hp_bar)
@@ -407,15 +523,41 @@ func _build_hud() -> void:
 	xp_bar = _bar(Color(0.95, 0.75, 0.25), 16)
 	bars.add_child(xp_bar)
 	auto_button = _button("AUTO", 36)
-	auto_button.custom_minimum_size = Vector2(170, 100)
+	auto_button.custom_minimum_size = Vector2(138, 100)
 	auto_button.pressed.connect(func() -> void:
 		state.auto_battle = not state.auto_battle
 		_refresh_hud())
 	row.add_child(auto_button)
+	var speed_button := _button("x1", 36)
+	speed_button.custom_minimum_size = Vector2(88, 100)
+	speed_button.pressed.connect(func() -> void:
+		Engine.time_scale = 2.0 if Engine.time_scale < 1.5 else 1.0
+		speed_button.text = "x2" if Engine.time_scale > 1.5 else "x1")
+	row.add_child(speed_button)
 	quest_label = _label("", 32)
 	quest_label.position = Vector2(28, 215)
 	quest_label.add_theme_stylebox_override("normal", _style(Color(0.05, 0.06, 0.12, 0.75), Color(0.85, 0.68, 0.3, 0.7)))
 	hud.add_child(quest_label)
+	# Левая вертикальная колонка систем менеджера героя.
+	var side := VBoxContainer.new()
+	side.position = Vector2(18, 330)
+	side.add_theme_constant_override("separation", 12)
+	hud.add_child(side)
+	for item in [["🧙", "hero"], ["🎒", "bag"], ["✨", "skills"], ["🪽", "hero"], ["🐾", "hero"], ["🐎", "hero"], ["🗺", "map"], ["🏰", "dungeons"]]:
+		var sb := _button(str(item[0]), 40)
+		sb.custom_minimum_size = Vector2(104, 104)
+		sb.add_theme_stylebox_override("normal", _style(Color(0.07, 0.08, 0.16, 0.88), Color(0.9, 0.72, 0.35, 0.95), 52))
+		sb.pressed.connect(_open_window.bind(str(item[1])))
+		side.add_child(sb)
+	var boss_button := _button("👹\nБОСС", 30)
+	boss_button.custom_minimum_size = Vector2(150, 150)
+	boss_button.set_anchors_preset(Control.PRESET_CENTER_RIGHT)
+	boss_button.position = Vector2(-178, -320)
+	boss_button.add_theme_stylebox_override("normal", _style(Color(0.35, 0.08, 0.12, 0.92), Color(1, 0.55, 0.4), 75))
+	boss_button.pressed.connect(func() -> void:
+		if mode == "world":
+			_spawn_monster(true))
+	hud.add_child(boss_button)
 	toast_label = _label("", 38, Color(1, 0.92, 0.6))
 	toast_label.set_anchors_preset(Control.PRESET_CENTER_TOP)
 	toast_label.position = Vector2(-450, 330)
@@ -431,16 +573,19 @@ func _build_hud() -> void:
 	for i in SKILL_DEFS.size():
 		var b := TextureButton.new()
 		b.texture_normal = _tex("icon_%d" % int(SKILL_DEFS[i]["icon"]))
-		b.custom_minimum_size = Vector2(128, 128)
+		b.custom_minimum_size = Vector2(132, 132)
 		b.ignore_texture_size = true
 		b.stretch_mode = TextureButton.STRETCH_KEEP_ASPECT_COVERED
 		b.pressed.connect(_cast_skill.bind(i))
 		skills.add_child(b)
 		skill_buttons.append(b)
-	ult_button = _button("УЛЬТА", 36)
-	ult_button.custom_minimum_size = Vector2(210, 150)
+	ult_button = _button("УЛЬТА", 38)
+	ult_button.custom_minimum_size = Vector2(220, 220)
+	ult_button.add_theme_stylebox_override("normal", _style(Color(0.32, 0.2, 0.05, 0.94), Color(1, 0.82, 0.4), 110))
+	ult_button.add_theme_stylebox_override("hover", _style(Color(0.45, 0.3, 0.08, 0.97), Color(1, 0.9, 0.55), 110))
+	ult_button.add_theme_stylebox_override("pressed", _style(Color(0.6, 0.42, 0.1, 0.97), Color(1, 0.95, 0.65), 110))
 	ult_button.set_anchors_preset(Control.PRESET_BOTTOM_RIGHT)
-	ult_button.position = Vector2(-250, -480)
+	ult_button.position = Vector2(-262, -560)
 	ult_button.pressed.connect(_cast_ult)
 	hud.add_child(ult_button)
 	# Нижнее меню окон.
@@ -451,9 +596,9 @@ func _build_hud() -> void:
 	menu.alignment = BoxContainer.ALIGNMENT_CENTER
 	menu.add_theme_constant_override("separation", 10)
 	hud.add_child(menu)
-	for item in [["Герой", "hero"], ["Сумка", "bag"], ["Умения", "skills"], ["Карта", "map"], ["AUTO", "auto"], ["Настройки", "settings"]]:
-		var b := _button(str(item[0]), 30)
-		b.custom_minimum_size = Vector2(165, 84)
+	for item in [["Герой", "hero"], ["Сумка", "bag"], ["Умения", "skills"], ["Карта", "map"], ["Данжи", "dungeons"], ["Развитие", "growth"], ["Настр.", "settings"]]:
+		var b := _button(str(item[0]), 28)
+		b.custom_minimum_size = Vector2(146, 84)
 		b.pressed.connect(_open_window.bind(str(item[1])))
 		menu.add_child(b)
 	# Окно.
@@ -473,7 +618,14 @@ func _build_hud() -> void:
 	window_text.add_theme_font_size_override("normal_font_size", 32)
 	window_text.add_theme_color_override("default_color", Color(0.95, 0.94, 0.9))
 	window_text.bbcode_enabled = true
+	window_text.custom_minimum_size = Vector2(880, 640)
 	wv.add_child(window_text)
+	var scroll := ScrollContainer.new()
+	scroll.custom_minimum_size = Vector2(880, 330)
+	window_buttons = VBoxContainer.new()
+	window_buttons.add_theme_constant_override("separation", 10)
+	scroll.add_child(window_buttons)
+	wv.add_child(scroll)
 	var close := _button("Закрыть", 36)
 	close.pressed.connect(func() -> void: window_panel.visible = false)
 	wv.add_child(close)
@@ -510,7 +662,13 @@ func _refresh_hud() -> void:
 	quest_label.text = "📜 %s  %d/%d" % [q["text"], state.quest_progress, int(q["need"])]
 	auto_button.text = "AUTO ✓" if state.auto_battle else "AUTO"
 	ult_button.text = "УЛЬТА\n%d%%" % int(ult_energy)
-	ult_button.modulate = Color(1.4, 1.25, 0.8) if ult_energy >= 100.0 else Color.WHITE
+	if ult_energy >= 100.0:
+		var pulse := 1.0 + sin(elapsed * 6.0) * 0.07
+		ult_button.scale = Vector2.ONE * pulse
+		ult_button.modulate = Color(1.45, 1.3, 0.85)
+	else:
+		ult_button.scale = Vector2.ONE
+		ult_button.modulate = Color.WHITE
 
 func _toast(text: String) -> void:
 	if toast_label:
@@ -522,7 +680,13 @@ func _toast(text: String) -> void:
 
 func _spawn_monster(boss: bool) -> void:
 	var def: Dictionary = MONSTER_DEFS[0] if boss else MONSTER_DEFS[rng.randi_range(1, MONSTER_DEFS.size() - 1)]
-	var lvl: int = state.level + rng.randi_range(0, 2) + (3 if boss else 0)
+	var region: Dictionary = REGION_DEFS[clampi(state.region_index, 0, 9)]
+	var base_lvl: int = maxi(state.level, int(region["lvl"]))
+	if mode == "dungeon":
+		base_lvl = maxi(base_lvl, int(region["lvl"]) + mode_wave * 2)
+	elif mode == "tower":
+		base_lvl = maxi(state.level, 5 + state.tower_floor * 3)
+	var lvl: int = base_lvl + rng.randi_range(0, 2) + (3 if boss else 0)
 	var node := Sprite2D.new()
 	node.texture = _tex("monster_%d" % int(def["sprite"]))
 	node.scale = Vector2.ONE * float(def["scale"])
@@ -537,7 +701,12 @@ func _spawn_monster(boss: bool) -> void:
 	var shadow := _make_shadow(70.0 if not boss else 130.0)
 	shadow.position = node.position
 	world_root.add_child(shadow)
-	var hp: float = (140.0 + lvl * 46.0) * float(def["hp"])
+	var mode_mult := 1.0
+	if mode == "dungeon":
+		mode_mult = 1.6 + mode_wave * 0.35
+	elif mode == "tower":
+		mode_mult = 1.4 + state.tower_floor * 0.12
+	var hp: float = (140.0 + lvl * 46.0) * float(def["hp"]) * mode_mult
 	var bar := ProgressBar.new()
 	bar.min_value = 0; bar.max_value = 100; bar.value = 100
 	bar.custom_minimum_size = Vector2(150 if not boss else 320, 16)
@@ -547,7 +716,8 @@ func _spawn_monster(boss: bool) -> void:
 	bar.add_theme_stylebox_override("fill", _style(Color(0.9, 0.25, 0.3), Color(0.9, 0.25, 0.3), 6))
 	bar.z_index = 400
 	world_root.add_child(bar)
-	var name_label := _label("%s · %d" % [def["name"], lvl], 26, Color(1, 0.85, 0.8))
+	var mname: String = str(def["name"]) if boss else str(region["prefix"]) + str(def["name"]).to_lower()
+	var name_label := _label("%s · %d" % [mname, lvl], 26, Color(1, 0.85, 0.8))
 	name_label.z_index = 400
 	world_root.add_child(name_label)
 	monsters.append({
@@ -557,7 +727,7 @@ func _spawn_monster(boss: bool) -> void:
 		"wander_dir": Vector2.ZERO, "stun": 0.0,
 	})
 	if boss:
-		_toast("⚔ Каменный хранитель пробудился!")
+		_toast("⚔ Босс пробудился!")
 		shake = 14.0
 
 func _process(delta: float) -> void:
@@ -602,7 +772,9 @@ func _update_target() -> void:
 				target = m
 
 func _hero_frame(idx: int) -> void:
-	var t := _tex("hero_%d" % idx)
+	var t := _tex("class_%s_%d" % [state.class_id, mini(idx, 4)])
+	if t == null:
+		t = _tex("hero_%d" % idx)
 	if t:
 		hero.texture = t
 
@@ -640,6 +812,22 @@ func _update_hero(delta: float) -> void:
 	hero.position = hero_pos + Vector2(0, sin(elapsed * 2.4) * 4.0)
 	hero.scale.x = 0.52 * facing
 	hero_shadow.position = hero_pos
+	if wing_sprite and wing_sprite.visible:
+		wing_sprite.position = hero_pos + Vector2(-facing * 30.0, -40.0 + sin(elapsed * 3.2) * 10.0)
+		wing_sprite.scale = Vector2(0.55 * facing * (1.0 + sin(elapsed * 5.0) * 0.08), 0.55)
+	if mount_sprite and mount_sprite.visible:
+		mount_sprite.position = hero_pos + Vector2(0, 30.0 + sin(elapsed * 6.0) * 5.0)
+		mount_sprite.scale.x = 0.62 * facing
+	if pet_sprite and pet_sprite.visible:
+		var pet_target := hero_pos + Vector2(-facing * 210.0, 60.0 + sin(elapsed * 3.8) * 14.0)
+		pet_pos = pet_pos.lerp(pet_target, clampf(delta * 3.5, 0.0, 1.0))
+		pet_sprite.position = pet_pos
+		pet_sprite.scale.x = 0.5 * facing
+		pet_atk_cd = maxf(0.0, pet_atk_cd - delta)
+		if pet_atk_cd <= 0.0 and not target.is_empty() and not bool(target.get("dead", true)):
+			pet_atk_cd = 1.6
+			_spawn_vfx(4, target["node"].position, 0.3)
+			_damage_monster(target, maxi(1, int(float(hero_stats["phys_atk"]) * 0.35)), false)
 	var mat := hero.material as ShaderMaterial
 	if mat:
 		mat.set_shader_parameter("cast_glow", 0.8 if hero_anim in ["cast", "ult"] else 0.15)
@@ -679,11 +867,17 @@ func _kill_monster(m: Dictionary) -> void:
 	m["dead"] = true
 	var boss := bool(m["boss"])
 	var lvl := int(m["level"])
-	var gold_gain := int((18 + lvl * 7) * rng.randf_range(0.8, 1.4) * (12.0 if boss else 1.0))
-	var xp_gain := int((26 + lvl * 12) * (10.0 if boss else 1.0))
+	var reward_mult := 1.0
+	if mode == "dungeon":
+		reward_mult = 2.2
+	elif mode == "tower":
+		reward_mult = 2.6
+	var gold_gain := int((18 + lvl * 7) * rng.randf_range(0.8, 1.4) * (12.0 if boss else 1.0) * reward_mult)
+	var xp_gain := int((26 + lvl * 12) * (10.0 if boss else 1.0) * reward_mult)
 	var levels: int = state.add_rewards(gold_gain, 5 if boss else 0, xp_gain)
 	state.kills += 1
 	_damage_number(m["node"].position + Vector2(0, -360), "+%d 🪙" % gold_gain, false, Color(1, 0.85, 0.4))
+	_fly_coin(m["node"].position)
 	_spawn_vfx(0 if boss else 4, m["node"].position, 0.7 if boss else 0.45)
 	_maybe_drop(boss)
 	if levels > 0:
@@ -704,6 +898,7 @@ func _kill_monster(m: Dictionary) -> void:
 	if state.quest_index == 3 and not boss_spawned_for_quest:
 		boss_spawned_for_quest = true
 		_spawn_monster(true)
+	_on_mode_kill(boss)
 	# Растворение и респаун.
 	var node: Sprite2D = m["node"]
 	var mat := node.material as ShaderMaterial
@@ -715,7 +910,7 @@ func _kill_monster(m: Dictionary) -> void:
 			if is_instance_valid(m[key]):
 				m[key].queue_free()
 		monsters.erase(m)
-		if in_world:
+		if in_world and mode == "world":
 			_spawn_monster(false))
 	state.save_game()
 
@@ -819,7 +1014,7 @@ func _cast_skill(i: int) -> void:
 			continue
 		var mstats := {"phys_def": 3.0 + float(m["level"]), "mag_def": 3.0, "evasion": 0.0,
 			"block_chance": 0.0, "block_power": 0.4, "damage_reduction": 0.0}
-		var r: Dictionary = CombatScript.strike(hero_stats, mstats, float(def["mult"]), true, rng)
+		var r: Dictionary = CombatScript.strike(hero_stats, mstats, float(def["mult"]) * (1.0 + 0.15 * float(int(state.skill_levels[i]) - 1)), true, rng)
 		if i == 4:
 			m["stun"] = 2.2
 			var mm := m["node"].material as ShaderMaterial
@@ -840,9 +1035,7 @@ func _cast_ult() -> void:
 	hero_anim_t = 0.0
 	_hero_frame(7)
 	_play_tone(196.0, 0.5)
-	var ult_names := {"paladin": "⚔ НЕБЕСНЫЙ МЕЧ", "ranger": "🏹 БУРЯ СТРЕЛ",
-		"priest": "👼 НЕБЕСНЫЙ АНГЕЛ", "assassin": "🌑 ТЕНЕВЫЕ КОПИИ"}
-	ult_title.text = str(ult_names.get(state.class_id, "УЛЬТА"))
+	ult_title.text = str(_class_def().get("ult", "УЛЬТА"))
 	ult_title.visible = true
 	var tw := create_tween()
 	tw.set_parallel(true)
@@ -927,6 +1120,17 @@ func _damage_number(pos: Vector2, text: String, crit: bool, color := Color(1, 0.
 	tw.chain().tween_property(l, "modulate:a", 0.0, 0.3)
 	tw.chain().tween_callback(l.queue_free)
 
+func _fly_coin(from_world: Vector2) -> void:
+	if hud == null or camera == null:
+		return
+	var screen_pos: Vector2 = get_viewport().get_canvas_transform() * from_world
+	var coin := _label("🪙", 44)
+	coin.position = screen_pos
+	hud.add_child(coin)
+	var tw := create_tween()
+	tw.tween_property(coin, "position", Vector2(300, 60), 0.75).set_trans(Tween.TRANS_QUAD).set_ease(Tween.EASE_IN)
+	tw.tween_callback(coin.queue_free)
+
 func _unhandled_input(event: InputEvent) -> void:
 	if not in_world:
 		return
@@ -962,8 +1166,23 @@ func _physics_process(_delta: float) -> void:
 	elif joy_touch_id == -1:
 		joy_vector = Vector2.ZERO
 
+func _window_button(text: String, fn: Callable) -> void:
+	var b := _button(text, 30)
+	b.custom_minimum_size = Vector2(850, 76)
+	b.pressed.connect(fn)
+	window_buttons.add_child(b)
+
 func _open_window(kind: String) -> void:
 	window_panel.visible = true
+	window_panel.modulate.a = 0.0
+	window_panel.scale = Vector2(0.96, 0.96)
+	window_panel.pivot_offset = window_panel.size / 2.0
+	var wtw := create_tween()
+	wtw.set_parallel(true)
+	wtw.tween_property(window_panel, "modulate:a", 1.0, 0.22)
+	wtw.tween_property(window_panel, "scale", Vector2.ONE, 0.22).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	for ch in window_buttons.get_children():
+		ch.queue_free()
 	var lines: Array = []
 	match kind:
 		"hero":
@@ -982,6 +1201,24 @@ func _open_window(kind: String) -> void:
 				var it: Dictionary = state.equipment[slot_name]
 				lines.append("• %s: %s +%d (атака %d, HP %d)" % [slot_name, it["name"],
 					int(state.enhance.get(slot_name, 0)), int(it["atk"]), int(it["hp"])])
+			lines.append("\nКрылья: %s" % (WING_DEFS[state.wing_index]["name"] if state.wing_index >= 0 else "нет"))
+			lines.append("Питомец: %s" % (PET_DEFS[state.pet_index]["name"] if state.pet_index >= 0 else "нет"))
+			for i in WING_DEFS.size():
+				var w: Dictionary = WING_DEFS[i]
+				_window_button("🪽 %s (+%d%% атаки)%s" % [w["name"], int(float(w["atk_pct"]) * 100),
+					" · надеты" if i == state.wing_index else (" · 🪙 %d" % int(w["cost"]))],
+					_equip_wing.bind(i))
+			for i in PET_DEFS.size():
+				var pt: Dictionary = PET_DEFS[i]
+				_window_button("🐾 %s (+%d%% HP, помогает в бою)%s" % [pt["name"], int(float(pt["hp_pct"]) * 100),
+					" · с вами" if i == state.pet_index else (" · 🪙 %d" % int(pt["cost"]))],
+					_equip_pet.bind(i))
+			lines.append("Скакун: %s" % (MOUNT_DEFS[state.mount_index]["name"] if state.mount_index >= 0 else "нет"))
+			for i in MOUNT_DEFS.size():
+				var mt: Dictionary = MOUNT_DEFS[i]
+				_window_button("🐎 %s (+%d%% скорости)%s" % [mt["name"], int(float(mt["speed_pct"]) * 100),
+					" · оседлан" if i == state.mount_index else (" · 🪙 %d" % int(mt["cost"]))],
+					_equip_mount.bind(i))
 		"bag":
 			window_title.text = "Сумка"
 			lines.append("Золото 🪙 %d · Кристаллы 💎 %d" % [state.gold, state.crystals])
@@ -1001,12 +1238,44 @@ func _open_window(kind: String) -> void:
 				lines.append("\nВ базе контента умений: %d (10 классов)" % skills_db.size())
 		"map":
 			window_title.text = "Карта Этернии"
-			var regions := ["Рассвет (1–30)", "Изумруд (31–60)", "Сумрак (61–90)", "Королевство (91–120)",
-				"Пески (121–150)", "Пламя (151–180)", "Драконы (181–210)", "Бездна (211–240)",
-				"Мороз (241–270)", "Небеса (271–300)"]
-			for i in regions.size():
-				lines.append("%s %s" % ["▶" if i == state.region_index else "·", regions[i]])
-			lines.append("\nСейчас: Деревня Рассвета. Телепорты открываются по мере глав.")
+			lines.append("Текущий регион: %s · %s" % [REGION_DEFS[state.region_index]["name"], REGION_DEFS[state.region_index]["loc"]])
+			lines.append("Монстры и награды растут с уровнем региона. Телепорт бесплатный.")
+			for i in REGION_DEFS.size():
+				var r: Dictionary = REGION_DEFS[i]
+				var locked: bool = state.level < int(r["lvl"]) - 15
+				_window_button("%s %s · %s (ур. %d+)%s" % ["▶" if i == state.region_index else "·",
+					r["name"], r["loc"], int(r["lvl"]), " · 🔒 нужен ур. %d" % (int(r["lvl"]) - 15) if locked else ""],
+					_travel_region.bind(i))
+		"dungeons":
+			window_title.text = "Данжи и Башня Вечности"
+			lines.append("Данж региона: 3 волны + босс, награды x2.2, кристаллы за босса.")
+			lines.append("Башня Вечности: этаж %d, босс каждые 10 этажей, награды x2.6." % state.tower_floor)
+			if mode != "world":
+				lines.append("Сейчас вы в: %s, волна %d/%d" % ["данже" if mode == "dungeon" else "башне", mode_wave + 1, mode_waves_total])
+				_window_button("🚪 Покинуть и вернуться в мир", _exit_mode)
+			else:
+				_window_button("🏰 Данж: %s (ур. %d+)" % [REGION_DEFS[state.region_index]["loc"], int(REGION_DEFS[state.region_index]["lvl"])],
+					_enter_dungeon.bind(state.region_index))
+				_window_button("🗼 Башня Вечности · этаж %d" % state.tower_floor, _enter_tower)
+			var dg: Variant = db.get("dungeons", null)
+			if dg is Dictionary:
+				lines.append("\nВ базе: данжей %d, этажей башни %d" % [int(dg.get("count", 0)), int(dg.get("tower_floors_count", 0))])
+		"growth":
+			window_title.text = "Развитие героя"
+			lines.append("Боевая мощь: %d · уровень %d · 🪙 %d · 💎 %d" % [CombatScript.battle_power(hero_stats), state.level, state.gold, state.crystals])
+			lines.append("Герой сражается сам — вы управляете развитием.")
+			_window_button("⚙ Надеть лучшее из сумки (AUTO GROWTH)", _auto_equip_best)
+			_window_button("♻ Разобрать лишнее в сумке за золото", _dismantle_junk)
+			for slot_name in ["weapon", "armor", "helmet", "boots", "ring", "amulet"]:
+				var cur: int = int(state.enhance.get(slot_name, 0))
+				var cost := 50 * (cur + 1) * (cur + 1)
+				_window_button("🔨 Заточка %s +%d → +%d (🪙 %d, шанс %d%%)" % [slot_name, cur, cur + 1, cost,
+					int(state.enhance_chance(cur + 1, int(state.fail_stacks.get(slot_name, 0))) * 100)],
+					_enhance_slot.bind(slot_name))
+			for i in SKILL_DEFS.size():
+				var lv: int = int(state.skill_levels[i])
+				_window_button("✨ %s ур. %d → %d (🪙 %d)" % [SKILL_DEFS[i]["name"], lv, lv + 1, 200 * lv * lv],
+					_upgrade_skill.bind(i))
 		"auto":
 			window_title.text = "AUTO и AFK"
 			lines.append("AUTO-бой: %s" % ("включён" if state.auto_battle else "выключен"))
@@ -1018,15 +1287,266 @@ func _open_window(kind: String) -> void:
 			lines.append("Графика: Mobile Vulkan, HD-2.5D")
 			lines.append("Язык: русский · Офлайн · Без рекламы и доната")
 			lines.append("Сохранение: автоматически каждые 30 секунд, 3 слота")
-			lines.append("Версия среза: 0.1.0 (разработка P00–P24)")
+			lines.append("Версия: 0.2.0 (разработка P00–P24, чекпоинт 003)")
 	window_text.text = "\n".join(lines)
+
+
+func _cp() -> int:
+	return CombatScript.battle_power(hero_stats)
+
+func _auto_equip_best() -> void:
+	var before := _cp()
+	var changed := 0
+	for it in state.inventory:
+		var slot_name: String = str(it["slot"])
+		var cur: Dictionary = state.equipment.get(slot_name, {})
+		if int(it["atk"]) + int(it["hp"]) > int(cur.get("atk", 0)) + int(cur.get("hp", 0)):
+			state.equipment[slot_name] = it
+			changed += 1
+	_recalc_stats()
+	_toast("⚙ Надето улучшений: %d · мощь %d → %d" % [changed, before, _cp()])
+	_open_window("growth")
+	state.save_game()
+
+func _dismantle_junk() -> void:
+	var equipped: Array = state.equipment.values()
+	var kept: Array = []
+	var gained := 0
+	for it in state.inventory:
+		if equipped.has(it):
+			kept.append(it)
+		else:
+			gained += 15 + int(it["atk"]) * 2
+	state.inventory = kept
+	state.add_rewards(gained, 0, 0)
+	_toast("♻ Разобрано лишнее: +%d 🪙" % gained)
+	_open_window("growth")
+	state.save_game()
+
+func _enhance_slot(slot_name: String) -> void:
+	var before := _cp()
+	if state.try_enhance(slot_name, rng):
+		_recalc_stats()
+		_spawn_vfx(3, hero_pos, 0.7)
+		_toast("🔨 %s +%d · мощь %d → %d" % [slot_name, int(state.enhance[slot_name]), before, _cp()])
+	else:
+		_toast("🔨 Заточка не удалась (шанс вырос) или не хватает золота")
+	_open_window("growth")
+	state.save_game()
+
+func _upgrade_skill(i: int) -> void:
+	var lv: int = int(state.skill_levels[i])
+	if not state.spend_gold(200 * lv * lv):
+		_toast("Не хватает золота 🪙 %d" % (200 * lv * lv))
+		return
+	state.skill_levels[i] = lv + 1
+	_toast("✨ %s — уровень %d" % [SKILL_DEFS[i]["name"], lv + 1])
+	_open_window("growth")
+	state.save_game()
+
+func _apply_region_visual() -> void:
+	var tint: Color = REGION_DEFS[clampi(state.region_index, 0, 9)]["tint"]
+	for g in ground_sprites:
+		(g as Sprite2D).modulate = tint
+
+func _clear_monsters() -> void:
+	for m in monsters:
+		for key in ["node", "shadow", "bar", "label"]:
+			if is_instance_valid(m[key]):
+				m[key].queue_free()
+	monsters.clear()
+	target = {}
+
+func _travel_region(i: int) -> void:
+	var r: Dictionary = REGION_DEFS[i]
+	if state.level < int(r["lvl"]) - 15:
+		_toast("🔒 Нужен уровень %d" % (int(r["lvl"]) - 15))
+		return
+	mode = "world"
+	state.region_index = i
+	window_panel.visible = false
+	_clear_monsters()
+	_apply_region_visual()
+	hero_pos = Vector2(1024, 1150)
+	for k in 7:
+		_spawn_monster(false)
+	_spawn_vfx(3, hero_pos, 0.9)
+	_toast("🗺 %s · %s" % [r["name"], r["loc"]])
+	state.save_game()
+
+func _enter_dungeon(region_i: int) -> void:
+	mode = "dungeon"
+	mode_wave = 0
+	mode_waves_total = 4
+	window_panel.visible = false
+	_clear_monsters()
+	hero_pos = Vector2(1024, 1250)
+	_toast("🏰 Данж: %s · волна 1/4" % REGION_DEFS[region_i]["loc"])
+	_play_music("music_boss")
+	_spawn_wave()
+
+func _enter_tower() -> void:
+	mode = "tower"
+	mode_wave = 0
+	mode_waves_total = 1
+	window_panel.visible = false
+	_clear_monsters()
+	hero_pos = Vector2(1024, 1250)
+	_toast("🗼 Башня Вечности · этаж %d" % state.tower_floor)
+	_play_music("music_boss")
+	_spawn_wave()
+
+func _exit_mode() -> void:
+	mode = "world"
+	window_panel.visible = false
+	_clear_monsters()
+	for k in 7:
+		_spawn_monster(false)
+	_play_music("music_world")
+	_toast("🗺 Возвращение в открытый мир")
+	state.save_game()
+
+func _spawn_wave() -> void:
+	if mode == "tower":
+		var boss_floor: bool = state.tower_floor % 10 == 0
+		mode_kills_needed = 1 if boss_floor else 5
+		if boss_floor:
+			_spawn_monster(true)
+		else:
+			for k in 5:
+				_spawn_monster(false)
+	elif mode == "dungeon":
+		if mode_wave >= 3:
+			mode_kills_needed = 1
+			_spawn_monster(true)
+		else:
+			mode_kills_needed = 5
+			for k in 5:
+				_spawn_monster(false)
+
+func _on_mode_kill(boss: bool) -> void:
+	if mode == "world":
+		return
+	mode_kills_needed -= 1
+	if mode_kills_needed > 0:
+		return
+	if mode == "dungeon":
+		if boss:
+			var crystals_gain: int = 15 + state.region_index * 10
+			state.add_rewards(0, crystals_gain, 0)
+			state.dungeon_clears[str(state.region_index)] = int(state.dungeon_clears.get(str(state.region_index), 0)) + 1
+			_toast("🏆 Данж пройден! +%d 💎" % crystals_gain)
+			_exit_mode()
+		else:
+			mode_wave += 1
+			_toast("🏰 Волна %d/4" % (mode_wave + 1))
+			_spawn_wave()
+	elif mode == "tower":
+		state.add_rewards(0, 5 + state.tower_floor, 0)
+		_toast("🗼 Этаж %d пройден! +%d 💎" % [state.tower_floor, 5 + state.tower_floor])
+		state.tower_floor += 1
+		_exit_mode()
+
+func _refresh_companions() -> void:
+	if wing_sprite:
+		wing_sprite.texture = _tex("wing_%d" % state.wing_index) if state.wing_index >= 0 else null
+		wing_sprite.visible = wing_sprite.texture != null
+	if pet_sprite:
+		pet_sprite.texture = _tex("pet_%d" % state.pet_index) if state.pet_index >= 0 else null
+		pet_sprite.visible = pet_sprite.texture != null
+		pet_pos = hero_pos + Vector2(-210, 60)
+	if mount_sprite:
+		mount_sprite.texture = _tex("mount_%d" % state.mount_index) if state.mount_index >= 0 else null
+		mount_sprite.visible = mount_sprite.texture != null
+
+func _equip_wing(i: int) -> void:
+	if i != state.wing_index and not state.owned_wings.has(i):
+		if not state.spend_gold(int(WING_DEFS[i]["cost"])):
+			_toast("Не хватает золота 🪙 %d" % int(WING_DEFS[i]["cost"]))
+			return
+		state.owned_wings.append(i)
+	state.wing_index = i
+	_refresh_companions()
+	_recalc_stats()
+	_toast("🪽 %s" % WING_DEFS[i]["name"])
+	_open_window("hero")
+	state.save_game()
+
+func _equip_mount(i: int) -> void:
+	if i != state.mount_index and not state.owned_mounts.has(i):
+		if not state.spend_gold(int(MOUNT_DEFS[i]["cost"])):
+			_toast("Не хватает золота 🪙 %d" % int(MOUNT_DEFS[i]["cost"]))
+			return
+		state.owned_mounts.append(i)
+	state.mount_index = i
+	_refresh_companions()
+	_recalc_stats()
+	_toast("🐎 %s" % MOUNT_DEFS[i]["name"])
+	_open_window("hero")
+	state.save_game()
+
+func _equip_pet(i: int) -> void:
+	if i != state.pet_index and not state.owned_pets.has(i):
+		if not state.spend_gold(int(PET_DEFS[i]["cost"])):
+			_toast("Не хватает золота 🪙 %d" % int(PET_DEFS[i]["cost"]))
+			return
+		state.owned_pets.append(i)
+	state.pet_index = i
+	_refresh_companions()
+	_recalc_stats()
+	_toast("🐾 %s теперь с вами" % PET_DEFS[i]["name"])
+	_open_window("hero")
+	state.save_game()
 
 func _build_audio() -> void:
 	audio_player = AudioStreamPlayer.new()
 	add_child(audio_player)
+	music_player = AudioStreamPlayer.new()
+	music_player.volume_db = -14.0
+	add_child(music_player)
+	for i in 6:
+		var p := AudioStreamPlayer.new()
+		p.volume_db = -6.0
+		add_child(p)
+		sfx_players.append(p)
+	_play_music("music_title")
+
+func _play_music(name: String) -> void:
+	if music_player == null:
+		return
+	var path := "res://audio/%s.ogg" % name
+	if not ResourceLoader.exists(path):
+		return
+	var stream: AudioStream = load(path)
+	if stream is AudioStreamOggVorbis:
+		(stream as AudioStreamOggVorbis).loop = true
+	if music_player.stream == stream and music_player.playing:
+		return
+	music_player.stream = stream
+	music_player.play()
+
+func _play_sfx(name: String) -> bool:
+	var path := "res://audio/sfx_%s.ogg" % name
+	if not ResourceLoader.exists(path):
+		return false
+	for p in sfx_players:
+		if not (p as AudioStreamPlayer).playing:
+			(p as AudioStreamPlayer).stream = load(path)
+			(p as AudioStreamPlayer).play()
+			return true
+	return false
 
 func _play_tone(freq: float, duration: float) -> void:
 	if audio_player == null:
+		return
+	# Файловые SFX по частоте-подсказке, тон — фолбэк.
+	var sfx_name := ""
+	if freq < 150.0: sfx_name = "ult"
+	elif freq < 400.0: sfx_name = "swing"
+	elif freq < 600.0: sfx_name = "skill_light"
+	elif freq < 800.0: sfx_name = "click"
+	else: sfx_name = "levelup"
+	if _play_sfx(sfx_name):
 		return
 	var rate := 22050
 	var frames := int(rate * duration)

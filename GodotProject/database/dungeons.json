@@ -1,0 +1,5786 @@
+{
+  "version": "1.0.0",
+  "schema_version": 1,
+  "seed": 20261222,
+  "count": 10,
+  "tower_floors_count": 100,
+  "data": {
+    "dungeons": [
+      {
+        "id": "dungeon_01_catacombs_first_knight",
+        "name_ru": "Катакомбы первого рыцаря",
+        "description_ru": "Под руинами первого рыцаря гоблины устроили логово вокруг древней сокровищницы.",
+        "region_id": "region_01_dawn",
+        "region_ru": "Рассвет",
+        "location_id": "region_01_dawn_loc_3",
+        "location_ru": "Руины первого рыцаря",
+        "chapter": 1,
+        "element": "light",
+        "element_ru": "Свет",
+        "level_req": 25,
+        "recommended_level": 25,
+        "floors": 3,
+        "waves_per_floor": 4,
+        "total_waves": 12,
+        "boss_monster_id": "monster_dungeon_boss_001",
+        "boss_name_ru": "Гоблин-разведчик — Владыка подземелий",
+        "elite_monster_id": "monster_elite_001",
+        "monster_ids": [
+          "monster_normal_001",
+          "monster_normal_041",
+          "monster_normal_081",
+          "monster_normal_121",
+          "monster_normal_161",
+          "monster_normal_201",
+          "monster_elite_011",
+          "monster_elite_031"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_081",
+                  "monster_normal_121",
+                  "monster_normal_161"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_161",
+                  "monster_normal_201",
+                  "monster_elite_011"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_011",
+                  "monster_elite_031",
+                  "monster_normal_001"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_001",
+                  "monster_normal_041",
+                  "monster_normal_081"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_081",
+                  "monster_normal_121",
+                  "monster_normal_161"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_161",
+                  "monster_normal_201",
+                  "monster_elite_011"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_011",
+                  "monster_elite_031",
+                  "monster_normal_001"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_001",
+                  "monster_normal_041",
+                  "monster_normal_081"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_081",
+                  "monster_normal_121",
+                  "monster_normal_161"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_161",
+                  "monster_normal_201",
+                  "monster_elite_011"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_001",
+                  "monster_normal_121"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_dungeon_boss_001"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 7242,
+          "crystals": 10,
+          "xp": 15280,
+          "item_chance_pct": 30,
+          "item_rarity_min": "rare",
+          "first_clear_crystals": 30
+        },
+        "daily_entries": 3,
+        "stamina_cost": 12
+      },
+      {
+        "id": "dungeon_02_roots_ancient_temple",
+        "name_ru": "Корни древнего храма",
+        "description_ru": "Живые корни Храма древних духов оплели залы, где спят стражи Изумрудного леса.",
+        "region_id": "region_02_emerald_forest",
+        "region_ru": "Изумрудный лес",
+        "location_id": "region_02_emerald_forest_loc_3",
+        "location_ru": "Храм древних духов",
+        "chapter": 2,
+        "element": "nature",
+        "element_ru": "Природа",
+        "level_req": 40,
+        "recommended_level": 55,
+        "floors": 3,
+        "waves_per_floor": 4,
+        "total_waves": 12,
+        "boss_monster_id": "monster_dungeon_boss_002",
+        "boss_name_ru": "Лесной волк — Владыка подземелий",
+        "elite_monster_id": "monster_elite_002",
+        "monster_ids": [
+          "monster_normal_002",
+          "monster_normal_042",
+          "monster_normal_082",
+          "monster_normal_122",
+          "monster_normal_162",
+          "monster_normal_202",
+          "monster_elite_012",
+          "monster_elite_032"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_082",
+                  "monster_normal_122",
+                  "monster_normal_162"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_162",
+                  "monster_normal_202",
+                  "monster_elite_012"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_012",
+                  "monster_elite_032",
+                  "monster_normal_002"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_002",
+                  "monster_normal_042",
+                  "monster_normal_082"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_082",
+                  "monster_normal_122",
+                  "monster_normal_162"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_162",
+                  "monster_normal_202",
+                  "monster_elite_012"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_012",
+                  "monster_elite_032",
+                  "monster_normal_002"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_002",
+                  "monster_normal_042",
+                  "monster_normal_082"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_082",
+                  "monster_normal_122",
+                  "monster_normal_162"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_162",
+                  "monster_normal_202",
+                  "monster_elite_012"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_002",
+                  "monster_normal_122"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_dungeon_boss_002"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 15342,
+          "crystals": 15,
+          "xp": 32080,
+          "item_chance_pct": 35,
+          "item_rarity_min": "rare",
+          "first_clear_crystals": 40
+        },
+        "daily_entries": 3,
+        "stamina_cost": 14
+      },
+      {
+        "id": "dungeon_03_crypts_necropolis",
+        "name_ru": "Склепы Некрополя павших",
+        "description_ru": "В склепах Некрополя павших нежить охраняет печати Хранителя склепов.",
+        "region_id": "region_03_swamps",
+        "region_ru": "Болота забвения",
+        "location_id": "region_03_swamps_loc_3",
+        "location_ru": "Некрополь павших",
+        "chapter": 3,
+        "element": "death",
+        "element_ru": "Смерть",
+        "level_req": 70,
+        "recommended_level": 85,
+        "floors": 4,
+        "waves_per_floor": 4,
+        "total_waves": 16,
+        "boss_monster_id": "monster_dungeon_boss_003",
+        "boss_name_ru": "Болотный утопленник — Владыка подземелий",
+        "elite_monster_id": "monster_elite_003",
+        "monster_ids": [
+          "monster_normal_003",
+          "monster_normal_043",
+          "monster_normal_083",
+          "monster_normal_123",
+          "monster_normal_163",
+          "monster_normal_203",
+          "monster_elite_013",
+          "monster_elite_033"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_083",
+                  "monster_normal_123",
+                  "monster_normal_163"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_163",
+                  "monster_normal_203",
+                  "monster_elite_013"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_013",
+                  "monster_elite_033",
+                  "monster_normal_003"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_003",
+                  "monster_normal_043",
+                  "monster_normal_083"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_083",
+                  "monster_normal_123",
+                  "monster_normal_163"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_163",
+                  "monster_normal_203",
+                  "monster_elite_013"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_013",
+                  "monster_elite_033",
+                  "monster_normal_003"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_003",
+                  "monster_normal_043",
+                  "monster_normal_083"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_083",
+                  "monster_normal_123",
+                  "monster_normal_163"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_163",
+                  "monster_normal_203",
+                  "monster_elite_013"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_013",
+                  "monster_elite_033",
+                  "monster_normal_003"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_003",
+                  "monster_normal_043",
+                  "monster_normal_083"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_083",
+                  "monster_normal_123",
+                  "monster_normal_163"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_163",
+                  "monster_normal_203",
+                  "monster_elite_013"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_003",
+                  "monster_elite_033"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_dungeon_boss_003"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 23442,
+          "crystals": 20,
+          "xp": 48880,
+          "item_chance_pct": 40,
+          "item_rarity_min": "epic",
+          "first_clear_crystals": 50
+        },
+        "daily_entries": 3,
+        "stamina_cost": 16
+      },
+      {
+        "id": "dungeon_04_traitors_fortress_depths",
+        "name_ru": "Подземелья Крепости изменников",
+        "description_ru": "Казематы под Крепостью изменников, где генерал-изменник прячет казну и пленников.",
+        "region_id": "region_04_capital",
+        "region_ru": "Столица Этернии",
+        "location_id": "region_04_capital_loc_3",
+        "location_ru": "Крепость изменников",
+        "chapter": 4,
+        "element": "physical",
+        "element_ru": "Физический",
+        "level_req": 100,
+        "recommended_level": 115,
+        "floors": 4,
+        "waves_per_floor": 4,
+        "total_waves": 16,
+        "boss_monster_id": "monster_dungeon_boss_004",
+        "boss_name_ru": "Дезертир — Владыка подземелий",
+        "elite_monster_id": "monster_elite_004",
+        "monster_ids": [
+          "monster_normal_004",
+          "monster_normal_044",
+          "monster_normal_084",
+          "monster_normal_124",
+          "monster_normal_164",
+          "monster_normal_204",
+          "monster_elite_014",
+          "monster_elite_034"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_084",
+                  "monster_normal_124",
+                  "monster_normal_164"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_164",
+                  "monster_normal_204",
+                  "monster_elite_014"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_014",
+                  "monster_elite_034",
+                  "monster_normal_004"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_004",
+                  "monster_normal_044",
+                  "monster_normal_084"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_084",
+                  "monster_normal_124",
+                  "monster_normal_164"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_164",
+                  "monster_normal_204",
+                  "monster_elite_014"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_014",
+                  "monster_elite_034",
+                  "monster_normal_004"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_004",
+                  "monster_normal_044",
+                  "monster_normal_084"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_084",
+                  "monster_normal_124",
+                  "monster_normal_164"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_164",
+                  "monster_normal_204",
+                  "monster_elite_014"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_014",
+                  "monster_elite_034",
+                  "monster_normal_004"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_004",
+                  "monster_normal_044",
+                  "monster_normal_084"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_084",
+                  "monster_normal_124",
+                  "monster_normal_164"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_164",
+                  "monster_normal_204",
+                  "monster_elite_014"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_004",
+                  "monster_elite_034"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_dungeon_boss_004"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 31542,
+          "crystals": 25,
+          "xp": 65680,
+          "item_chance_pct": 45,
+          "item_rarity_min": "epic",
+          "first_clear_crystals": 60
+        },
+        "daily_entries": 3,
+        "stamina_cost": 18
+      },
+      {
+        "id": "dungeon_05_sand_king_tomb_labyrinth",
+        "name_ru": "Лабиринт гробницы песчаного царя",
+        "description_ru": "Песчаные ловушки и мумии стражников стерегут сокровища песчаного царя.",
+        "region_id": "region_05_desert",
+        "region_ru": "Пустыня тысячи солнц",
+        "location_id": "region_05_desert_loc_3",
+        "location_ru": "Гробница песчаного царя",
+        "chapter": 5,
+        "element": "fire",
+        "element_ru": "Огонь",
+        "level_req": 130,
+        "recommended_level": 145,
+        "floors": 4,
+        "waves_per_floor": 4,
+        "total_waves": 16,
+        "boss_monster_id": "monster_dungeon_boss_005",
+        "boss_name_ru": "Песчаный скорпион — Владыка подземелий",
+        "elite_monster_id": "monster_elite_005",
+        "monster_ids": [
+          "monster_normal_005",
+          "monster_normal_045",
+          "monster_normal_085",
+          "monster_normal_125",
+          "monster_normal_165",
+          "monster_normal_205",
+          "monster_elite_015",
+          "monster_elite_035"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_085",
+                  "monster_normal_125",
+                  "monster_normal_165"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_165",
+                  "monster_normal_205",
+                  "monster_elite_015"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_015",
+                  "monster_elite_035",
+                  "monster_normal_005"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_005",
+                  "monster_normal_045",
+                  "monster_normal_085"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_085",
+                  "monster_normal_125",
+                  "monster_normal_165"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_165",
+                  "monster_normal_205",
+                  "monster_elite_015"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_015",
+                  "monster_elite_035",
+                  "monster_normal_005"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_005",
+                  "monster_normal_045",
+                  "monster_normal_085"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_085",
+                  "monster_normal_125",
+                  "monster_normal_165"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_165",
+                  "monster_normal_205",
+                  "monster_elite_015"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_015",
+                  "monster_elite_035",
+                  "monster_normal_005"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_005",
+                  "monster_normal_045",
+                  "monster_normal_085"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_085",
+                  "monster_normal_125",
+                  "monster_normal_165"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_165",
+                  "monster_normal_205",
+                  "monster_elite_015"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_005",
+                  "monster_elite_035"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_dungeon_boss_005"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 39642,
+          "crystals": 30,
+          "xp": 82480,
+          "item_chance_pct": 50,
+          "item_rarity_min": "legendary",
+          "first_clear_crystals": 70
+        },
+        "daily_entries": 3,
+        "stamina_cost": 20
+      },
+      {
+        "id": "dungeon_06_flame_citadel_furnaces",
+        "name_ru": "Печи Цитадели пламени",
+        "description_ru": "Обсидиановые печи Цитадели пламени куют оружие для Повелителя пепла.",
+        "region_id": "region_06_ash_wastes",
+        "region_ru": "Пепельные пустоши",
+        "location_id": "region_06_ash_wastes_loc_3",
+        "location_ru": "Цитадель пламени",
+        "chapter": 6,
+        "element": "flame",
+        "element_ru": "Пламя",
+        "level_req": 160,
+        "recommended_level": 175,
+        "floors": 5,
+        "waves_per_floor": 4,
+        "total_waves": 20,
+        "boss_monster_id": "monster_dungeon_boss_006",
+        "boss_name_ru": "Пепельный бес — Владыка подземелий",
+        "elite_monster_id": "monster_elite_006",
+        "monster_ids": [
+          "monster_normal_006",
+          "monster_normal_046",
+          "monster_normal_086",
+          "monster_normal_126",
+          "monster_normal_166",
+          "monster_normal_206",
+          "monster_elite_016",
+          "monster_elite_036"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_086",
+                  "monster_normal_126",
+                  "monster_normal_166"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_166",
+                  "monster_normal_206",
+                  "monster_elite_016"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_016",
+                  "monster_elite_036",
+                  "monster_normal_006"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_006",
+                  "monster_normal_046",
+                  "monster_normal_086"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_086",
+                  "monster_normal_126",
+                  "monster_normal_166"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_166",
+                  "monster_normal_206",
+                  "monster_elite_016"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_016",
+                  "monster_elite_036",
+                  "monster_normal_006"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_006",
+                  "monster_normal_046",
+                  "monster_normal_086"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_086",
+                  "monster_normal_126",
+                  "monster_normal_166"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_166",
+                  "monster_normal_206",
+                  "monster_elite_016"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_016",
+                  "monster_elite_036",
+                  "monster_normal_006"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_006",
+                  "monster_normal_046",
+                  "monster_normal_086"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_086",
+                  "monster_normal_126",
+                  "monster_normal_166"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_166",
+                  "monster_normal_206",
+                  "monster_elite_016"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_016",
+                  "monster_elite_036",
+                  "monster_normal_006"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_normal_006",
+                  "monster_normal_046",
+                  "monster_normal_086"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 5,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 17,
+                "monster_ids": [
+                  "monster_normal_086",
+                  "monster_normal_126",
+                  "monster_normal_166"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 18,
+                "monster_ids": [
+                  "monster_normal_166",
+                  "monster_normal_206",
+                  "monster_elite_016"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 19,
+                "monster_ids": [
+                  "monster_elite_006",
+                  "monster_normal_126"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 20,
+                "monster_ids": [
+                  "monster_dungeon_boss_006"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 47742,
+          "crystals": 35,
+          "xp": 99280,
+          "item_chance_pct": 55,
+          "item_rarity_min": "legendary",
+          "first_clear_crystals": 80
+        },
+        "daily_entries": 3,
+        "stamina_cost": 22
+      },
+      {
+        "id": "dungeon_07_bone_caves_dragons",
+        "name_ru": "Пещеры Костяного ущелья",
+        "description_ru": "Костяные пещеры под Долиной драконов, где молодые драконы стерегут кладку.",
+        "region_id": "region_07_dragon_valley",
+        "region_ru": "Долина драконов",
+        "location_id": "region_07_dragon_valley_loc_3",
+        "location_ru": "Гнездо прародителя",
+        "chapter": 7,
+        "element": "flame",
+        "element_ru": "Пламя",
+        "level_req": 190,
+        "recommended_level": 205,
+        "floors": 5,
+        "waves_per_floor": 4,
+        "total_waves": 20,
+        "boss_monster_id": "monster_dungeon_boss_007",
+        "boss_name_ru": "Молодой дракон — Владыка подземелий",
+        "elite_monster_id": "monster_elite_007",
+        "monster_ids": [
+          "monster_normal_007",
+          "monster_normal_047",
+          "monster_normal_087",
+          "monster_normal_127",
+          "monster_normal_167",
+          "monster_normal_207",
+          "monster_elite_017",
+          "monster_elite_037"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_087",
+                  "monster_normal_127",
+                  "monster_normal_167"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_167",
+                  "monster_normal_207",
+                  "monster_elite_017"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_017",
+                  "monster_elite_037",
+                  "monster_normal_007"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_007",
+                  "monster_normal_047",
+                  "monster_normal_087"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_087",
+                  "monster_normal_127",
+                  "monster_normal_167"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_167",
+                  "monster_normal_207",
+                  "monster_elite_017"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_017",
+                  "monster_elite_037",
+                  "monster_normal_007"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_007",
+                  "monster_normal_047",
+                  "monster_normal_087"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_087",
+                  "monster_normal_127",
+                  "monster_normal_167"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_167",
+                  "monster_normal_207",
+                  "monster_elite_017"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_017",
+                  "monster_elite_037",
+                  "monster_normal_007"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_007",
+                  "monster_normal_047",
+                  "monster_normal_087"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_087",
+                  "monster_normal_127",
+                  "monster_normal_167"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_167",
+                  "monster_normal_207",
+                  "monster_elite_017"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_017",
+                  "monster_elite_037",
+                  "monster_normal_007"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_normal_007",
+                  "monster_normal_047",
+                  "monster_normal_087"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 5,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 17,
+                "monster_ids": [
+                  "monster_normal_087",
+                  "monster_normal_127",
+                  "monster_normal_167"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 18,
+                "monster_ids": [
+                  "monster_normal_167",
+                  "monster_normal_207",
+                  "monster_elite_017"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 19,
+                "monster_ids": [
+                  "monster_elite_007",
+                  "monster_normal_127"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 20,
+                "monster_ids": [
+                  "monster_dungeon_boss_007"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 55842,
+          "crystals": 40,
+          "xp": 116080,
+          "item_chance_pct": 60,
+          "item_rarity_min": "mythic",
+          "first_clear_crystals": 90
+        },
+        "daily_entries": 3,
+        "stamina_cost": 24
+      },
+      {
+        "id": "dungeon_08_rift_under_abyss_throne",
+        "name_ru": "Разлом под Троном Бездны",
+        "description_ru": "Трещины реальности под Троном Бездны ведут в залы культистов и демонов.",
+        "region_id": "region_08_abyss",
+        "region_ru": "Проклятая долина",
+        "location_id": "region_08_abyss_loc_3",
+        "location_ru": "Трон Бездны",
+        "chapter": 8,
+        "element": "shadow",
+        "element_ru": "Тень",
+        "level_req": 220,
+        "recommended_level": 235,
+        "floors": 5,
+        "waves_per_floor": 4,
+        "total_waves": 20,
+        "boss_monster_id": "monster_dungeon_boss_008",
+        "boss_name_ru": "Демон Бездны — Владыка подземелий",
+        "elite_monster_id": "monster_elite_008",
+        "monster_ids": [
+          "monster_normal_008",
+          "monster_normal_048",
+          "monster_normal_088",
+          "monster_normal_128",
+          "monster_normal_168",
+          "monster_normal_208",
+          "monster_elite_018",
+          "monster_elite_038"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_088",
+                  "monster_normal_128",
+                  "monster_normal_168"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_168",
+                  "monster_normal_208",
+                  "monster_elite_018"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_018",
+                  "monster_elite_038",
+                  "monster_normal_008"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_008",
+                  "monster_normal_048",
+                  "monster_normal_088"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_088",
+                  "monster_normal_128",
+                  "monster_normal_168"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_168",
+                  "monster_normal_208",
+                  "monster_elite_018"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_018",
+                  "monster_elite_038",
+                  "monster_normal_008"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_008",
+                  "monster_normal_048",
+                  "monster_normal_088"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_088",
+                  "monster_normal_128",
+                  "monster_normal_168"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_168",
+                  "monster_normal_208",
+                  "monster_elite_018"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_018",
+                  "monster_elite_038",
+                  "monster_normal_008"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_008",
+                  "monster_normal_048",
+                  "monster_normal_088"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_088",
+                  "monster_normal_128",
+                  "monster_normal_168"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_168",
+                  "monster_normal_208",
+                  "monster_elite_018"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_018",
+                  "monster_elite_038",
+                  "monster_normal_008"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_normal_008",
+                  "monster_normal_048",
+                  "monster_normal_088"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 5,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 17,
+                "monster_ids": [
+                  "monster_normal_088",
+                  "monster_normal_128",
+                  "monster_normal_168"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 18,
+                "monster_ids": [
+                  "monster_normal_168",
+                  "monster_normal_208",
+                  "monster_elite_018"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 19,
+                "monster_ids": [
+                  "monster_elite_008",
+                  "monster_normal_128"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 20,
+                "monster_ids": [
+                  "monster_dungeon_boss_008"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 63942,
+          "crystals": 45,
+          "xp": 132880,
+          "item_chance_pct": 65,
+          "item_rarity_min": "mythic",
+          "first_clear_crystals": 100
+        },
+        "daily_entries": 3,
+        "stamina_cost": 26
+      },
+      {
+        "id": "dungeon_09_crystal_caves_depths",
+        "name_ru": "Глубины Хрустальных пещер",
+        "description_ru": "Ледяные галереи Хрустальных пещер хранят сердце вечной зимы.",
+        "region_id": "region_09_frozen",
+        "region_ru": "Ледяные равнины",
+        "location_id": "region_09_frozen_loc_3",
+        "location_ru": "Дворец вечной зимы",
+        "chapter": 9,
+        "element": "ice",
+        "element_ru": "Лёд",
+        "level_req": 250,
+        "recommended_level": 265,
+        "floors": 6,
+        "waves_per_floor": 4,
+        "total_waves": 24,
+        "boss_monster_id": "monster_dungeon_boss_009",
+        "boss_name_ru": "Ледяной волк — Владыка подземелий",
+        "elite_monster_id": "monster_elite_009",
+        "monster_ids": [
+          "monster_normal_009",
+          "monster_normal_049",
+          "monster_normal_089",
+          "monster_normal_129",
+          "monster_normal_169",
+          "monster_normal_209",
+          "monster_elite_019",
+          "monster_elite_039"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_019",
+                  "monster_elite_039",
+                  "monster_normal_009"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_009",
+                  "monster_normal_049",
+                  "monster_normal_089"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_019",
+                  "monster_elite_039",
+                  "monster_normal_009"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_009",
+                  "monster_normal_049",
+                  "monster_normal_089"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_019",
+                  "monster_elite_039",
+                  "monster_normal_009"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_009",
+                  "monster_normal_049",
+                  "monster_normal_089"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_019",
+                  "monster_elite_039",
+                  "monster_normal_009"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_normal_009",
+                  "monster_normal_049",
+                  "monster_normal_089"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 5,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 17,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 18,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 19,
+                "monster_ids": [
+                  "monster_elite_019",
+                  "monster_elite_039",
+                  "monster_normal_009"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 20,
+                "monster_ids": [
+                  "monster_normal_009",
+                  "monster_normal_049",
+                  "monster_normal_089"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 6,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 21,
+                "monster_ids": [
+                  "monster_normal_089",
+                  "monster_normal_129",
+                  "monster_normal_169"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 22,
+                "monster_ids": [
+                  "monster_normal_169",
+                  "monster_normal_209",
+                  "monster_elite_019"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 23,
+                "monster_ids": [
+                  "monster_elite_009",
+                  "monster_elite_039"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 24,
+                "monster_ids": [
+                  "monster_dungeon_boss_009"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 72042,
+          "crystals": 50,
+          "xp": 149680,
+          "item_chance_pct": 70,
+          "item_rarity_min": "divine",
+          "first_clear_crystals": 110
+        },
+        "daily_entries": 3,
+        "stamina_cost": 28
+      },
+      {
+        "id": "dungeon_10_immortality_temple_halls",
+        "name_ru": "Залы Храма бессмертия",
+        "description_ru": "Последнее испытание на Небесах: стражи Храма бессмертия не пропускают недостойных.",
+        "region_id": "region_10_heavens",
+        "region_ru": "Небеса",
+        "location_id": "region_10_heavens_loc_3",
+        "location_ru": "Храм бессмертия",
+        "chapter": 10,
+        "element": "light",
+        "element_ru": "Свет",
+        "level_req": 280,
+        "recommended_level": 295,
+        "floors": 6,
+        "waves_per_floor": 4,
+        "total_waves": 24,
+        "boss_monster_id": "monster_dungeon_boss_010",
+        "boss_name_ru": "Небесный страж — Владыка подземелий",
+        "elite_monster_id": "monster_elite_010",
+        "monster_ids": [
+          "monster_normal_010",
+          "monster_normal_050",
+          "monster_normal_090",
+          "monster_normal_130",
+          "monster_normal_170",
+          "monster_normal_210",
+          "monster_elite_020",
+          "monster_elite_040"
+        ],
+        "floor_plan": [
+          {
+            "floor": 1,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 1,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 2,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 3,
+                "monster_ids": [
+                  "monster_elite_020",
+                  "monster_elite_040",
+                  "monster_normal_010"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 4,
+                "monster_ids": [
+                  "monster_normal_010",
+                  "monster_normal_050",
+                  "monster_normal_090"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 2,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 5,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 6,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 7,
+                "monster_ids": [
+                  "monster_elite_020",
+                  "monster_elite_040",
+                  "monster_normal_010"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 8,
+                "monster_ids": [
+                  "monster_normal_010",
+                  "monster_normal_050",
+                  "monster_normal_090"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 3,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 9,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 10,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 11,
+                "monster_ids": [
+                  "monster_elite_020",
+                  "monster_elite_040",
+                  "monster_normal_010"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 12,
+                "monster_ids": [
+                  "monster_normal_010",
+                  "monster_normal_050",
+                  "monster_normal_090"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 4,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 13,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 14,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 15,
+                "monster_ids": [
+                  "monster_elite_020",
+                  "monster_elite_040",
+                  "monster_normal_010"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 16,
+                "monster_ids": [
+                  "monster_normal_010",
+                  "monster_normal_050",
+                  "monster_normal_090"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 5,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 17,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 18,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 19,
+                "monster_ids": [
+                  "monster_elite_020",
+                  "monster_elite_040",
+                  "monster_normal_010"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 20,
+                "monster_ids": [
+                  "monster_normal_010",
+                  "monster_normal_050",
+                  "monster_normal_090"
+                ],
+                "monster_count": 5,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              }
+            ]
+          },
+          {
+            "floor": 6,
+            "waves": [
+              {
+                "wave": 1,
+                "global_wave": 21,
+                "monster_ids": [
+                  "monster_normal_090",
+                  "monster_normal_130",
+                  "monster_normal_170"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 2,
+                "global_wave": 22,
+                "monster_ids": [
+                  "monster_normal_170",
+                  "monster_normal_210",
+                  "monster_elite_020"
+                ],
+                "monster_count": 4,
+                "is_elite_wave": false,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 3,
+                "global_wave": 23,
+                "monster_ids": [
+                  "monster_elite_010",
+                  "monster_elite_040"
+                ],
+                "monster_count": 3,
+                "is_elite_wave": true,
+                "is_boss_wave": false
+              },
+              {
+                "wave": 4,
+                "global_wave": 24,
+                "monster_ids": [
+                  "monster_dungeon_boss_010"
+                ],
+                "monster_count": 1,
+                "is_elite_wave": false,
+                "is_boss_wave": true
+              }
+            ]
+          }
+        ],
+        "scaling": {
+          "hp_mult_per_floor": 0.12,
+          "atk_mult_per_floor": 0.08,
+          "def_mult_per_floor": 0.06,
+          "hp_mult_per_wave": 0.03,
+          "boss_hp_mult": 1.25,
+          "boss_atk_mult": 1.1
+        },
+        "rewards": {
+          "gold": 80142,
+          "crystals": 55,
+          "xp": 166480,
+          "item_chance_pct": 70,
+          "item_rarity_min": "ancient",
+          "first_clear_crystals": 120
+        },
+        "daily_entries": 3,
+        "stamina_cost": 30
+      }
+    ],
+    "tower": {
+      "id": "tower_eternity",
+      "name_ru": "Башня Вечности",
+      "description_ru": "Сто этажей испытаний: каждые десять этажей — босс, на вершине ждёт Падший серафим Люциэль.",
+      "level_req": 70,
+      "floors_total": 100,
+      "boss_every_floors": 10,
+      "scaling": {
+        "recommended_level_first_floor": 70,
+        "recommended_level_last_floor": 300,
+        "hp_mult_per_floor": 0.02,
+        "atk_mult_per_floor": 0.012,
+        "def_mult_per_floor": 0.01,
+        "boss_hp_mult": 1.5,
+        "boss_atk_mult": 1.15,
+        "repeat_rewards_mult": 0.3
+      },
+      "floors": [
+        {
+          "floor": 1,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 70,
+          "monster_level": 70,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_011",
+            "monster_normal_081",
+            "monster_normal_141"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.0,
+          "hp_mult": 1.0,
+          "atk_mult": 1.0,
+          "def_mult": 1.0,
+          "rewards": {
+            "gold": 600,
+            "crystals": 0,
+            "xp": 400,
+            "item_chance_pct": 10,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 2,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 72,
+          "monster_level": 72,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_021",
+            "monster_normal_091",
+            "monster_normal_151"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.0322,
+          "hp_mult": 1.02,
+          "atk_mult": 1.012,
+          "def_mult": 1.01,
+          "rewards": {
+            "gold": 627,
+            "crystals": 0,
+            "xp": 416,
+            "item_chance_pct": 10,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 3,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 75,
+          "monster_level": 75,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_031",
+            "monster_normal_101",
+            "monster_normal_161"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.065,
+          "hp_mult": 1.04,
+          "atk_mult": 1.024,
+          "def_mult": 1.02,
+          "rewards": {
+            "gold": 655,
+            "crystals": 0,
+            "xp": 433,
+            "item_chance_pct": 10,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 4,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 77,
+          "monster_level": 77,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_041",
+            "monster_normal_111",
+            "monster_normal_171"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.0982,
+          "hp_mult": 1.06,
+          "atk_mult": 1.036,
+          "def_mult": 1.03,
+          "rewards": {
+            "gold": 685,
+            "crystals": 0,
+            "xp": 450,
+            "item_chance_pct": 11,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 5,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 79,
+          "monster_level": 79,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_051",
+            "monster_normal_121",
+            "monster_normal_181"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.1318,
+          "hp_mult": 1.08,
+          "atk_mult": 1.048,
+          "def_mult": 1.04,
+          "rewards": {
+            "gold": 716,
+            "crystals": 1,
+            "xp": 468,
+            "item_chance_pct": 11,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 6,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 82,
+          "monster_level": 82,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_061",
+            "monster_normal_131",
+            "monster_normal_191"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.166,
+          "hp_mult": 1.1,
+          "atk_mult": 1.06,
+          "def_mult": 1.05,
+          "rewards": {
+            "gold": 748,
+            "crystals": 0,
+            "xp": 487,
+            "item_chance_pct": 11,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 7,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 84,
+          "monster_level": 84,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_071",
+            "monster_normal_141",
+            "monster_normal_201"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.2006,
+          "hp_mult": 1.12,
+          "atk_mult": 1.072,
+          "def_mult": 1.06,
+          "rewards": {
+            "gold": 781,
+            "crystals": 0,
+            "xp": 506,
+            "item_chance_pct": 11,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 8,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 86,
+          "monster_level": 86,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_081",
+            "monster_normal_151",
+            "monster_normal_211"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.2358,
+          "hp_mult": 1.14,
+          "atk_mult": 1.084,
+          "def_mult": 1.07,
+          "rewards": {
+            "gold": 817,
+            "crystals": 0,
+            "xp": 526,
+            "item_chance_pct": 12,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 9,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 89,
+          "monster_level": 89,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_091",
+            "monster_normal_161",
+            "monster_normal_221"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.2714,
+          "hp_mult": 1.16,
+          "atk_mult": 1.096,
+          "def_mult": 1.08,
+          "rewards": {
+            "gold": 853,
+            "crystals": 0,
+            "xp": 547,
+            "item_chance_pct": 12,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 10,
+          "region_id": "region_01_dawn",
+          "region_ru": "Рассвет",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 91,
+          "monster_level": 91,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_001",
+          "boss_name_ru": "Гоблин-разведчик — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_101",
+            "monster_normal_171",
+            "monster_normal_231"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 1.3074,
+          "hp_mult": 1.18,
+          "atk_mult": 1.108,
+          "def_mult": 1.09,
+          "rewards": {
+            "gold": 4458,
+            "crystals": 10,
+            "xp": 2277,
+            "item_chance_pct": 60,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 11,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 93,
+          "monster_level": 93,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_112",
+            "monster_normal_182",
+            "monster_normal_002"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.344,
+          "hp_mult": 1.2,
+          "atk_mult": 1.12,
+          "def_mult": 1.1,
+          "rewards": {
+            "gold": 932,
+            "crystals": 0,
+            "xp": 592,
+            "item_chance_pct": 12,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 12,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 96,
+          "monster_level": 96,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_122",
+            "monster_normal_192",
+            "monster_normal_012"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.381,
+          "hp_mult": 1.22,
+          "atk_mult": 1.132,
+          "def_mult": 1.11,
+          "rewards": {
+            "gold": 974,
+            "crystals": 0,
+            "xp": 616,
+            "item_chance_pct": 13,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 13,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 98,
+          "monster_level": 98,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_132",
+            "monster_normal_202",
+            "monster_normal_022"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.4186,
+          "hp_mult": 1.24,
+          "atk_mult": 1.144,
+          "def_mult": 1.12,
+          "rewards": {
+            "gold": 1018,
+            "crystals": 0,
+            "xp": 640,
+            "item_chance_pct": 13,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 14,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 100,
+          "monster_level": 100,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_142",
+            "monster_normal_212",
+            "monster_normal_032"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.4566,
+          "hp_mult": 1.26,
+          "atk_mult": 1.156,
+          "def_mult": 1.13,
+          "rewards": {
+            "gold": 1063,
+            "crystals": 0,
+            "xp": 666,
+            "item_chance_pct": 13,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 15,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 103,
+          "monster_level": 103,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_152",
+            "monster_normal_222",
+            "monster_normal_042"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.495,
+          "hp_mult": 1.28,
+          "atk_mult": 1.168,
+          "def_mult": 1.14,
+          "rewards": {
+            "gold": 1111,
+            "crystals": 1,
+            "xp": 693,
+            "item_chance_pct": 13,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 16,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 105,
+          "monster_level": 105,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_162",
+            "monster_normal_232",
+            "monster_normal_052"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.534,
+          "hp_mult": 1.3,
+          "atk_mult": 1.18,
+          "def_mult": 1.15,
+          "rewards": {
+            "gold": 1161,
+            "crystals": 0,
+            "xp": 720,
+            "item_chance_pct": 14,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 17,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 107,
+          "monster_level": 107,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_172",
+            "monster_normal_002",
+            "monster_normal_062"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.5734,
+          "hp_mult": 1.32,
+          "atk_mult": 1.192,
+          "def_mult": 1.16,
+          "rewards": {
+            "gold": 1213,
+            "crystals": 0,
+            "xp": 749,
+            "item_chance_pct": 14,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 18,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 109,
+          "monster_level": 109,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_182",
+            "monster_normal_012",
+            "monster_normal_072"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.6134,
+          "hp_mult": 1.34,
+          "atk_mult": 1.204,
+          "def_mult": 1.17,
+          "rewards": {
+            "gold": 1268,
+            "crystals": 0,
+            "xp": 779,
+            "item_chance_pct": 14,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 19,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 112,
+          "monster_level": 112,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_192",
+            "monster_normal_022",
+            "monster_normal_082"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.6538,
+          "hp_mult": 1.36,
+          "atk_mult": 1.216,
+          "def_mult": 1.18,
+          "rewards": {
+            "gold": 1325,
+            "crystals": 0,
+            "xp": 810,
+            "item_chance_pct": 14,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 20,
+          "region_id": "region_02_emerald_forest",
+          "region_ru": "Изумрудный лес",
+          "element": "nature",
+          "element_ru": "Природа",
+          "recommended_level": 114,
+          "monster_level": 114,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_002",
+          "boss_name_ru": "Лесной волк — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_202",
+            "monster_normal_032",
+            "monster_normal_092"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 1.6946,
+          "hp_mult": 1.38,
+          "atk_mult": 1.228,
+          "def_mult": 1.19,
+          "rewards": {
+            "gold": 6924,
+            "crystals": 15,
+            "xp": 3371,
+            "item_chance_pct": 60,
+            "item_rarity_min": "rare"
+          }
+        },
+        {
+          "floor": 21,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 116,
+          "monster_level": 116,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_213",
+            "monster_normal_043",
+            "monster_normal_103"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.736,
+          "hp_mult": 1.4,
+          "atk_mult": 1.24,
+          "def_mult": 1.2,
+          "rewards": {
+            "gold": 1447,
+            "crystals": 0,
+            "xp": 876,
+            "item_chance_pct": 15,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 22,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 119,
+          "monster_level": 119,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_223",
+            "monster_normal_053",
+            "monster_normal_113"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.7778,
+          "hp_mult": 1.42,
+          "atk_mult": 1.252,
+          "def_mult": 1.21,
+          "rewards": {
+            "gold": 1512,
+            "crystals": 0,
+            "xp": 912,
+            "item_chance_pct": 15,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 23,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 121,
+          "monster_level": 121,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_233",
+            "monster_normal_063",
+            "monster_normal_123"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.8202,
+          "hp_mult": 1.44,
+          "atk_mult": 1.264,
+          "def_mult": 1.22,
+          "rewards": {
+            "gold": 1580,
+            "crystals": 0,
+            "xp": 948,
+            "item_chance_pct": 15,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 24,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 123,
+          "monster_level": 123,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_003",
+            "monster_normal_073",
+            "monster_normal_133"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.863,
+          "hp_mult": 1.46,
+          "atk_mult": 1.276,
+          "def_mult": 1.23,
+          "rewards": {
+            "gold": 1651,
+            "crystals": 0,
+            "xp": 986,
+            "item_chance_pct": 16,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 25,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 126,
+          "monster_level": 126,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_013",
+            "monster_normal_083",
+            "monster_normal_143"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 1.9062,
+          "hp_mult": 1.48,
+          "atk_mult": 1.288,
+          "def_mult": 1.24,
+          "rewards": {
+            "gold": 1726,
+            "crystals": 1,
+            "xp": 1025,
+            "item_chance_pct": 16,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 26,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 128,
+          "monster_level": 128,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_023",
+            "monster_normal_093",
+            "monster_normal_153"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 1.95,
+          "hp_mult": 1.5,
+          "atk_mult": 1.3,
+          "def_mult": 1.25,
+          "rewards": {
+            "gold": 1803,
+            "crystals": 0,
+            "xp": 1066,
+            "item_chance_pct": 16,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 27,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 130,
+          "monster_level": 130,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_033",
+            "monster_normal_103",
+            "monster_normal_163"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 1.9942,
+          "hp_mult": 1.52,
+          "atk_mult": 1.312,
+          "def_mult": 1.26,
+          "rewards": {
+            "gold": 1884,
+            "crystals": 0,
+            "xp": 1109,
+            "item_chance_pct": 16,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 28,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 133,
+          "monster_level": 133,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_043",
+            "monster_normal_113",
+            "monster_normal_173"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.039,
+          "hp_mult": 1.54,
+          "atk_mult": 1.324,
+          "def_mult": 1.27,
+          "rewards": {
+            "gold": 1969,
+            "crystals": 0,
+            "xp": 1153,
+            "item_chance_pct": 17,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 29,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 135,
+          "monster_level": 135,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_053",
+            "monster_normal_123",
+            "monster_normal_183"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.0842,
+          "hp_mult": 1.56,
+          "atk_mult": 1.336,
+          "def_mult": 1.28,
+          "rewards": {
+            "gold": 2058,
+            "crystals": 0,
+            "xp": 1199,
+            "item_chance_pct": 17,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 30,
+          "region_id": "region_03_swamps",
+          "region_ru": "Болота забвения",
+          "element": "death",
+          "element_ru": "Смерть",
+          "recommended_level": 137,
+          "monster_level": 137,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_003",
+          "boss_name_ru": "Болотный утопленник — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_063",
+            "monster_normal_133",
+            "monster_normal_193"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 2.1298,
+          "hp_mult": 1.58,
+          "atk_mult": 1.348,
+          "def_mult": 1.29,
+          "rewards": {
+            "gold": 10752,
+            "crystals": 20,
+            "xp": 4990,
+            "item_chance_pct": 60,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 31,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 140,
+          "monster_level": 140,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_074",
+            "monster_normal_144",
+            "monster_normal_204"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.176,
+          "hp_mult": 1.6,
+          "atk_mult": 1.36,
+          "def_mult": 1.3,
+          "rewards": {
+            "gold": 2247,
+            "crystals": 0,
+            "xp": 1297,
+            "item_chance_pct": 17,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 32,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 142,
+          "monster_level": 142,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_084",
+            "monster_normal_154",
+            "monster_normal_214"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.2226,
+          "hp_mult": 1.62,
+          "atk_mult": 1.372,
+          "def_mult": 1.31,
+          "rewards": {
+            "gold": 2348,
+            "crystals": 0,
+            "xp": 1349,
+            "item_chance_pct": 18,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 33,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 144,
+          "monster_level": 144,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_094",
+            "monster_normal_164",
+            "monster_normal_224"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 2.2698,
+          "hp_mult": 1.64,
+          "atk_mult": 1.384,
+          "def_mult": 1.32,
+          "rewards": {
+            "gold": 2454,
+            "crystals": 0,
+            "xp": 1403,
+            "item_chance_pct": 18,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 34,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 147,
+          "monster_level": 147,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_104",
+            "monster_normal_174",
+            "monster_normal_234"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.3174,
+          "hp_mult": 1.66,
+          "atk_mult": 1.396,
+          "def_mult": 1.33,
+          "rewards": {
+            "gold": 2564,
+            "crystals": 0,
+            "xp": 1459,
+            "item_chance_pct": 18,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 35,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 149,
+          "monster_level": 149,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_114",
+            "monster_normal_184",
+            "monster_normal_004"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.3654,
+          "hp_mult": 1.68,
+          "atk_mult": 1.408,
+          "def_mult": 1.34,
+          "rewards": {
+            "gold": 2680,
+            "crystals": 1,
+            "xp": 1518,
+            "item_chance_pct": 18,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 36,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 151,
+          "monster_level": 151,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_124",
+            "monster_normal_194",
+            "monster_normal_014"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 2.414,
+          "hp_mult": 1.7,
+          "atk_mult": 1.42,
+          "def_mult": 1.35,
+          "rewards": {
+            "gold": 2800,
+            "crystals": 0,
+            "xp": 1578,
+            "item_chance_pct": 19,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 37,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 154,
+          "monster_level": 154,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_134",
+            "monster_normal_204",
+            "monster_normal_024"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.463,
+          "hp_mult": 1.72,
+          "atk_mult": 1.432,
+          "def_mult": 1.36,
+          "rewards": {
+            "gold": 2926,
+            "crystals": 0,
+            "xp": 1642,
+            "item_chance_pct": 19,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 38,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 156,
+          "monster_level": 156,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_144",
+            "monster_normal_214",
+            "monster_normal_034"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.5126,
+          "hp_mult": 1.74,
+          "atk_mult": 1.444,
+          "def_mult": 1.37,
+          "rewards": {
+            "gold": 3058,
+            "crystals": 0,
+            "xp": 1707,
+            "item_chance_pct": 19,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 39,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 158,
+          "monster_level": 158,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_154",
+            "monster_normal_224",
+            "monster_normal_044"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 2.5626,
+          "hp_mult": 1.76,
+          "atk_mult": 1.456,
+          "def_mult": 1.38,
+          "rewards": {
+            "gold": 3196,
+            "crystals": 0,
+            "xp": 1776,
+            "item_chance_pct": 19,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 40,
+          "region_id": "region_04_capital",
+          "region_ru": "Столица Этернии",
+          "element": "physical",
+          "element_ru": "Физический",
+          "recommended_level": 161,
+          "monster_level": 161,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_004",
+          "boss_name_ru": "Дезертир — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_164",
+            "monster_normal_234",
+            "monster_normal_054"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 2.613,
+          "hp_mult": 1.78,
+          "atk_mult": 1.468,
+          "def_mult": 1.39,
+          "rewards": {
+            "gold": 16698,
+            "crystals": 25,
+            "xp": 7386,
+            "item_chance_pct": 60,
+            "item_rarity_min": "epic"
+          }
+        },
+        {
+          "floor": 41,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 163,
+          "monster_level": 163,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_175",
+            "monster_normal_005",
+            "monster_normal_065"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.664,
+          "hp_mult": 1.8,
+          "atk_mult": 1.48,
+          "def_mult": 1.4,
+          "rewards": {
+            "gold": 3490,
+            "crystals": 0,
+            "xp": 1920,
+            "item_chance_pct": 20,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 42,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 165,
+          "monster_level": 165,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_185",
+            "monster_normal_015",
+            "monster_normal_075"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 2.7154,
+          "hp_mult": 1.82,
+          "atk_mult": 1.492,
+          "def_mult": 1.41,
+          "rewards": {
+            "gold": 3647,
+            "crystals": 0,
+            "xp": 1997,
+            "item_chance_pct": 20,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 43,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 168,
+          "monster_level": 168,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_195",
+            "monster_normal_025",
+            "monster_normal_085"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.7674,
+          "hp_mult": 1.84,
+          "atk_mult": 1.504,
+          "def_mult": 1.42,
+          "rewards": {
+            "gold": 3811,
+            "crystals": 0,
+            "xp": 2077,
+            "item_chance_pct": 20,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 44,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 170,
+          "monster_level": 170,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_205",
+            "monster_normal_035",
+            "monster_normal_095"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.8198,
+          "hp_mult": 1.86,
+          "atk_mult": 1.516,
+          "def_mult": 1.43,
+          "rewards": {
+            "gold": 3982,
+            "crystals": 0,
+            "xp": 2160,
+            "item_chance_pct": 21,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 45,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 172,
+          "monster_level": 172,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_215",
+            "monster_normal_045",
+            "monster_normal_105"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 2.8726,
+          "hp_mult": 1.88,
+          "atk_mult": 1.528,
+          "def_mult": 1.44,
+          "rewards": {
+            "gold": 4162,
+            "crystals": 1,
+            "xp": 2247,
+            "item_chance_pct": 21,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 46,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 175,
+          "monster_level": 175,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_225",
+            "monster_normal_055",
+            "monster_normal_115"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 2.926,
+          "hp_mult": 1.9,
+          "atk_mult": 1.54,
+          "def_mult": 1.45,
+          "rewards": {
+            "gold": 4349,
+            "crystals": 0,
+            "xp": 2336,
+            "item_chance_pct": 21,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 47,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 177,
+          "monster_level": 177,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_235",
+            "monster_normal_065",
+            "monster_normal_125"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 2.9798,
+          "hp_mult": 1.92,
+          "atk_mult": 1.552,
+          "def_mult": 1.46,
+          "rewards": {
+            "gold": 4545,
+            "crystals": 0,
+            "xp": 2430,
+            "item_chance_pct": 21,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 48,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 179,
+          "monster_level": 179,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_005",
+            "monster_normal_075",
+            "monster_normal_135"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 3.0342,
+          "hp_mult": 1.94,
+          "atk_mult": 1.564,
+          "def_mult": 1.47,
+          "rewards": {
+            "gold": 4749,
+            "crystals": 0,
+            "xp": 2527,
+            "item_chance_pct": 22,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 49,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 182,
+          "monster_level": 182,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_015",
+            "monster_normal_085",
+            "monster_normal_145"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.089,
+          "hp_mult": 1.96,
+          "atk_mult": 1.576,
+          "def_mult": 1.48,
+          "rewards": {
+            "gold": 4963,
+            "crystals": 0,
+            "xp": 2628,
+            "item_chance_pct": 22,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 50,
+          "region_id": "region_05_desert",
+          "region_ru": "Пустыня тысячи солнц",
+          "element": "fire",
+          "element_ru": "Огонь",
+          "recommended_level": 184,
+          "monster_level": 184,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_005",
+          "boss_name_ru": "Песчаный скорпион — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_025",
+            "monster_normal_095",
+            "monster_normal_155"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 3.1442,
+          "hp_mult": 1.98,
+          "atk_mult": 1.588,
+          "def_mult": 1.49,
+          "rewards": {
+            "gold": 25931,
+            "crystals": 30,
+            "xp": 10933,
+            "item_chance_pct": 60,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 51,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 186,
+          "monster_level": 186,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_036",
+            "monster_normal_106",
+            "monster_normal_166"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 3.2,
+          "hp_mult": 2.0,
+          "atk_mult": 1.6,
+          "def_mult": 1.5,
+          "rewards": {
+            "gold": 5420,
+            "crystals": 0,
+            "xp": 2843,
+            "item_chance_pct": 22,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 52,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 188,
+          "monster_level": 188,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_046",
+            "monster_normal_116",
+            "monster_normal_176"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.2562,
+          "hp_mult": 2.02,
+          "atk_mult": 1.612,
+          "def_mult": 1.51,
+          "rewards": {
+            "gold": 5663,
+            "crystals": 0,
+            "xp": 2956,
+            "item_chance_pct": 23,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 53,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 191,
+          "monster_level": 191,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_056",
+            "monster_normal_126",
+            "monster_normal_186"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 3.313,
+          "hp_mult": 2.04,
+          "atk_mult": 1.624,
+          "def_mult": 1.52,
+          "rewards": {
+            "gold": 5918,
+            "crystals": 0,
+            "xp": 3075,
+            "item_chance_pct": 23,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 54,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 193,
+          "monster_level": 193,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_066",
+            "monster_normal_136",
+            "monster_normal_196"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 3.3702,
+          "hp_mult": 2.06,
+          "atk_mult": 1.636,
+          "def_mult": 1.53,
+          "rewards": {
+            "gold": 6185,
+            "crystals": 0,
+            "xp": 3198,
+            "item_chance_pct": 23,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 55,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 195,
+          "monster_level": 195,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_076",
+            "monster_normal_146",
+            "monster_normal_206"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.4278,
+          "hp_mult": 2.08,
+          "atk_mult": 1.648,
+          "def_mult": 1.54,
+          "rewards": {
+            "gold": 6463,
+            "crystals": 1,
+            "xp": 3326,
+            "item_chance_pct": 23,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 56,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 198,
+          "monster_level": 198,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_086",
+            "monster_normal_156",
+            "monster_normal_216"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 3.486,
+          "hp_mult": 2.1,
+          "atk_mult": 1.66,
+          "def_mult": 1.55,
+          "rewards": {
+            "gold": 6754,
+            "crystals": 0,
+            "xp": 3459,
+            "item_chance_pct": 24,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 57,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 200,
+          "monster_level": 200,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_096",
+            "monster_normal_166",
+            "monster_normal_226"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 3.5446,
+          "hp_mult": 2.12,
+          "atk_mult": 1.672,
+          "def_mult": 1.56,
+          "rewards": {
+            "gold": 7058,
+            "crystals": 0,
+            "xp": 3597,
+            "item_chance_pct": 24,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 58,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 202,
+          "monster_level": 202,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_106",
+            "monster_normal_176",
+            "monster_normal_236"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.6038,
+          "hp_mult": 2.14,
+          "atk_mult": 1.684,
+          "def_mult": 1.57,
+          "rewards": {
+            "gold": 7375,
+            "crystals": 0,
+            "xp": 3741,
+            "item_chance_pct": 24,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 59,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 205,
+          "monster_level": 205,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_116",
+            "monster_normal_186",
+            "monster_normal_006"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 3.6634,
+          "hp_mult": 2.16,
+          "atk_mult": 1.696,
+          "def_mult": 1.58,
+          "rewards": {
+            "gold": 7707,
+            "crystals": 0,
+            "xp": 3890,
+            "item_chance_pct": 24,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 60,
+          "region_id": "region_06_ash_wastes",
+          "region_ru": "Пепельные пустоши",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 207,
+          "monster_level": 207,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_006",
+          "boss_name_ru": "Пепельный бес — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_126",
+            "monster_normal_196",
+            "monster_normal_016"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 3.7234,
+          "hp_mult": 2.18,
+          "atk_mult": 1.708,
+          "def_mult": 1.59,
+          "rewards": {
+            "gold": 40270,
+            "crystals": 35,
+            "xp": 16184,
+            "item_chance_pct": 60,
+            "item_rarity_min": "legendary"
+          }
+        },
+        {
+          "floor": 61,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 209,
+          "monster_level": 209,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_137",
+            "monster_normal_207",
+            "monster_normal_027"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.784,
+          "hp_mult": 2.2,
+          "atk_mult": 1.72,
+          "def_mult": 1.6,
+          "rewards": {
+            "gold": 8416,
+            "crystals": 0,
+            "xp": 4208,
+            "item_chance_pct": 25,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 62,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 212,
+          "monster_level": 212,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_147",
+            "monster_normal_217",
+            "monster_normal_037"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 3.845,
+          "hp_mult": 2.22,
+          "atk_mult": 1.732,
+          "def_mult": 1.61,
+          "rewards": {
+            "gold": 8795,
+            "crystals": 0,
+            "xp": 4376,
+            "item_chance_pct": 25,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 63,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 214,
+          "monster_level": 214,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_157",
+            "monster_normal_227",
+            "monster_normal_047"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 3.9066,
+          "hp_mult": 2.24,
+          "atk_mult": 1.744,
+          "def_mult": 1.62,
+          "rewards": {
+            "gold": 9191,
+            "crystals": 0,
+            "xp": 4551,
+            "item_chance_pct": 25,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 64,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 216,
+          "monster_level": 216,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_167",
+            "monster_normal_237",
+            "monster_normal_057"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 3.9686,
+          "hp_mult": 2.26,
+          "atk_mult": 1.756,
+          "def_mult": 1.63,
+          "rewards": {
+            "gold": 9605,
+            "crystals": 0,
+            "xp": 4733,
+            "item_chance_pct": 26,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 65,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 219,
+          "monster_level": 219,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_177",
+            "monster_normal_007",
+            "monster_normal_067"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 4.031,
+          "hp_mult": 2.28,
+          "atk_mult": 1.768,
+          "def_mult": 1.64,
+          "rewards": {
+            "gold": 10037,
+            "crystals": 1,
+            "xp": 4923,
+            "item_chance_pct": 26,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 66,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 221,
+          "monster_level": 221,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_187",
+            "monster_normal_017",
+            "monster_normal_077"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 4.094,
+          "hp_mult": 2.3,
+          "atk_mult": 1.78,
+          "def_mult": 1.65,
+          "rewards": {
+            "gold": 10488,
+            "crystals": 0,
+            "xp": 5119,
+            "item_chance_pct": 26,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 67,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 223,
+          "monster_level": 223,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_197",
+            "monster_normal_027",
+            "monster_normal_087"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 4.1574,
+          "hp_mult": 2.32,
+          "atk_mult": 1.792,
+          "def_mult": 1.66,
+          "rewards": {
+            "gold": 10960,
+            "crystals": 0,
+            "xp": 5324,
+            "item_chance_pct": 26,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 68,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 226,
+          "monster_level": 226,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_207",
+            "monster_normal_037",
+            "monster_normal_097"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 4.2214,
+          "hp_mult": 2.34,
+          "atk_mult": 1.804,
+          "def_mult": 1.67,
+          "rewards": {
+            "gold": 11454,
+            "crystals": 0,
+            "xp": 5537,
+            "item_chance_pct": 27,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 69,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 228,
+          "monster_level": 228,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_217",
+            "monster_normal_047",
+            "monster_normal_107"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 4.2858,
+          "hp_mult": 2.36,
+          "atk_mult": 1.816,
+          "def_mult": 1.68,
+          "rewards": {
+            "gold": 11969,
+            "crystals": 0,
+            "xp": 5759,
+            "item_chance_pct": 27,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 70,
+          "region_id": "region_07_dragon_valley",
+          "region_ru": "Долина драконов",
+          "element": "flame",
+          "element_ru": "Пламя",
+          "recommended_level": 230,
+          "monster_level": 230,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_007",
+          "boss_name_ru": "Молодой дракон — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_227",
+            "monster_normal_057",
+            "monster_normal_117"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 4.3506,
+          "hp_mult": 2.38,
+          "atk_mult": 1.828,
+          "def_mult": 1.69,
+          "rewards": {
+            "gold": 62538,
+            "crystals": 40,
+            "xp": 23956,
+            "item_chance_pct": 60,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 71,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 233,
+          "monster_level": 233,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_238",
+            "monster_normal_068",
+            "monster_normal_128"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 4.416,
+          "hp_mult": 2.4,
+          "atk_mult": 1.84,
+          "def_mult": 1.7,
+          "rewards": {
+            "gold": 13070,
+            "crystals": 0,
+            "xp": 6229,
+            "item_chance_pct": 27,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 72,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 235,
+          "monster_level": 235,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_008",
+            "monster_normal_078",
+            "monster_normal_138"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 4.4818,
+          "hp_mult": 2.42,
+          "atk_mult": 1.852,
+          "def_mult": 1.71,
+          "rewards": {
+            "gold": 13659,
+            "crystals": 0,
+            "xp": 6478,
+            "item_chance_pct": 28,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 73,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 237,
+          "monster_level": 237,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_018",
+            "monster_normal_088",
+            "monster_normal_148"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 4.5482,
+          "hp_mult": 2.44,
+          "atk_mult": 1.864,
+          "def_mult": 1.72,
+          "rewards": {
+            "gold": 14273,
+            "crystals": 0,
+            "xp": 6737,
+            "item_chance_pct": 28,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 74,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 240,
+          "monster_level": 240,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_028",
+            "monster_normal_098",
+            "monster_normal_158"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 4.615,
+          "hp_mult": 2.46,
+          "atk_mult": 1.876,
+          "def_mult": 1.73,
+          "rewards": {
+            "gold": 14916,
+            "crystals": 0,
+            "xp": 7006,
+            "item_chance_pct": 28,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 75,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 242,
+          "monster_level": 242,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_038",
+            "monster_normal_108",
+            "monster_normal_168"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 4.6822,
+          "hp_mult": 2.48,
+          "atk_mult": 1.888,
+          "def_mult": 1.74,
+          "rewards": {
+            "gold": 15587,
+            "crystals": 1,
+            "xp": 7287,
+            "item_chance_pct": 28,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 76,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 244,
+          "monster_level": 244,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_048",
+            "monster_normal_118",
+            "monster_normal_178"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 4.75,
+          "hp_mult": 2.5,
+          "atk_mult": 1.9,
+          "def_mult": 1.75,
+          "rewards": {
+            "gold": 16288,
+            "crystals": 0,
+            "xp": 7578,
+            "item_chance_pct": 29,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 77,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 247,
+          "monster_level": 247,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_058",
+            "monster_normal_128",
+            "monster_normal_188"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 4.8182,
+          "hp_mult": 2.52,
+          "atk_mult": 1.912,
+          "def_mult": 1.76,
+          "rewards": {
+            "gold": 17021,
+            "crystals": 0,
+            "xp": 7881,
+            "item_chance_pct": 29,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 78,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 249,
+          "monster_level": 249,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_068",
+            "monster_normal_138",
+            "monster_normal_198"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 4.887,
+          "hp_mult": 2.54,
+          "atk_mult": 1.924,
+          "def_mult": 1.77,
+          "rewards": {
+            "gold": 17787,
+            "crystals": 0,
+            "xp": 8196,
+            "item_chance_pct": 29,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 79,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 251,
+          "monster_level": 251,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_078",
+            "monster_normal_148",
+            "monster_normal_208"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 4.9562,
+          "hp_mult": 2.56,
+          "atk_mult": 1.936,
+          "def_mult": 1.78,
+          "rewards": {
+            "gold": 18588,
+            "crystals": 0,
+            "xp": 8524,
+            "item_chance_pct": 29,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 80,
+          "region_id": "region_08_abyss",
+          "region_ru": "Проклятая долина",
+          "element": "shadow",
+          "element_ru": "Тень",
+          "recommended_level": 254,
+          "monster_level": 254,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_008",
+          "boss_name_ru": "Демон Бездны — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_088",
+            "monster_normal_158",
+            "monster_normal_218"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 5.0258,
+          "hp_mult": 2.58,
+          "atk_mult": 1.948,
+          "def_mult": 1.79,
+          "rewards": {
+            "gold": 97120,
+            "crystals": 45,
+            "xp": 35461,
+            "item_chance_pct": 60,
+            "item_rarity_min": "mythic"
+          }
+        },
+        {
+          "floor": 81,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 256,
+          "monster_level": 256,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_099",
+            "monster_normal_169",
+            "monster_normal_229"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 5.096,
+          "hp_mult": 2.6,
+          "atk_mult": 1.96,
+          "def_mult": 1.8,
+          "rewards": {
+            "gold": 20298,
+            "crystals": 0,
+            "xp": 9220,
+            "item_chance_pct": 30,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 82,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 258,
+          "monster_level": 258,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_109",
+            "monster_normal_179",
+            "monster_normal_239"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 5.1666,
+          "hp_mult": 2.62,
+          "atk_mult": 1.972,
+          "def_mult": 1.81,
+          "rewards": {
+            "gold": 21211,
+            "crystals": 0,
+            "xp": 9589,
+            "item_chance_pct": 30,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 83,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 261,
+          "monster_level": 261,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_119",
+            "monster_normal_189",
+            "monster_normal_009"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 5.2378,
+          "hp_mult": 2.64,
+          "atk_mult": 1.984,
+          "def_mult": 1.82,
+          "rewards": {
+            "gold": 22166,
+            "crystals": 0,
+            "xp": 9972,
+            "item_chance_pct": 30,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 84,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 263,
+          "monster_level": 263,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_129",
+            "monster_normal_199",
+            "monster_normal_019"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 5.3094,
+          "hp_mult": 2.66,
+          "atk_mult": 1.996,
+          "def_mult": 1.83,
+          "rewards": {
+            "gold": 23163,
+            "crystals": 0,
+            "xp": 10371,
+            "item_chance_pct": 31,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 85,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 265,
+          "monster_level": 265,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_139",
+            "monster_normal_209",
+            "monster_normal_029"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 5.3814,
+          "hp_mult": 2.68,
+          "atk_mult": 2.008,
+          "def_mult": 1.84,
+          "rewards": {
+            "gold": 24206,
+            "crystals": 1,
+            "xp": 10786,
+            "item_chance_pct": 31,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 86,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 267,
+          "monster_level": 267,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_149",
+            "monster_normal_219",
+            "monster_normal_039"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 5.454,
+          "hp_mult": 2.7,
+          "atk_mult": 2.02,
+          "def_mult": 1.85,
+          "rewards": {
+            "gold": 25295,
+            "crystals": 0,
+            "xp": 11217,
+            "item_chance_pct": 31,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 87,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 270,
+          "monster_level": 270,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_159",
+            "monster_normal_229",
+            "monster_normal_049"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 5.527,
+          "hp_mult": 2.72,
+          "atk_mult": 2.032,
+          "def_mult": 1.86,
+          "rewards": {
+            "gold": 26433,
+            "crystals": 0,
+            "xp": 11666,
+            "item_chance_pct": 31,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 88,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 272,
+          "monster_level": 272,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_169",
+            "monster_normal_239",
+            "monster_normal_059"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 5.6006,
+          "hp_mult": 2.74,
+          "atk_mult": 2.044,
+          "def_mult": 1.87,
+          "rewards": {
+            "gold": 27623,
+            "crystals": 0,
+            "xp": 12133,
+            "item_chance_pct": 32,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 89,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 274,
+          "monster_level": 274,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_179",
+            "monster_normal_009",
+            "monster_normal_069"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 5.6746,
+          "hp_mult": 2.76,
+          "atk_mult": 2.056,
+          "def_mult": 1.88,
+          "rewards": {
+            "gold": 28866,
+            "crystals": 0,
+            "xp": 12618,
+            "item_chance_pct": 32,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 90,
+          "region_id": "region_09_frozen",
+          "region_ru": "Ледяные равнины",
+          "element": "ice",
+          "element_ru": "Лёд",
+          "recommended_level": 277,
+          "monster_level": 277,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_dungeon_boss_009",
+          "boss_name_ru": "Ледяной волк — Владыка подземелий",
+          "monster_ids": [
+            "monster_normal_189",
+            "monster_normal_019",
+            "monster_normal_079"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 5.749,
+          "hp_mult": 2.78,
+          "atk_mult": 2.068,
+          "def_mult": 1.89,
+          "rewards": {
+            "gold": 150824,
+            "crystals": 50,
+            "xp": 52491,
+            "item_chance_pct": 60,
+            "item_rarity_min": "divine"
+          }
+        },
+        {
+          "floor": 91,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 279,
+          "monster_level": 279,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_200",
+            "monster_normal_030",
+            "monster_normal_090"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 5.824,
+          "hp_mult": 2.8,
+          "atk_mult": 2.08,
+          "def_mult": 1.9,
+          "rewards": {
+            "gold": 31522,
+            "crystals": 0,
+            "xp": 13648,
+            "item_chance_pct": 32,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 92,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 281,
+          "monster_level": 281,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_210",
+            "monster_normal_040",
+            "monster_normal_100"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 5.8994,
+          "hp_mult": 2.82,
+          "atk_mult": 2.092,
+          "def_mult": 1.91,
+          "rewards": {
+            "gold": 32941,
+            "crystals": 0,
+            "xp": 14194,
+            "item_chance_pct": 33,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 93,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 284,
+          "monster_level": 284,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_220",
+            "monster_normal_050",
+            "monster_normal_110"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 5.9754,
+          "hp_mult": 2.84,
+          "atk_mult": 2.104,
+          "def_mult": 1.92,
+          "rewards": {
+            "gold": 34423,
+            "crystals": 0,
+            "xp": 14761,
+            "item_chance_pct": 33,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 94,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 286,
+          "monster_level": 286,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_230",
+            "monster_normal_060",
+            "monster_normal_120"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 6.0518,
+          "hp_mult": 2.86,
+          "atk_mult": 2.116,
+          "def_mult": 1.93,
+          "rewards": {
+            "gold": 35972,
+            "crystals": 0,
+            "xp": 15352,
+            "item_chance_pct": 33,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 95,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 288,
+          "monster_level": 288,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_240",
+            "monster_normal_070",
+            "monster_normal_130"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 6.1286,
+          "hp_mult": 2.88,
+          "atk_mult": 2.128,
+          "def_mult": 1.94,
+          "rewards": {
+            "gold": 37591,
+            "crystals": 1,
+            "xp": 15966,
+            "item_chance_pct": 33,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 96,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 291,
+          "monster_level": 291,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_010",
+            "monster_normal_080",
+            "monster_normal_140"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 6.206,
+          "hp_mult": 2.9,
+          "atk_mult": 2.14,
+          "def_mult": 1.95,
+          "rewards": {
+            "gold": 39282,
+            "crystals": 0,
+            "xp": 16605,
+            "item_chance_pct": 34,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 97,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 293,
+          "monster_level": 293,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_020",
+            "monster_normal_090",
+            "monster_normal_150"
+          ],
+          "monster_count": 4,
+          "difficulty_mult": 6.2838,
+          "hp_mult": 2.92,
+          "atk_mult": 2.152,
+          "def_mult": 1.96,
+          "rewards": {
+            "gold": 41050,
+            "crystals": 0,
+            "xp": 17269,
+            "item_chance_pct": 34,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 98,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 295,
+          "monster_level": 295,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_030",
+            "monster_normal_100",
+            "monster_normal_160"
+          ],
+          "monster_count": 5,
+          "difficulty_mult": 6.3622,
+          "hp_mult": 2.94,
+          "atk_mult": 2.164,
+          "def_mult": 1.97,
+          "rewards": {
+            "gold": 42897,
+            "crystals": 0,
+            "xp": 17959,
+            "item_chance_pct": 34,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 99,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 298,
+          "monster_level": 298,
+          "is_boss_floor": false,
+          "boss_monster_id": null,
+          "boss_name_ru": null,
+          "monster_ids": [
+            "monster_normal_040",
+            "monster_normal_110",
+            "monster_normal_170"
+          ],
+          "monster_count": 3,
+          "difficulty_mult": 6.441,
+          "hp_mult": 2.96,
+          "atk_mult": 2.176,
+          "def_mult": 1.98,
+          "rewards": {
+            "gold": 44828,
+            "crystals": 0,
+            "xp": 18678,
+            "item_chance_pct": 34,
+            "item_rarity_min": "ancient"
+          }
+        },
+        {
+          "floor": 100,
+          "region_id": "region_10_heavens",
+          "region_ru": "Небеса",
+          "element": "light",
+          "element_ru": "Свет",
+          "recommended_level": 300,
+          "monster_level": 300,
+          "is_boss_floor": true,
+          "boss_monster_id": "monster_world_boss_010",
+          "boss_name_ru": "Падший серафим Люциэль",
+          "monster_ids": [
+            "monster_normal_050",
+            "monster_normal_120",
+            "monster_normal_180"
+          ],
+          "monster_count": 1,
+          "difficulty_mult": 6.5202,
+          "hp_mult": 2.98,
+          "atk_mult": 2.188,
+          "def_mult": 1.99,
+          "rewards": {
+            "gold": 234225,
+            "crystals": 55,
+            "xp": 77700,
+            "item_chance_pct": 60,
+            "item_rarity_min": "ancient"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -27,6 +27,15 @@ var equipment: Dictionary = {}  # slot -> item dict
 var inventory: Array = []
 var enhance: Dictionary = {}  # slot -> +N
 var fail_stacks: Dictionary = {}
+var wing_index: int = -1
+var pet_index: int = -1
+var owned_wings: Array = []
+var owned_pets: Array = []
+var tower_floor: int = 1
+var dungeon_clears: Dictionary = {}
+var skill_levels: Array = [1, 1, 1, 1, 1]
+var mount_index: int = -1
+var owned_mounts: Array = []
 
 func xp_for_level(lv: int) -> int:
 	return int(80.0 * pow(float(lv), 1.55)) + lv * 40
@@ -109,6 +118,9 @@ func to_dict() -> Dictionary:
 		"region_index": region_index, "auto_battle": auto_battle, "auto_quest": auto_quest,
 		"last_seen_unix": last_seen_unix, "afk_claimed_until": afk_claimed_until,
 		"equipment": equipment, "inventory": inventory,
+		"wing_index": wing_index, "pet_index": pet_index,
+		"owned_wings": owned_wings, "owned_pets": owned_pets,
+		"tower_floor": tower_floor, "dungeon_clears": dungeon_clears, "skill_levels": skill_levels, "mount_index": mount_index, "owned_mounts": owned_mounts,
 		"enhance": enhance, "fail_stacks": fail_stacks,
 	}
 
@@ -124,6 +136,11 @@ func from_dict(d: Dictionary) -> void:
 	last_seen_unix = int(d.get("last_seen_unix", 0)); afk_claimed_until = int(d.get("afk_claimed_until", 0))
 	equipment = d.get("equipment", {}); inventory = d.get("inventory", [])
 	enhance = d.get("enhance", {}); fail_stacks = d.get("fail_stacks", {})
+	wing_index = int(d.get("wing_index", -1)); pet_index = int(d.get("pet_index", -1))
+	owned_wings = d.get("owned_wings", []); owned_pets = d.get("owned_pets", [])
+	tower_floor = int(d.get("tower_floor", 1)); dungeon_clears = d.get("dungeon_clears", {})
+	skill_levels = d.get("skill_levels", [1, 1, 1, 1, 1])
+	mount_index = int(d.get("mount_index", -1)); owned_mounts = d.get("owned_mounts", [])
 
 func save_game() -> bool:
 	last_seen_unix = int(Time.get_unix_time_from_system())

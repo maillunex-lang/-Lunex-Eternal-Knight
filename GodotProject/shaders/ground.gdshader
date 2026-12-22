@@ -17,8 +17,8 @@ void fragment() {
 	float sparkle = smoothstep(0.92, 1.0, noise(UV * 90.0 - TIME * 0.15));
 	col.rgb *= 0.94 + n * 0.12;
 	col.rgb += vec3(1.0, 0.85, 0.45) * sparkle * glow_strength;
-	float edge = smoothstep(0.0, 0.12, UV.x) * smoothstep(1.0, 0.88, UV.x)
-		* smoothstep(0.0, 0.08, UV.y) * smoothstep(1.0, 0.92, UV.y);
-	col.rgb = mix(col.rgb * 0.55 + vec3(0.05, 0.08, 0.16), col.rgb, edge);
+	// Без затемнения краёв тайла: текстура бесшовная, сетка швов недопустима.
+	// Анти-повтор: крупная шумовая модуляция поверх тайлинга.
+	col.rgb *= 0.96 + noise(UV * 3.0 + 7.3) * 0.08;
 	COLOR = col;
 }
